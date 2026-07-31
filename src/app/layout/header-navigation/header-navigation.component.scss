@@ -1,0 +1,67 @@
+/* header-navigation.component.scss */
+
+/* Ensure toolbar is fixed and spans the full width */
+mat-toolbar {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	z-index: 999;
+	height: 50px; /* Keep your preferred height */
+	padding: 0 8px;
+}
+
+/* On small screens, remove rounded corners if any are applied elsewhere */
+@media (max-width: 959px) {
+	mat-toolbar {
+		border-radius: 0px;
+	}
+}
+
+/* Spacer pushes items to the right */
+.menu-spacer {
+	flex: 1 1 auto;
+}
+
+/* Brand title reset */
+.h1-fix {
+	margin: 0;
+}
+
+/* Normalize nav link styles for both anchors and buttons */
+a.nav-link,
+button.nav-link {
+	text-decoration: none;
+	color: white;
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	height: 50px; /* Match toolbar height for vertical centering */
+	padding: 0 8px;
+	line-height: 1;
+}
+
+/* Hover/active states */
+a.nav-link:hover,
+a.nav-link:active,
+button.nav-link:hover,
+button.nav-link:active {
+	color: lightgray;
+}
+
+/* Consistent spacing between nav items */
+.nav-item {
+	padding-right: 15px;
+}
+
+/* Icon button for toggling menu: keep compact */
+.nav-toggle.mat-mdc-icon-button {
+	line-height: 1;
+}
+
+/* Thumbnail image if you ever reintroduce avatar */
+.img-thumbnail {
+	max-width: 85%;
+	border: none;
+	padding: 0rem;
+}

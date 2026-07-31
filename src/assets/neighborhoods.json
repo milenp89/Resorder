@@ -1,0 +1,4226 @@
+[
+	{
+		"district": "Благоевград",
+		"place": "Благоевград",
+		"neighborhood": "ж.к. Ален Мак",
+		"postCodes": ["2704"]
+	},
+	{
+		"district": "Благоевград",
+		"place": "Благоевград",
+		"neighborhood": "кв. Грамада",
+		"postCodes": ["2702"]
+	},
+	{
+		"district": "Благоевград",
+		"place": "Благоевград",
+		"neighborhood": "кв. Еленово",
+		"postCodes": ["2704"]
+	},
+	{
+		"district": "Благоевград",
+		"place": "Благоевград",
+		"neighborhood": "кв. Струмско",
+		"postCodes": ["2703"]
+	},
+	{
+		"district": "Благоевград",
+		"place": "Благоевград",
+		"neighborhood": "кв. Освобождение",
+		"postCodes": ["2700"]
+	},
+	{
+		"district": "Благоевград",
+		"place": "Благоевград",
+		"neighborhood": "ж.к. Запад",
+		"postCodes": ["2700", "2702"]
+	},
+	{
+		"district": "Благоевград",
+		"place": "Благоевград",
+		"neighborhood": "кв. Грамада",
+		"postCodes": ["2700"]
+	},
+	{
+		"district": "Благоевград",
+		"place": "Гоце Делчев",
+		"neighborhood": "ж.к. Юг",
+		"postCodes": ["2900"]
+	},
+	{
+		"district": "Благоевград",
+		"place": "Петрич",
+		"neighborhood": "кв. НЦМ",
+		"postCodes": ["2850"]
+	},
+	{
+		"district": "Благоевград",
+		"place": "Петрич",
+		"neighborhood": "ж.к. Самуил",
+		"postCodes": ["2850"]
+	},
+	{
+		"district": "Благоевград",
+		"place": "Петрич",
+		"neighborhood": "кв. Струма",
+		"postCodes": ["2850"]
+	},
+	{
+		"district": "Благоевград",
+		"place": "Разлог",
+		"neighborhood": "ж.к. Изток",
+		"postCodes": ["2760"]
+	},
+	{
+		"district": "Благоевград",
+		"place": "Разлог",
+		"neighborhood": "ж.к. КЦХ",
+		"postCodes": ["2760"]
+	},
+	{
+		"district": "Благоевград",
+		"place": "Разлог",
+		"neighborhood": "ж.к. Саровица",
+		"postCodes": ["2760"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "ж.к. Зорница",
+		"postCodes": ["8018"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "ж.к. Братя Миладинови",
+		"postCodes": ["8001"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "ж.к. Възраждане",
+		"postCodes": ["8000"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "ж.к. Изгрев",
+		"postCodes": ["8008"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "кв. Квартал 1",
+		"postCodes": ["8019"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "кв. Квартал 17",
+		"postCodes": ["8019"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "кв. Квартал 18",
+		"postCodes": ["8019"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "кв. Квартал 19",
+		"postCodes": ["8019"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "кв. Квартал 2",
+		"postCodes": ["8019"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "кв. Квартал 20",
+		"postCodes": ["8019"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "кв. Квартал 23",
+		"postCodes": ["8019"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "кв. Квартал 24",
+		"postCodes": ["8019"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "кв. Квартал 25",
+		"postCodes": ["8019"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "кв. Квартал 26",
+		"postCodes": ["8019"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "кв. Квартал 28",
+		"postCodes": ["8019"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "кв. Квартал 29",
+		"postCodes": ["8019"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "кв. Квартал 3",
+		"postCodes": ["8019"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "кв. Квартал 34",
+		"postCodes": ["8019"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "кв. Квартал 35",
+		"postCodes": ["8019"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "кв. Квартал 94",
+		"postCodes": ["8019"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "ж.к. Лазур",
+		"postCodes": ["8001", "8000"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "ж.к. Меден рудник",
+		"postCodes": ["8009", "8011", "8012"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "ж.к. Славейков",
+		"postCodes": ["8005", "8010"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Бургас",
+		"neighborhood": "ж.к. Фондови",
+		"postCodes": ["8000", "8001"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Несебър",
+		"neighborhood": "ж.к. Младост",
+		"postCodes": ["8230"]
+	},
+	{
+		"district": "Бургас",
+		"place": "Поморие",
+		"neighborhood": "ж.к. Свобода",
+		"postCodes": ["8200"]
+	},
+	{
+		"district": "Варна",
+		"place": "Белослав",
+		"neighborhood": "кв. Акации",
+		"postCodes": ["9167"]
+	},
+	{
+		"district": "Варна",
+		"place": "Белослав",
+		"neighborhood": "кв. Младост",
+		"postCodes": ["9178"]
+	},
+	{
+		"district": "Варна",
+		"place": "Белослав",
+		"neighborhood": "ж.к. Белопал",
+		"postCodes": ["9167"]
+	},
+	{
+		"district": "Варна",
+		"place": "Белослав",
+		"neighborhood": " ЖП гара",
+		"postCodes": ["9167"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Ален мак",
+		"postCodes": ["9007"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "кв. Галата",
+		"postCodes": ["9021"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "ж.к. Васил Левски",
+		"postCodes": ["9010"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "кв. Виница",
+		"postCodes": ["9022"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "ж.к. Трошево",
+		"postCodes": ["9009"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "ж.к. Владислав Варненчик",
+		"postCodes": ["9023"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "ж.к. Възраждане",
+		"postCodes": ["9020"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "кв. Аспарухово",
+		"postCodes": ["9003"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "ж.к. Младост",
+		"postCodes": ["9020"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "кв. Свети Иван Рилски",
+		"postCodes": ["9009"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Долна Трака - Старите лозя",
+		"postCodes": ["9006"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Ален мак",
+		"postCodes": ["9010"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "кв. кАспарухово",
+		"postCodes": ["9003"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "ж.к. Младост",
+		"postCodes": ["9027"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "ж.к. Чайка",
+		"postCodes": ["9005", "9010"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": " Северна промишлена зона",
+		"postCodes": ["9009"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "ж.к. Възраждане",
+		"postCodes": ["9025"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "ж.к. Победа",
+		"postCodes": ["9009"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Марек - ул. 7-ма",
+		"postCodes": ["9006"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Св Никола",
+		"postCodes": ["9010"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "кв. Западна Пром. Зона",
+		"postCodes": ["9009"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "кв. Виница",
+		"postCodes": ["9006"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Траката",
+		"postCodes": ["9006"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Акчелар",
+		"postCodes": ["9010"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Ален мак",
+		"postCodes": ["9006"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Балъм Дере",
+		"postCodes": ["9023"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Банала Чешма",
+		"postCodes": ["9007"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "ж.к. Батак",
+		"postCodes": ["9000"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Боровец",
+		"postCodes": ["9021"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "кв. Бриз",
+		"postCodes": ["9010"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Ваялар",
+		"postCodes": ["9006"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Вилите",
+		"postCodes": ["9003"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "в.з. Сп. Ген. Заимов",
+		"postCodes": ["9006"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "в.з. Сп. Журналист",
+		"postCodes": ["9007"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "в.з. Сп. Писател",
+		"postCodes": ["9007"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "в.з. Сп. Хоризонт",
+		"postCodes": ["9007"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Делбер Чешма",
+		"postCodes": ["9007"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Дели Сава",
+		"postCodes": ["9022"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Добрева Чешма",
+		"postCodes": ["9022"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "ж.к. Дружба-Аспарухово",
+		"postCodes": ["9003"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Евксиноград",
+		"postCodes": ["9006"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Зеленика",
+		"postCodes": ["9021"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Златни Пясъци",
+		"postCodes": ["9007"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "ж.к. Изгрев",
+		"postCodes": ["9010"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Каваклар",
+		"postCodes": ["9007"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Карантината",
+		"postCodes": ["9003"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Кемер дере",
+		"postCodes": ["9010"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Кованлъка",
+		"postCodes": ["9003"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Кокарджа",
+		"postCodes": ["9010"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Кокодива",
+		"postCodes": ["9006"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Кочмар",
+		"postCodes": ["9020"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Летището",
+		"postCodes": ["9023"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Липов кладенец",
+		"postCodes": ["9007"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Малка Кокарджа",
+		"postCodes": ["9010"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Малко Ю",
+		"postCodes": ["9006"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Манастирски Рид",
+		"postCodes": ["9006"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Ментеше",
+		"postCodes": ["9023"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Мешелина",
+		"postCodes": ["9006"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": " Митница",
+		"postCodes": ["9000"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Орехчето",
+		"postCodes": ["9103"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Перчемлията",
+		"postCodes": ["9022"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Планова",
+		"postCodes": ["9020"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "ж.к. Погребите",
+		"postCodes": ["9000"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Под Селото",
+		"postCodes": ["9103"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Прибой-Галата",
+		"postCodes": ["9021"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Пчелина",
+		"postCodes": ["9020"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Ракитник-Галата",
+		"postCodes": ["9021"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Розмарин",
+		"postCodes": ["9022"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Салтанат",
+		"postCodes": ["9010"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Свети Никола",
+		"postCodes": ["9010"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Свети Никола-1",
+		"postCodes": ["9010"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност слънчева Поляна - Зл. Пясъци",
+		"postCodes": ["9007"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Сотира",
+		"postCodes": ["9010"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Спортпалас",
+		"postCodes": ["9007"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Сълзица",
+		"postCodes": ["9020"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "ж.к. Трошево",
+		"postCodes": ["9027"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Узун-Алан",
+		"postCodes": ["9006"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Франга Дере",
+		"postCodes": ["9010"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Чаира",
+		"postCodes": ["9010"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Чайка",
+		"postCodes": ["9007"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Баба Алено",
+		"postCodes": ["9007"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Панорама",
+		"postCodes": ["9007"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Аладжа манастир",
+		"postCodes": ["9007"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Узун Алан",
+		"postCodes": ["9007"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "ж.к. Младост",
+		"postCodes": ["9025"]
+	},
+	{
+		"district": "Варна",
+		"place": "Варна",
+		"neighborhood": "местност Пчелина",
+		"postCodes": ["9025"]
+	},
+	{
+		"district": "Варна",
+		"place": "Девня",
+		"neighborhood": "кв. Гъбена махала",
+		"postCodes": ["9162"]
+	},
+	{
+		"district": "Варна",
+		"place": "Девня",
+		"neighborhood": "кв. Повеляново",
+		"postCodes": ["9160"]
+	},
+	{
+		"district": "Варна",
+		"place": "Девня",
+		"neighborhood": "кв. Изворите",
+		"postCodes": ["9162"]
+	},
+	{
+		"district": "Варна",
+		"place": "Девня",
+		"neighborhood": "кв. Химик",
+		"postCodes": ["9162"]
+	},
+	{
+		"district": "Варна",
+		"place": "Провадия",
+		"neighborhood": "кв. Север",
+		"postCodes": ["9201"]
+	},
+	{
+		"district": "Велико Търново",
+		"place": "Велико Търново",
+		"neighborhood": "кв. Картала",
+		"postCodes": ["5007"]
+	},
+	{
+		"district": "Велико Търново",
+		"place": "Велико Търново",
+		"neighborhood": "кв. Кольо Фичето",
+		"postCodes": ["5005"]
+	},
+	{
+		"district": "Велико Търново",
+		"place": "Велико Търново",
+		"neighborhood": "кв. Бузлуджа",
+		"postCodes": ["5008"]
+	},
+	{
+		"district": "Велико Търново",
+		"place": "Велико Търново",
+		"neighborhood": "кв. Картала",
+		"postCodes": ["5006", "5000"]
+	},
+	{
+		"district": "Велико Търново",
+		"place": "Свищов",
+		"neighborhood": " Хотел",
+		"postCodes": ["5250"]
+	},
+	{
+		"district": "Видин",
+		"place": "Видин",
+		"neighborhood": "ж.к. лександър Стамболийски",
+		"postCodes": ["3705"]
+	},
+	{
+		"district": "Видин",
+		"place": "Видин",
+		"neighborhood": "ж.к. Баба Тонка",
+		"postCodes": ["3702"]
+	},
+	{
+		"district": "Видин",
+		"place": "Видин",
+		"neighborhood": "ж.к. Бонония",
+		"postCodes": ["3701"]
+	},
+	{
+		"district": "Видин",
+		"place": "Видин",
+		"neighborhood": "ж.к. Бункери",
+		"postCodes": ["3703"]
+	},
+	{
+		"district": "Видин",
+		"place": "Видин",
+		"neighborhood": "ж.к. Вида",
+		"postCodes": ["3705"]
+	},
+	{
+		"district": "Видин",
+		"place": "Видин",
+		"neighborhood": "ж.к. Гео Милев",
+		"postCodes": ["3701"]
+	},
+	{
+		"district": "Видин",
+		"place": "Видин",
+		"neighborhood": "ж.к. Георги Бенковски",
+		"postCodes": ["3703"]
+	},
+	{
+		"district": "Видин",
+		"place": "Видин",
+		"neighborhood": "кв. Заводско селище",
+		"postCodes": ["3704"]
+	},
+	{
+		"district": "Видин",
+		"place": "Видин",
+		"neighborhood": "ж.к. Крум Бъчваров",
+		"postCodes": ["3705"]
+	},
+	{
+		"district": "Видин",
+		"place": "Видин",
+		"neighborhood": "кв. Нов път",
+		"postCodes": ["3702"]
+	},
+	{
+		"district": "Видин",
+		"place": "Видин",
+		"neighborhood": "ж.к. Панония",
+		"postCodes": ["3701"]
+	},
+	{
+		"district": "Видин",
+		"place": "Видин",
+		"neighborhood": "ж.к. Петко Каравелов",
+		"postCodes": ["3700"]
+	},
+	{
+		"district": "Видин",
+		"place": "Видин",
+		"neighborhood": "ж.к. Плиска",
+		"postCodes": ["3702"]
+	},
+	{
+		"district": "Видин",
+		"place": "Видин",
+		"neighborhood": "ж.к. Строител",
+		"postCodes": ["3702"]
+	},
+	{
+		"district": "Видин",
+		"place": "Видин",
+		"neighborhood": "ж.к. Съединение",
+		"postCodes": ["3700"]
+	},
+	{
+		"district": "Видин",
+		"place": "Видин",
+		"neighborhood": "ж.к. Химик",
+		"postCodes": ["3700"]
+	},
+	{
+		"district": "Видин",
+		"place": "Видин",
+		"neighborhood": "ж.к. Христо Ботев",
+		"postCodes": ["3702", "3700"]
+	},
+	{
+		"district": "Враца",
+		"place": "Бяла Слатина",
+		"neighborhood": "ж.к. Калоян",
+		"postCodes": ["3200"]
+	},
+	{
+		"district": "Враца",
+		"place": "Бяла Слатина",
+		"neighborhood": "ж.к. Сладница",
+		"postCodes": ["3200"]
+	},
+	{
+		"district": "Враца",
+		"place": "Бяла Слатина",
+		"neighborhood": "ж.к. Сребреня",
+		"postCodes": ["3200"]
+	},
+	{
+		"district": "Враца",
+		"place": "Враца",
+		"neighborhood": "кв. Бистрец",
+		"postCodes": ["3003"]
+	},
+	{
+		"district": "Враца",
+		"place": "Враца",
+		"neighborhood": "ж.к. Дъбника",
+		"postCodes": ["3005"]
+	},
+	{
+		"district": "Враца",
+		"place": "Враца",
+		"neighborhood": "ж.к. Сениче",
+		"postCodes": ["3005"]
+	},
+	{
+		"district": "Враца",
+		"place": "Враца",
+		"neighborhood": "кв. Кулата",
+		"postCodes": ["3000"]
+	},
+	{
+		"district": "Враца",
+		"place": "Враца",
+		"neighborhood": "ж.к. Младост",
+		"postCodes": ["3001"]
+	},
+	{
+		"district": "Враца",
+		"place": "Козлодуй",
+		"neighborhood": "ж.к. 3",
+		"postCodes": ["3320"]
+	},
+	{
+		"district": "Враца",
+		"place": "Козлодуй",
+		"neighborhood": "местност Индустриална зона",
+		"postCodes": ["3320"]
+	},
+	{
+		"district": "Враца",
+		"place": "Мизия",
+		"neighborhood": "ж.к. КЦХ",
+		"postCodes": ["3330"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Лютаци",
+		"postCodes": ["5304"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "местност Хаджийска усойна",
+		"postCodes": ["5304"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Бичкиня",
+		"postCodes": ["5301"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Бойката",
+		"postCodes": ["5302"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Водици",
+		"postCodes": ["5309"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Войново",
+		"postCodes": ["5306"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Гачевци",
+		"postCodes": ["5307"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Йовчевци",
+		"postCodes": ["5301"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Кряковци",
+		"postCodes": ["5301"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Любово",
+		"postCodes": ["5301"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Маркотея",
+		"postCodes": ["5300"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Негенци",
+		"postCodes": ["5301"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Новата Махала",
+		"postCodes": ["5310"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Петкова нива",
+		"postCodes": ["5300"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "ж.к. Петър Падалски",
+		"postCodes": ["5306"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Пройновци",
+		"postCodes": ["5301"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Радецки",
+		"postCodes": ["5304"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Сараните",
+		"postCodes": ["5302"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Славовци",
+		"postCodes": ["5307"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "ж.к. Стефан Караджа",
+		"postCodes": ["5306"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Студеното Кладенче",
+		"postCodes": ["5300"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Търсиите",
+		"postCodes": ["5308"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Хаджицонев мост",
+		"postCodes": ["5304"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Чехлевци",
+		"postCodes": ["5307"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Шенини",
+		"postCodes": ["5306"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Габрово",
+		"neighborhood": "кв. Ябълка",
+		"postCodes": ["5310"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Севлиево",
+		"neighborhood": "ж.к. Димитър Благоев",
+		"postCodes": ["5403"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Севлиево",
+		"neighborhood": "ж.к. Д-р Атанас Москов",
+		"postCodes": ["5402"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Севлиево",
+		"neighborhood": "ж.к. Митко Палаузов",
+		"postCodes": ["5403"]
+	},
+	{
+		"district": "Габрово",
+		"place": "Трявна",
+		"neighborhood": "кв. Раданци",
+		"postCodes": ["5351"]
+	},
+	{
+		"district": "Добрич",
+		"place": "Балчик",
+		"neighborhood": "ж.к. Балик",
+		"postCodes": ["9601"]
+	},
+	{
+		"district": "Добрич",
+		"place": "Балчик",
+		"neighborhood": " ВВС блокове",
+		"postCodes": ["9601"]
+	},
+	{
+		"district": "Добрич",
+		"place": "Добрич",
+		"neighborhood": "кв. Рилци",
+		"postCodes": ["9307", "9300", "9301", "9304", "9305"]
+	},
+	{
+		"district": "Добрич",
+		"place": "Добрич",
+		"neighborhood": "ж.к. Христо Ботев",
+		"postCodes": ["9303"]
+	},
+	{
+		"district": "Добрич",
+		"place": "Добрич",
+		"neighborhood": " Гара Юг",
+		"postCodes": ["9300"]
+	},
+	{
+		"district": "Добрич",
+		"place": "Добрич",
+		"neighborhood": "ж.к. Иглика",
+		"postCodes": ["9301"]
+	},
+	{
+		"district": "Добрич",
+		"place": "Добрич",
+		"neighborhood": "ж.к. Петър Сарийски",
+		"postCodes": ["9301"]
+	},
+	{
+		"district": "Добрич",
+		"place": "Добрич",
+		"neighborhood": "ж.к. Добротица",
+		"postCodes": ["9302"]
+	},
+	{
+		"district": "Добрич",
+		"place": "Добрич",
+		"neighborhood": "ж.к. Балик",
+		"postCodes": ["9303"]
+	},
+	{
+		"district": "Добрич",
+		"place": "Добрич",
+		"neighborhood": "ж.к. Строител",
+		"postCodes": ["9303"]
+	},
+	{
+		"district": "Добрич",
+		"place": "Добрич",
+		"neighborhood": "ж.к. Дружба 1",
+		"postCodes": ["9305"]
+	},
+	{
+		"district": "Добрич",
+		"place": "Добрич",
+		"neighborhood": "ж.к. Дружба 2",
+		"postCodes": ["9305"]
+	},
+	{
+		"district": "Добрич",
+		"place": "Добрич",
+		"neighborhood": "ж.к. Дружба 4",
+		"postCodes": ["9305"]
+	},
+	{
+		"district": "Добрич",
+		"place": "Добрич",
+		"neighborhood": "ж.к. Дружба 3",
+		"postCodes": ["9305"]
+	},
+	{
+		"district": "Кърджали",
+		"place": "Кърджали",
+		"neighborhood": "кв. Задболничен квартал",
+		"postCodes": ["6600"]
+	},
+	{
+		"district": "Кърджали",
+		"place": "Кърджали",
+		"neighborhood": " Пентагон",
+		"postCodes": ["6600"]
+	},
+	{
+		"district": "Кърджали",
+		"place": "Кърджали",
+		"neighborhood": "кв. Веселчане",
+		"postCodes": ["6602"]
+	},
+	{
+		"district": "Кърджали",
+		"place": "Кърджали",
+		"neighborhood": "кв. Гледка",
+		"postCodes": ["6604"]
+	},
+	{
+		"district": "Кърджали",
+		"place": "Кърджали",
+		"neighborhood": "кв. Въжен мост",
+		"postCodes": ["6607"]
+	},
+	{
+		"district": "Кърджали",
+		"place": "Кърджали",
+		"neighborhood": "кв. Възрожденци",
+		"postCodes": ["6607", "6609"]
+	},
+	{
+		"district": "Кърджали",
+		"place": "Кърджали",
+		"neighborhood": "кв. Прилепци",
+		"postCodes": ["6609"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Бобов дол",
+		"neighborhood": "кв. Дружба",
+		"postCodes": ["2670"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Дупница",
+		"neighborhood": "ж.к. Старите жилища",
+		"postCodes": ["2603"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Дупница",
+		"neighborhood": "ж.к. Бистрица",
+		"postCodes": ["2603"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Дупница",
+		"neighborhood": "ж.к. Велчова завера",
+		"postCodes": ["2600"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Дупница",
+		"neighborhood": "ж.к. Възход",
+		"postCodes": ["2601"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Дупница",
+		"neighborhood": "ж.к. Бистрица",
+		"postCodes": ["2604"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Дупница",
+		"neighborhood": "ж.к. Ралица",
+		"postCodes": ["2601"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Дупница",
+		"neighborhood": "ж.к. Елица",
+		"postCodes": ["2603"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Дупница",
+		"neighborhood": "ж.к. Развесена върба",
+		"postCodes": ["2600"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Дупница",
+		"neighborhood": "ж.к. Химик",
+		"postCodes": ["2602"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Дупница",
+		"neighborhood": "ж.к. Южен",
+		"postCodes": ["2601"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Дупница",
+		"neighborhood": "ж.к. Яворов",
+		"postCodes": ["2601"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Кюстендил",
+		"neighborhood": "ж.к. Герена",
+		"postCodes": ["2501"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Кюстендил",
+		"neighborhood": "местност Гола Велика",
+		"postCodes": ["2502"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Кюстендил",
+		"neighborhood": "местност Гърлянски черешарник",
+		"postCodes": ["2503"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Кюстендил",
+		"neighborhood": " ж.п. гара",
+		"postCodes": ["2503"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Кюстендил",
+		"neighborhood": "кв. Запад",
+		"postCodes": ["2502"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Кюстендил",
+		"neighborhood": "местност Змиярника",
+		"postCodes": ["2501"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Кюстендил",
+		"neighborhood": "ж.к. Изток",
+		"postCodes": ["2504"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Кюстендил",
+		"neighborhood": "местност Лозенски механи",
+		"postCodes": ["2503"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Кюстендил",
+		"neighborhood": "ж.к. Осогово",
+		"postCodes": ["2500"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Кюстендил",
+		"neighborhood": "местност Полски имоти",
+		"postCodes": ["2503"]
+	},
+	{
+		"district": "Кюстендил",
+		"place": "Кюстендил",
+		"neighborhood": "местност Хисарлъка",
+		"postCodes": ["2501"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Ловеч",
+		"neighborhood": "ж.к. Здравец",
+		"postCodes": ["5502"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Ловеч",
+		"neighborhood": "ж.к. Младост",
+		"postCodes": ["5501"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Ловеч",
+		"neighborhood": "ж.к. Червен бряг",
+		"postCodes": ["5507"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Тетевен",
+		"neighborhood": "махала Бальовица",
+		"postCodes": ["5701"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Тетевен",
+		"neighborhood": "махала Дончовци",
+		"postCodes": ["5701"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Тетевен",
+		"neighborhood": "махала Изворин дол",
+		"postCodes": ["5701"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Тетевен",
+		"neighborhood": "махала Недковци",
+		"postCodes": ["5701"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Тетевен",
+		"neighborhood": "кв. Пеновото",
+		"postCodes": ["5700"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Тетевен",
+		"neighborhood": "махала Скрибътна",
+		"postCodes": ["5700"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "махала Аламанка",
+		"postCodes": ["5600"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "кв. Балкан",
+		"postCodes": ["5601"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "махала Бонковски дол",
+		"postCodes": ["5601"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "ж.к. Буковец",
+		"postCodes": ["5600"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "махала Голяма рибня",
+		"postCodes": ["5601"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "махала Дрянска",
+		"postCodes": ["5600"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "махала Дудевска",
+		"postCodes": ["5600"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "махала Камен мост",
+		"postCodes": ["5601"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "кв. Ливадето",
+		"postCodes": ["5600"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "ж.к. Лъгът",
+		"postCodes": ["5601"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "махала Миревска",
+		"postCodes": ["5600"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "ж.к. Младост",
+		"postCodes": ["5600"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "кв. Попишка",
+		"postCodes": ["5600"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "махала Райковска",
+		"postCodes": ["5600"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "махала Рибня",
+		"postCodes": ["5601"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "махала Самичковска",
+		"postCodes": ["5600"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "махала Сеновоза",
+		"postCodes": ["5600"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "махала Стоевци",
+		"postCodes": ["5600"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "ж.к. Христо Смирненски",
+		"postCodes": ["5601"]
+	},
+	{
+		"district": "Ловеч",
+		"place": "Троян",
+		"neighborhood": "ж.к. Черногор",
+		"postCodes": ["5600"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Берковица",
+		"neighborhood": "кв. Раковица",
+		"postCodes": ["3500"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Берковица",
+		"neighborhood": "кв. Беговица",
+		"postCodes": ["3500"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Берковица",
+		"neighborhood": "ж.к. Стара планина",
+		"postCodes": ["3500"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Берковица",
+		"neighborhood": "кв. Заряница",
+		"postCodes": ["3500"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Берковица",
+		"neighborhood": " Автогара",
+		"postCodes": ["3500"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Берковица",
+		"neighborhood": " ЖП гара",
+		"postCodes": ["3500"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Берковица",
+		"neighborhood": "ж.к. Изгрев",
+		"postCodes": ["3500"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Вършец",
+		"neighborhood": "кв. Заножене",
+		"postCodes": ["3541"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Вършец",
+		"neighborhood": "кв. Изток",
+		"postCodes": ["3540"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Вършец",
+		"neighborhood": "местност Водопад",
+		"postCodes": ["3541"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Вършец",
+		"neighborhood": "местност Иваново поле",
+		"postCodes": ["3541"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Вършец",
+		"neighborhood": "местност Орлощица",
+		"postCodes": ["3541"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Вършец",
+		"neighborhood": "местност Павловица",
+		"postCodes": ["3541"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Вършец",
+		"neighborhood": "местност Зелени дел",
+		"postCodes": ["3541"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Вършец",
+		"neighborhood": "местност Оменячки дол",
+		"postCodes": ["3541"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Вършец",
+		"neighborhood": "местност Редежо",
+		"postCodes": ["3541"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Вършец",
+		"neighborhood": "местност Селище",
+		"postCodes": ["3541"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Лом",
+		"neighborhood": "кв. Младеново",
+		"postCodes": ["3601"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Лом",
+		"neighborhood": "кв. Момин брод",
+		"postCodes": ["3602"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Лом",
+		"neighborhood": "кв. Зорница",
+		"postCodes": ["3600"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Монтана",
+		"neighborhood": "местност Военно окръжие",
+		"postCodes": ["3405"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Монтана",
+		"neighborhood": " Спортна Зала",
+		"postCodes": ["3405"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Монтана",
+		"neighborhood": "кв. Мала Кутловица",
+		"postCodes": ["3401"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Монтана",
+		"neighborhood": "кв. Кошарник",
+		"postCodes": ["3402"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Монтана",
+		"neighborhood": "ж.к. Пъстрина",
+		"postCodes": ["3403"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Монтана",
+		"neighborhood": "ж.к. Плиска",
+		"postCodes": ["3404"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Монтана",
+		"neighborhood": "ж.к. Жерави",
+		"postCodes": ["3404"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Монтана",
+		"neighborhood": "ж.к. Младост",
+		"postCodes": ["3405"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Монтана",
+		"neighborhood": "ж.к. Жерави",
+		"postCodes": ["3400"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Монтана",
+		"neighborhood": " Площад",
+		"postCodes": ["3400"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Монтана",
+		"neighborhood": "ж.к. Аврора",
+		"postCodes": ["3400"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Монтана",
+		"neighborhood": " Автогара",
+		"postCodes": ["3400"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Монтана",
+		"neighborhood": " ЖП Гара",
+		"postCodes": ["3400"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Монтана",
+		"neighborhood": "ж.к. Изгрев",
+		"postCodes": ["3401"]
+	},
+	{
+		"district": "Монтана",
+		"place": "Монтана",
+		"neighborhood": "ж.к. Младост",
+		"postCodes": ["3404"]
+	},
+	{
+		"district": "Пазарджик",
+		"place": "Пазарджик",
+		"neighborhood": "ж.к. Марица",
+		"postCodes": ["4400"]
+	},
+	{
+		"district": "Перник",
+		"place": "Брезник",
+		"neighborhood": "кв. Варош",
+		"postCodes": ["2360"]
+	},
+	{
+		"district": "Перник",
+		"place": "Земен",
+		"neighborhood": "махала Бакалска",
+		"postCodes": ["2440"]
+	},
+	{
+		"district": "Перник",
+		"place": "Земен",
+		"neighborhood": "махала Дойчинова",
+		"postCodes": ["2440"]
+	},
+	{
+		"district": "Перник",
+		"place": "Земен",
+		"neighborhood": "махала Земенско дефиле",
+		"postCodes": ["2440"]
+	},
+	{
+		"district": "Перник",
+		"place": "Земен",
+		"neighborhood": "махала Искренова",
+		"postCodes": ["2440"]
+	},
+	{
+		"district": "Перник",
+		"place": "Земен",
+		"neighborhood": "махала Митина",
+		"postCodes": ["2440"]
+	},
+	{
+		"district": "Перник",
+		"place": "Земен",
+		"neighborhood": "махала Митова",
+		"postCodes": ["2440"]
+	},
+	{
+		"district": "Перник",
+		"place": "Земен",
+		"neighborhood": "махала Томанова",
+		"postCodes": ["2440"]
+	},
+	{
+		"district": "Перник",
+		"place": "Земен",
+		"neighborhood": "махала Царева",
+		"postCodes": ["2440"]
+	},
+	{
+		"district": "Перник",
+		"place": "Земен",
+		"neighborhood": "махала Язовира",
+		"postCodes": ["2440"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Рудничар",
+		"postCodes": ["2302"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Мошино",
+		"postCodes": ["2303"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Църква",
+		"postCodes": ["2308"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Бела вода",
+		"postCodes": ["2305"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Калкас",
+		"postCodes": ["2306"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Байкушева",
+		"postCodes": ["2301"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Тева",
+		"postCodes": ["2309"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Клепало",
+		"postCodes": ["2300"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Димова махала",
+		"postCodes": ["2302"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Варош",
+		"postCodes": ["2300"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Бели брег",
+		"postCodes": ["2302"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Изток",
+		"postCodes": ["2304"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Драгановец",
+		"postCodes": ["2300"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "махала Горна Църква",
+		"postCodes": ["2308"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Калкас",
+		"postCodes": ["2307"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Хумни дол",
+		"postCodes": ["2302"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Проучване",
+		"postCodes": ["2301"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Караманица",
+		"postCodes": ["2302"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Кристал",
+		"postCodes": ["2300"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Куциян",
+		"postCodes": ["2302"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Радина чешма",
+		"postCodes": ["2301"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "махала Ракьовец",
+		"postCodes": ["2306"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Ралица",
+		"postCodes": ["2307"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Рудник Света Анна",
+		"postCodes": ["2301"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Рудник Тева",
+		"postCodes": ["2301"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Сини вир",
+		"postCodes": ["2302"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Стара чешма",
+		"postCodes": ["2301"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Твърди ливади",
+		"postCodes": ["2300"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "кв. Цалева круша",
+		"postCodes": ["2301"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "махала Чешкарева",
+		"postCodes": ["2308"]
+	},
+	{
+		"district": "Перник",
+		"place": "Перник",
+		"neighborhood": "махала Шумак",
+		"postCodes": ["2300"]
+	},
+	{
+		"district": "Перник",
+		"place": "Радомир",
+		"neighborhood": "кв. Върба",
+		"postCodes": ["2401"]
+	},
+	{
+		"district": "Перник",
+		"place": "Радомир",
+		"neighborhood": "ж.к. Автогарата",
+		"postCodes": ["2400"]
+	},
+	{
+		"district": "Перник",
+		"place": "Радомир",
+		"neighborhood": "ж.к. Арката",
+		"postCodes": ["2400"]
+	},
+	{
+		"district": "Перник",
+		"place": "Радомир",
+		"neighborhood": "ж.к. Гърляница",
+		"postCodes": ["2400"]
+	},
+	{
+		"district": "Перник",
+		"place": "Радомир",
+		"neighborhood": "ж.к. Младост",
+		"postCodes": ["2400"]
+	},
+	{
+		"district": "Перник",
+		"place": "Радомир",
+		"neighborhood": "ж.к. Ное",
+		"postCodes": ["2400"]
+	},
+	{
+		"district": "Перник",
+		"place": "Радомир",
+		"neighborhood": "ж.к. Мечта",
+		"postCodes": ["2403"]
+	},
+	{
+		"district": "Перник",
+		"place": "Радомир",
+		"neighborhood": "ж.к. Тракия",
+		"postCodes": ["2403"]
+	},
+	{
+		"district": "Перник",
+		"place": "Трън",
+		"neighborhood": "кв. Мурговица",
+		"postCodes": ["2460"]
+	},
+	{
+		"district": "Перник",
+		"place": "Червена могила",
+		"neighborhood": "кв. Индустриална зона",
+		"postCodes": ["2402"]
+	},
+	{
+		"district": "Плевен",
+		"place": "Плевен",
+		"neighborhood": "ж.к. Сторгозия",
+		"postCodes": ["5802"]
+	},
+	{
+		"district": "Плевен",
+		"place": "Плевен",
+		"neighborhood": "ж.к. Дружба",
+		"postCodes": ["5806"]
+	},
+	{
+		"district": "Плевен",
+		"place": "Плевен",
+		"neighborhood": "ж.к. Сторгозия",
+		"postCodes": ["5804", "5801"]
+	},
+	{
+		"district": "Плевен",
+		"place": "Плевен",
+		"neighborhood": "ж.к. Мара Денчева",
+		"postCodes": ["5805"]
+	},
+	{
+		"district": "Плевен",
+		"place": "Червен бряг",
+		"neighborhood": "кв. 5 - ти",
+		"postCodes": ["5981"]
+	},
+	{
+		"district": "Пловдив",
+		"place": "Пловдив",
+		"neighborhood": "ж.к. Тракия",
+		"postCodes": ["4023", "4024", "4008"]
+	},
+	{
+		"district": "Разград",
+		"place": "Разград",
+		"neighborhood": "ж.к. Васил Левски",
+		"postCodes": ["7200"]
+	},
+	{
+		"district": "Разград",
+		"place": "Разград",
+		"neighborhood": "ж.к. Лудогорие",
+		"postCodes": ["7200"]
+	},
+	{
+		"district": "Разград",
+		"place": "Разград",
+		"neighborhood": "ж.к. Освобождение",
+		"postCodes": ["7200"]
+	},
+	{
+		"district": "Разград",
+		"place": "Разград",
+		"neighborhood": "ж.к. Орел",
+		"postCodes": ["7205"]
+	},
+	{
+		"district": "Разград",
+		"place": "Разград",
+		"neighborhood": "ж.к. Житница",
+		"postCodes": ["7205"]
+	},
+	{
+		"district": "Русе",
+		"place": "Бяла",
+		"neighborhood": "кв. Освобождение",
+		"postCodes": ["7100"]
+	},
+	{
+		"district": "Русе",
+		"place": "Бяла",
+		"neighborhood": "кв. Д З С",
+		"postCodes": ["7100"]
+	},
+	{
+		"district": "Русе",
+		"place": "Русе",
+		"neighborhood": "кв. Средна кула",
+		"postCodes": ["7008"]
+	},
+	{
+		"district": "Русе",
+		"place": "Русе",
+		"neighborhood": "кв. Долапите",
+		"postCodes": ["7010"]
+	},
+	{
+		"district": "Русе",
+		"place": "Русе",
+		"neighborhood": "кв. Дружба",
+		"postCodes": ["7015"]
+	},
+	{
+		"district": "Русе",
+		"place": "Русе",
+		"neighborhood": "кв. Здравец",
+		"postCodes": ["7005"]
+	},
+	{
+		"district": "Русе",
+		"place": "Русе",
+		"neighborhood": "кв. Родина",
+		"postCodes": ["7006"]
+	},
+	{
+		"district": "Русе",
+		"place": "Русе",
+		"neighborhood": "кв. Чародейка север",
+		"postCodes": ["7018"]
+	},
+	{
+		"district": "Русе",
+		"place": "Русе",
+		"neighborhood": "кв. Здравец изток",
+		"postCodes": ["7013"]
+	},
+	{
+		"district": "Русе",
+		"place": "Русе",
+		"neighborhood": "кв. Възраждане",
+		"postCodes": ["7020"]
+	},
+	{
+		"district": "Русе",
+		"place": "Русе",
+		"neighborhood": "кв. Чародейка юг",
+		"postCodes": ["7019"]
+	},
+	{
+		"district": "Русе",
+		"place": "Русе",
+		"neighborhood": " Русенски",
+		"postCodes": ["7017"]
+	},
+	{
+		"district": "Русе",
+		"place": "Русе",
+		"neighborhood": "кв. Хаджи Генова Чешма",
+		"postCodes": ["7013"]
+	},
+	{
+		"district": "Русе",
+		"place": "Русе",
+		"neighborhood": "кв. Зравец",
+		"postCodes": ["7005"]
+	},
+	{
+		"district": "Русе",
+		"place": "Русе",
+		"neighborhood": "кв. Образцов Чифлик",
+		"postCodes": ["7007"]
+	},
+	{
+		"district": "Силистра",
+		"place": "Силистра",
+		"neighborhood": "ж.к. Север",
+		"postCodes": ["7505"]
+	},
+	{
+		"district": "Силистра",
+		"place": "Силистра",
+		"neighborhood": "ж.к. Юг",
+		"postCodes": ["7505"]
+	},
+	{
+		"district": "Силистра",
+		"place": "Тутракан",
+		"neighborhood": "кв. Възход",
+		"postCodes": ["7601"]
+	},
+	{
+		"district": "Сливен",
+		"place": "Нова Загора",
+		"neighborhood": "кв. Загоре",
+		"postCodes": ["8900"]
+	},
+	{
+		"district": "Сливен",
+		"place": "Сливен",
+		"neighborhood": "кв. Българка",
+		"postCodes": ["8808"]
+	},
+	{
+		"district": "Сливен",
+		"place": "Сливен",
+		"neighborhood": "кв. Даме Груев",
+		"postCodes": ["8803"]
+	},
+	{
+		"district": "Сливен",
+		"place": "Сливен",
+		"neighborhood": "кв. Дружба",
+		"postCodes": ["8806"]
+	},
+	{
+		"district": "Сливен",
+		"place": "Сливен",
+		"neighborhood": "кв. Клуцохор",
+		"postCodes": ["8800"]
+	},
+	{
+		"district": "Сливен",
+		"place": "Сливен",
+		"neighborhood": "кв. Колю Фичето",
+		"postCodes": ["8802"]
+	},
+	{
+		"district": "Сливен",
+		"place": "Сливен",
+		"neighborhood": "кв. Младост",
+		"postCodes": ["8806"]
+	},
+	{
+		"district": "Сливен",
+		"place": "Сливен",
+		"neighborhood": "кв. Република",
+		"postCodes": ["8802"]
+	},
+	{
+		"district": "Сливен",
+		"place": "Сливен",
+		"neighborhood": "ж.к. Сини камъни",
+		"postCodes": ["8811", "8808"]
+	},
+	{
+		"district": "Сливен",
+		"place": "Сливен",
+		"neighborhood": "ж.к. Стоян Заимов",
+		"postCodes": ["8804"]
+	},
+	{
+		"district": "Смолян",
+		"place": "Смолян",
+		"neighborhood": "кв. Смолян",
+		"postCodes": ["4701", "4703"]
+	},
+	{
+		"district": "Смолян",
+		"place": "Смолян",
+		"neighborhood": "кв. Устово",
+		"postCodes": ["4702"]
+	},
+	{
+		"district": "Смолян",
+		"place": "Смолян",
+		"neighborhood": "кв. Райково",
+		"postCodes": ["4701"]
+	},
+	{
+		"district": "Смолян",
+		"place": "Смолян",
+		"neighborhood": "кв. Смолян",
+		"postCodes": ["4700"]
+	},
+	{
+		"district": "Смолян",
+		"place": "Смолян",
+		"neighborhood": "кв. Езерово",
+		"postCodes": ["4703"]
+	},
+	{
+		"district": "Смолян",
+		"place": "Смолян",
+		"neighborhood": "кв. Райково",
+		"postCodes": ["4702"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Симеоново",
+		"postCodes": ["1434"]
+	},
+	{
+		"district": "София",
+		"place": "Банкя",
+		"neighborhood": "в.з. Иваняне",
+		"postCodes": ["1320"]
+	},
+	{
+		"district": "София",
+		"place": "Банкя",
+		"neighborhood": " Михайлово",
+		"postCodes": ["1320"]
+	},
+	{
+		"district": "София",
+		"place": "Банкя",
+		"neighborhood": "кв. Вердикал",
+		"postCodes": ["1320"]
+	},
+	{
+		"district": "София",
+		"place": "Банкя",
+		"neighborhood": "кв. Градоман",
+		"postCodes": ["1320"]
+	},
+	{
+		"district": "София",
+		"place": "Банкя",
+		"neighborhood": "кв. Изгрев",
+		"postCodes": ["1320"]
+	},
+	{
+		"district": "София",
+		"place": "Банкя",
+		"neighborhood": "кв. Селище",
+		"postCodes": ["1320"]
+	},
+	{
+		"district": "София",
+		"place": "Банкя",
+		"neighborhood": "кв. Чаушица",
+		"postCodes": ["1320"]
+	},
+	{
+		"district": "София",
+		"place": "Бистрица",
+		"neighborhood": " махала",
+		"postCodes": ["1444"]
+	},
+	{
+		"district": "София",
+		"place": "Бистрица",
+		"neighborhood": " Манастира",
+		"postCodes": ["1444"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Ботунец",
+		"postCodes": ["1870"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Бояна",
+		"postCodes": ["1616"]
+	},
+	{
+		"district": "София",
+		"place": "Владая",
+		"neighborhood": "в.з. Приплат",
+		"postCodes": ["1641"]
+	},
+	{
+		"district": "София",
+		"place": "Владая",
+		"neighborhood": " Красная звезда",
+		"postCodes": ["1641"]
+	},
+	{
+		"district": "София",
+		"place": "Владая",
+		"neighborhood": " Станьово",
+		"postCodes": ["1641"]
+	},
+	{
+		"district": "София",
+		"place": "Волуяк",
+		"neighborhood": " Волуяк - гара",
+		"postCodes": ["1346"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Враждебна",
+		"postCodes": ["1839"]
+	},
+	{
+		"district": "София",
+		"place": "Герман",
+		"neighborhood": "кв. Враня",
+		"postCodes": ["1186"]
+	},
+	{
+		"district": "София",
+		"place": "Герман",
+		"neighborhood": "кв. Курията",
+		"postCodes": ["1186"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Горна Баня",
+		"postCodes": ["1614"]
+	},
+	{
+		"district": "София",
+		"place": "Горни Богров",
+		"neighborhood": "махала Долна махала",
+		"postCodes": ["1806"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Горубляне",
+		"postCodes": ["1138"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "ж.к. Експериментален",
+		"postCodes": ["1138"]
+	},
+	{
+		"district": "София",
+		"place": "Доброславци",
+		"neighborhood": "местност Герена",
+		"postCodes": ["1247"]
+	},
+	{
+		"district": "София",
+		"place": "Доброславци",
+		"neighborhood": " Мегдана",
+		"postCodes": ["1247"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Драгалевци",
+		"postCodes": ["1415"]
+	},
+	{
+		"district": "София",
+		"place": "Железница",
+		"neighborhood": "махала Велчева",
+		"postCodes": ["1475"]
+	},
+	{
+		"district": "София",
+		"place": "Железница",
+		"neighborhood": "махала Ковачки кошари",
+		"postCodes": ["1475"]
+	},
+	{
+		"district": "София",
+		"place": "Железница",
+		"neighborhood": "махала Славкова",
+		"postCodes": ["1475"]
+	},
+	{
+		"district": "София",
+		"place": "Железница",
+		"neighborhood": "махала Турмачка",
+		"postCodes": ["1475"]
+	},
+	{
+		"district": "София",
+		"place": "Железница",
+		"neighborhood": "махала Цареви кошари",
+		"postCodes": ["1475"]
+	},
+	{
+		"district": "София",
+		"place": "Железница",
+		"neighborhood": "махала Чаршийска",
+		"postCodes": ["1475"]
+	},
+	{
+		"district": "София",
+		"place": "Железница",
+		"neighborhood": "махала Чемерник",
+		"postCodes": ["1475"]
+	},
+	{
+		"district": "София",
+		"place": "Желява",
+		"neighborhood": "местност Лозята",
+		"postCodes": ["1807"]
+	},
+	{
+		"district": "София",
+		"place": "Желява",
+		"neighborhood": "местност Чунгол",
+		"postCodes": ["1807"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Илиянци",
+		"postCodes": ["1271"]
+	},
+	{
+		"district": "София",
+		"place": "Казичене",
+		"neighborhood": " Видните квартал",
+		"postCodes": ["1532"]
+	},
+	{
+		"district": "София",
+		"place": "Кокаляне",
+		"neighborhood": "в.з. Китката",
+		"postCodes": ["1191"]
+	},
+	{
+		"district": "София",
+		"place": "Кокаляне",
+		"neighborhood": " Кокаляне ВЕЦ",
+		"postCodes": ["1191"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Кремиковци",
+		"postCodes": ["1849"]
+	},
+	{
+		"district": "София",
+		"place": "Лозен",
+		"neighborhood": "в.з. Четарлъка",
+		"postCodes": ["1151"]
+	},
+	{
+		"district": "София",
+		"place": "Мърчаево",
+		"neighborhood": "махала Бурновска",
+		"postCodes": ["1696"]
+	},
+	{
+		"district": "София",
+		"place": "Мърчаево",
+		"neighborhood": "махала Толумска махала",
+		"postCodes": ["1696"]
+	},
+	{
+		"district": "София",
+		"place": "Нови Искър",
+		"neighborhood": " Военни жилища",
+		"postCodes": ["1281"]
+	},
+	{
+		"district": "София",
+		"place": "Нови Искър",
+		"neighborhood": " ДКЗ Ал.Войков",
+		"postCodes": ["1281"]
+	},
+	{
+		"district": "София",
+		"place": "Нови Искър",
+		"neighborhood": "кв. Кумарица",
+		"postCodes": ["1281"]
+	},
+	{
+		"district": "София",
+		"place": "Панчарево",
+		"neighborhood": "местност Дебело гуно",
+		"postCodes": ["1137"]
+	},
+	{
+		"district": "София",
+		"place": "Панчарево",
+		"neighborhood": "местност Косанин дол",
+		"postCodes": ["1137"]
+	},
+	{
+		"district": "София",
+		"place": "Панчарево",
+		"neighborhood": "местност Криво торище",
+		"postCodes": ["1137"]
+	},
+	{
+		"district": "София",
+		"place": "Панчарево",
+		"neighborhood": "местност Лозето",
+		"postCodes": ["1137"]
+	},
+	{
+		"district": "София",
+		"place": "Панчарево",
+		"neighborhood": "кв. Мечта",
+		"postCodes": ["1137"]
+	},
+	{
+		"district": "София",
+		"place": "Панчарево",
+		"neighborhood": " Пречиствателна станция",
+		"postCodes": ["1137"]
+	},
+	{
+		"district": "София",
+		"place": "Панчарево",
+		"neighborhood": "ж.к. София Вилидж",
+		"postCodes": ["1137"]
+	},
+	{
+		"district": "София",
+		"place": "Панчарево",
+		"neighborhood": "местност Градище",
+		"postCodes": ["1137"]
+	},
+	{
+		"district": "София",
+		"place": "Световрачене",
+		"neighborhood": " Могилата",
+		"postCodes": ["1252"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Сеславци",
+		"postCodes": ["1808"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Хладилника",
+		"postCodes": ["1407"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": " Връбница",
+		"postCodes": ["1231"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Барите",
+		"postCodes": ["1632"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Факултета",
+		"postCodes": ["1373"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "местност Под белата вода",
+		"postCodes": ["1619"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": " ЖП спирка",
+		"postCodes": ["1574"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": " Аерогара",
+		"postCodes": ["1540"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Банишора",
+		"postCodes": ["1233"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Баталова воденица",
+		"postCodes": ["1379"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Белите брези",
+		"postCodes": ["1680"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Бенковски",
+		"postCodes": ["1278"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Биримирци",
+		"postCodes": ["1278"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "ж.к. Борово",
+		"postCodes": ["1680", "1618"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Бузема",
+		"postCodes": ["1618"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "ж.к. Бъкстон",
+		"postCodes": ["1618"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Витоша",
+		"postCodes": ["1700"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Витоша парк",
+		"postCodes": ["1756"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": " Военни общежития",
+		"postCodes": ["1387"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Връбница",
+		"postCodes": ["1229"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "ж.к. Връбница І",
+		"postCodes": ["1229"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "ж.к. Връбница ІІ",
+		"postCodes": ["1231"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": " Гара Пионер",
+		"postCodes": ["1172"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": " Гара Север",
+		"postCodes": ["1220"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Гевгелийски",
+		"postCodes": ["1309"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Гео Милев",
+		"postCodes": ["1113"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Горски разсадник",
+		"postCodes": ["1619"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "ж.к. Гоце Делчев",
+		"postCodes": ["1404", "1680"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "ж.к. Градина",
+		"postCodes": ["1700"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Дианабад",
+		"postCodes": ["1172"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Димитър Миленков",
+		"postCodes": ["1528"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Долни Смърдан",
+		"postCodes": ["1373"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Дружба І",
+		"postCodes": ["1592"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Дружба ІІ",
+		"postCodes": ["1582"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Дървеница",
+		"postCodes": ["1756"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "местност Егреците",
+		"postCodes": ["1619"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": " ЖП Фондови жилища",
+		"postCodes": ["1233"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Западен парк",
+		"postCodes": ["1373"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Захарна фабрика",
+		"postCodes": ["1345"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Земляне",
+		"postCodes": ["1618"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Зона Б 18",
+		"postCodes": ["1309"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Зона Б 19",
+		"postCodes": ["1309"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Зона Б 3",
+		"postCodes": ["1303"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Зона Б 4",
+		"postCodes": ["1303"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Зона Б 5",
+		"postCodes": ["1303"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": " Зоопарк",
+		"postCodes": ["1407"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Иван Вазов",
+		"postCodes": ["1408"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Изгрев",
+		"postCodes": ["1172"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Изток",
+		"postCodes": ["1113"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Илинден",
+		"postCodes": ["1309"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "в.з. Килиите",
+		"postCodes": ["1619"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Княжево",
+		"postCodes": ["1619"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "ж.к. Красна поляна",
+		"postCodes": ["1330", "1373"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Красно село",
+		"postCodes": ["1618", "1680"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Лагера",
+		"postCodes": ["1612"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Левски зона В и Г",
+		"postCodes": ["1836"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Люлин І",
+		"postCodes": ["1336"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Люлин ІІ",
+		"postCodes": ["1336"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Люлин ІІІ",
+		"postCodes": ["1336"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Люлин ІV",
+		"postCodes": ["1359"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Люлин V",
+		"postCodes": ["1359"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Люлин VІ",
+		"postCodes": ["1336"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Люлин VІІ",
+		"postCodes": ["1324"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Люлин VІІІ",
+		"postCodes": ["1324"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Люлин ІХ",
+		"postCodes": ["1324"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Люлин Х",
+		"postCodes": ["1335"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Малашевци",
+		"postCodes": ["1225"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Малинова долина",
+		"postCodes": ["1756", "1700"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Малчика",
+		"postCodes": ["1360"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "ж.к. Манастира 1",
+		"postCodes": ["1756"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "ж.к. Манастира 2",
+		"postCodes": ["1756"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Манастирски ливади",
+		"postCodes": ["1404"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Металург",
+		"postCodes": ["1836"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Мирчо Драганов",
+		"postCodes": ["1407"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Младост І",
+		"postCodes": ["1750", "1784", "1797"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Младост ІА",
+		"postCodes": ["1729"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Младост ІІ",
+		"postCodes": ["1799"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Младост ІІІ",
+		"postCodes": ["1712"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Младост ІV",
+		"postCodes": ["1715"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Мотописта",
+		"postCodes": ["1404"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Мусагеница",
+		"postCodes": ["1797"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Надежда І",
+		"postCodes": ["1220"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Надежда ІІ",
+		"postCodes": ["1220"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Надежда ІІІ",
+		"postCodes": ["1229"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Надежда ІV",
+		"postCodes": ["1231"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Надежда V",
+		"postCodes": ["1229"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Надежда VІ",
+		"postCodes": ["1231"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Обеля",
+		"postCodes": ["1387"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Обеля І",
+		"postCodes": ["1387"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Обеля ІІ",
+		"postCodes": ["1326"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Овча купел І",
+		"postCodes": ["1632", "1618"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Овча купел ІІ",
+		"postCodes": ["1632"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Орландовци",
+		"postCodes": ["1225"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Павлово",
+		"postCodes": ["1618"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Подуяне",
+		"postCodes": ["1505"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Полигона",
+		"postCodes": ["1750"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Работнически жилища",
+		"postCodes": ["1309"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Разсадника",
+		"postCodes": ["1309", "1330", "1373"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Република",
+		"postCodes": ["1331"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "ж.к. Света Магдалена",
+		"postCodes": ["1756"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Света Троица",
+		"postCodes": ["1309"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Свобода",
+		"postCodes": ["1231", "1220"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Северен парк",
+		"postCodes": ["1231"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Сердика",
+		"postCodes": ["1379", "1303"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "ж.к. Славия",
+		"postCodes": ["1618", "1612"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Слатина",
+		"postCodes": ["1574"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Слатински редут",
+		"postCodes": ["1505"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "местност Смърдана местост",
+		"postCodes": ["1324"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "ж.к. София парк",
+		"postCodes": ["1166"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Стефан Караджа",
+		"postCodes": ["1510"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": " Столичен колодрум",
+		"postCodes": ["1164"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "ж.к. Стрелбище",
+		"postCodes": ["1404", "1408"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Студентски парк",
+		"postCodes": ["1700"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Студентски град",
+		"postCodes": ["1700"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "ж.к. Сухата река",
+		"postCodes": ["1505", "1517"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Сърдарица",
+		"postCodes": ["1407"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": " Тенис зала",
+		"postCodes": ["1113"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": " Тенис кортове Левски",
+		"postCodes": ["1164"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": " Тенис кортове ЦСКА",
+		"postCodes": ["1164"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": " Тенис кортове Академик",
+		"postCodes": ["1113"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Толева махала",
+		"postCodes": ["1331"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Толстой",
+		"postCodes": ["1220"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Фондови жилища",
+		"postCodes": ["1233"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Хаджи Димитър",
+		"postCodes": ["1510"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Ханчето",
+		"postCodes": ["1756"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Хиподрума",
+		"postCodes": ["1612"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Христо Ботев",
+		"postCodes": ["1517"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Христо Смирненски",
+		"postCodes": ["1574"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": " Централна гара",
+		"postCodes": ["1202"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": " Южен парк",
+		"postCodes": ["1408", "1421"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Яворов",
+		"postCodes": ["1124", "1111"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Суходол",
+		"postCodes": ["1362"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Требич",
+		"postCodes": ["1298"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Филиповци",
+		"postCodes": ["1390"]
+	},
+	{
+		"district": "София",
+		"place": "София",
+		"neighborhood": "кв. Челопечене",
+		"postCodes": ["1853"]
+	},
+	{
+		"district": "София",
+		"place": "Яна",
+		"neighborhood": " Гара Яна",
+		"postCodes": ["1805"]
+	},
+	{
+		"district": "София област",
+		"place": "Костинброд",
+		"neighborhood": "кв. Зора",
+		"postCodes": ["2230"]
+	},
+	{
+		"district": "София област",
+		"place": "Самоков",
+		"neighborhood": "кв. Самоково",
+		"postCodes": ["2003"]
+	},
+	{
+		"district": "София област",
+		"place": "Самоков",
+		"neighborhood": "кв. Възраждане",
+		"postCodes": ["2000"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Гълъбово",
+		"neighborhood": "кв. Съединение",
+		"postCodes": ["6280"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Гълъбово",
+		"neighborhood": "кв. Строител",
+		"postCodes": ["6280"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Гълъбово",
+		"neighborhood": "кв. Митьо Станев",
+		"postCodes": ["6280"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Казанлък",
+		"neighborhood": "ж.к. Изток",
+		"postCodes": ["6102"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Казанлък",
+		"neighborhood": "кв. Васил Левски",
+		"postCodes": ["6103"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Стара Загора",
+		"neighborhood": "кв. Железник",
+		"postCodes": ["6014"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Стара Загора",
+		"neighborhood": "кв. Зора",
+		"postCodes": ["6011"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Стара Загора",
+		"neighborhood": "кв. Индустриален",
+		"postCodes": ["6000"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Стара Загора",
+		"neighborhood": "кв. Три чучура-север",
+		"postCodes": ["6013"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Стара Загора",
+		"neighborhood": "кв. Самара-1",
+		"postCodes": ["6009"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Стара Загора",
+		"neighborhood": "кв. Ел. подстанция",
+		"postCodes": ["6001"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Стара Загора",
+		"neighborhood": "кв. Казански",
+		"postCodes": ["6003"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Стара Загора",
+		"neighborhood": "кв. Дъбрава",
+		"postCodes": ["6004"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Стара Загора",
+		"neighborhood": "кв. Самара - 3",
+		"postCodes": ["6009"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Стара Загора",
+		"neighborhood": "кв. Три чучура-юг",
+		"postCodes": ["6010"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Стара Загора",
+		"neighborhood": "кв. Казански-запад",
+		"postCodes": ["6010"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Стара Загора",
+		"neighborhood": "кв. ВЕЦ",
+		"postCodes": ["6010"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Стара Загора",
+		"neighborhood": "кв. Голеш",
+		"postCodes": ["6011"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Стара Загора",
+		"neighborhood": "кв. Железник-Запад",
+		"postCodes": ["6014"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Стара Загора",
+		"neighborhood": " Студентски град",
+		"postCodes": ["6014"]
+	},
+	{
+		"district": "Стара Загора",
+		"place": "Стара Загора",
+		"neighborhood": " Тракийски Университет",
+		"postCodes": ["6014"]
+	},
+	{
+		"district": "Търговище",
+		"place": "Търговище",
+		"neighborhood": "кв. Въбел",
+		"postCodes": ["7701"]
+	},
+	{
+		"district": "Търговище",
+		"place": "Търговище",
+		"neighborhood": "кв. Бряг",
+		"postCodes": ["7704"]
+	},
+	{
+		"district": "Търговище",
+		"place": "Търговище",
+		"neighborhood": "инд.зона 29-ти януари",
+		"postCodes": ["7700"]
+	},
+	{
+		"district": "Търговище",
+		"place": "Търговище",
+		"neighborhood": "ж.к. Изток",
+		"postCodes": ["7700"]
+	},
+	{
+		"district": "Търговище",
+		"place": "Търговище",
+		"neighborhood": "кв. Калково",
+		"postCodes": ["7700"]
+	},
+	{
+		"district": "Търговище",
+		"place": "Търговище",
+		"neighborhood": "ж.к. Запад-3",
+		"postCodes": ["7702"]
+	},
+	{
+		"district": "Търговище",
+		"place": "Търговище",
+		"neighborhood": "ж.к. Запад-1",
+		"postCodes": ["7705"]
+	},
+	{
+		"district": "Търговище",
+		"place": "Търговище",
+		"neighborhood": "ж.к. Запад-2",
+		"postCodes": ["7705"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Димитровград",
+		"neighborhood": " Център",
+		"postCodes": ["6400"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Димитровград",
+		"neighborhood": " Черноконево",
+		"postCodes": ["6402"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Димитровград",
+		"neighborhood": " Славянски",
+		"postCodes": ["6404"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Димитровград",
+		"neighborhood": " Марийно",
+		"postCodes": ["6401"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Димитровград",
+		"neighborhood": " Изгрев",
+		"postCodes": ["6406"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Димитровград",
+		"neighborhood": " Вулкан",
+		"postCodes": ["6401"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Димитровград",
+		"neighborhood": " Васил Левски",
+		"postCodes": ["6400"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Димитровград",
+		"neighborhood": " Каменец",
+		"postCodes": ["6400"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Димитровград",
+		"neighborhood": " Индустриална зона",
+		"postCodes": ["6400"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Дружба",
+		"postCodes": ["6300"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Република",
+		"postCodes": ["6304"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Хисаря",
+		"postCodes": ["6304"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Болярово",
+		"postCodes": ["6305"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Училищни",
+		"postCodes": ["6300"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Младежки хълм",
+		"postCodes": ["6300"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Хисаря",
+		"postCodes": ["6302"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Дружба",
+		"postCodes": ["6303"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Воеводски",
+		"postCodes": ["6303"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Любен Каравелов",
+		"postCodes": ["6301"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Тракийски",
+		"postCodes": ["6302"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Воеводски",
+		"postCodes": ["6300"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Стари",
+		"postCodes": ["6304"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Македонски",
+		"postCodes": ["6302"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Овчарски",
+		"postCodes": ["6302"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Македонски",
+		"postCodes": ["6300"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Тракийски",
+		"postCodes": ["6304"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Овчарски",
+		"postCodes": ["6300"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Каменни",
+		"postCodes": ["6301"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Възраждане",
+		"postCodes": ["6304"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Ручока",
+		"postCodes": ["6301"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Куба",
+		"postCodes": ["6300"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Градински",
+		"postCodes": ["6301"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Дружба",
+		"postCodes": ["6304"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Стари",
+		"postCodes": ["6300"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Поройни",
+		"postCodes": ["6301"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Овчарски",
+		"postCodes": ["6304"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Грънчарски",
+		"postCodes": ["6300"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Бели Кладенец",
+		"postCodes": ["6300", "6302"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Бели кладенец",
+		"postCodes": ["6300", "6301"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Ручока",
+		"postCodes": ["6303"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Освобождение",
+		"postCodes": ["6300"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Тракийски",
+		"postCodes": ["6301"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Бели кладенец",
+		"postCodes": ["6302"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Изгрев",
+		"postCodes": ["6302"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Бели кладенец",
+		"postCodes": ["6304"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Училищни",
+		"postCodes": ["6301"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Стари",
+		"postCodes": ["6303"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Изгрев",
+		"postCodes": ["6304"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Младежки хълм",
+		"postCodes": ["6302"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Каменни",
+		"postCodes": ["6300"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Хисаря",
+		"postCodes": ["6300"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Изгрев",
+		"postCodes": ["6300"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Тракийски",
+		"postCodes": ["6300"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Войнишки",
+		"postCodes": ["6304"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Дружба",
+		"postCodes": ["6301"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "кв. Войнишки",
+		"postCodes": ["6300"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "ж.к. Бадема",
+		"postCodes": ["6301"]
+	},
+	{
+		"district": "Хасково",
+		"place": "Хасково",
+		"neighborhood": "ж.к. Орфей",
+		"postCodes": ["6303"]
+	},
+	{
+		"district": "Шумен",
+		"place": "Велики Преслав",
+		"neighborhood": "кв. Кирково",
+		"postCodes": ["9851", "9850"]
+	},
+	{
+		"district": "Шумен",
+		"place": "Шумен",
+		"neighborhood": "кв. Дивдядово",
+		"postCodes": ["9706"]
+	},
+	{
+		"district": "Шумен",
+		"place": "Шумен",
+		"neighborhood": "кв. Макак",
+		"postCodes": ["9711"]
+	},
+	{
+		"district": "Шумен",
+		"place": "Шумен",
+		"neighborhood": "кв. Мътница",
+		"postCodes": ["9709"]
+	},
+	{
+		"district": "Шумен",
+		"place": "Шумен",
+		"neighborhood": "ж.к. Херсон",
+		"postCodes": ["9701"]
+	},
+	{
+		"district": "Шумен",
+		"place": "Шумен",
+		"neighborhood": "кв. Дивдядово",
+		"postCodes": ["9705"]
+	},
+	{
+		"district": "Ямбол",
+		"place": "Елхово",
+		"neighborhood": "ж.к. Изгрев",
+		"postCodes": ["8700"]
+	},
+	{
+		"district": "Ямбол",
+		"place": "Ямбол",
+		"neighborhood": "ж.к. Васил Левски",
+		"postCodes": ["8600"]
+	},
+	{
+		"district": "Ямбол",
+		"place": "Ямбол",
+		"neighborhood": "ж.к. Възраждане",
+		"postCodes": ["8600"]
+	},
+	{
+		"district": "Ямбол",
+		"place": "Ямбол",
+		"neighborhood": "ж.к. Георги Бенковски",
+		"postCodes": ["8607"]
+	},
+	{
+		"district": "Ямбол",
+		"place": "Ямбол",
+		"neighborhood": "ж.к. Граф Игнатиев",
+		"postCodes": ["8602"]
+	},
+	{
+		"district": "Ямбол",
+		"place": "Ямбол",
+		"neighborhood": "ж.к. Диана",
+		"postCodes": ["8602"]
+	},
+	{
+		"district": "Ямбол",
+		"place": "Ямбол",
+		"neighborhood": "ж.к. Д-р Дончев",
+		"postCodes": ["8602", "8600"]
+	},
+	{
+		"district": "Ямбол",
+		"place": "Ямбол",
+		"neighborhood": "ж.к. Златен рог",
+		"postCodes": ["8606"]
+	},
+	{
+		"district": "Ямбол",
+		"place": "Ямбол",
+		"neighborhood": "ж.к. Зорница",
+		"postCodes": ["8602"]
+	},
+	{
+		"district": "Ямбол",
+		"place": "Ямбол",
+		"neighborhood": "кв. КОС",
+		"postCodes": ["8600"]
+	},
+	{
+		"district": "Ямбол",
+		"place": "Ямбол",
+		"neighborhood": "ж.к. Райна Княгиня",
+		"postCodes": ["8607"]
+	},
+	{
+		"district": "Ямбол",
+		"place": "Ямбол",
+		"neighborhood": "ж.к. Хале",
+		"postCodes": ["8602"]
+	},
+	{
+		"district": "Ямбол",
+		"place": "Ямбол",
+		"neighborhood": "ж.к. Христо Ботев",
+		"postCodes": ["8607"]
+	},
+	{
+		"district": "Ямбол",
+		"place": "Ямбол",
+		"neighborhood": "ж.к. Яворов",
+		"postCodes": ["8606", "8601"]
+	}
+]

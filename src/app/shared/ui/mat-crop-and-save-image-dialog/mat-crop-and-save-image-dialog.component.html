@@ -1,0 +1,36 @@
+<div class="main-content-container text-center">
+	<div>
+		<mat-icon id="close-icon" (click)="closeDialog()">close</mat-icon>
+		<div class="container mt-5 text-center">
+			<div class="col-md-8">
+				<image-cropper
+					[imageChangedEvent]="data.imageChangeEvent"
+					[maintainAspectRatio]="true"
+					[aspectRatio]="1"
+					[resizeToWidth]="256"
+					format="png"
+					(imageCropped)="imageCropped($event)"
+					(imageLoaded)="imageLoaded()"
+					(cropperReady)="cropperReady()"
+					(loadImageFailed)="loadImageFailed()"
+					roundCropper="true"
+					imageAltText="Profile picture"
+					transform="true"
+				>
+					<!-- hideResizeSquares=true TO BE ADDED FOR MOBILE ONLY-->
+				</image-cropper>
+			</div>
+			<!-- <div class="col-md-4">
+        <h6>Image Preview</h6>
+        <img alt="test" [src]="cropImgPreview" />
+      </div> -->
+		</div>
+	</div>
+	<button
+		mat-flat-button
+		id="save-crop-image-dialog-button"
+		[mat-dialog-close]="croppedImage"
+	>
+		SAVE
+	</button>
+</div>

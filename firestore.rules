@@ -1,0 +1,347 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId} {
+		allow list: if isAuthenticated() && isAdminUser() && isListQueryValid(50)
+    	allow get: if isAuthenticated()
+      					&& isUserExisting(userId)
+      					&& (isSameUserId(userId)
+                    	|| isAdminUser()) // Check if the user is of role Owner or is the same user that requested
+                   // Check if the user is of role Owner or is the same user that requested
+    	allow create: if isAuthenticated()
+						&& isSameUserId(userId)
+						// && isEmailVerified()
+						&& !isUserExisting(userId)
+						// && verifyFields(['firstName', 'country', 'place']);
+
+    	allow update: if isAuthenticated()
+						&& isUserExisting(userId)
+						&& (
+							(isSameUserId(userId)
+								&& isEmailVerified()
+							)
+							|| isAdminUser()
+						) // Check if the user is of role Owner or is the same user that requested
+						&& request.resource.data.email == resource.data.email	// Update the user only if the email is not changed
+						&& (
+							(request.resource.data.role == 'admin' || request.resource.data.role == 'user' || request.resource.data.role == 'company_owner')
+								&& resource.data.role != 'owner'
+							) || request.resource.data.role == resource.data.role
+						// && (request.resource.data.role == 'user' || request.resource.data.role == 'admin' && resource.data.role != 'owner')
+							//  Check if there is Role in the request, if there is, checking if the user is with role Owner
+						&& verifyFields([]);
+
+		allow delete: if isAuthenticated()
+						&& (isSameUserId(userId) && isEmailVerified() || isAdminUser())
+						&& isNotResourceOwner(userId); // Prevents 'owner' deletion, but see function comment.
+
+
+		match /userAddresses/{addressId} {
+					allow read,
+						create,
+						update,
+						delete: if isAuthenticated()
+									&& isUserExisting(request.auth.uid)
+									&& (
+										(isSameUserId(userId)
+											&& isEmailVerified()
+										)
+										|| isAdminUser()
+									); // Check if the user is of role Owner or is the same user that requested
+			}
+    }
+
+    match /applicationRoles/{userId} {
+      allow read: if isAuthenticated()
+	              		&& isUserExisting(userId)
+      					&& isAdminUser()
+	  allow delete: if isAuthenticated()
+			            // && isDifferentserId(userId)
+							&& (
+							(isSameUserId(userId)
+								&& isEmailVerified()
+							)
+							|| isAdminUser()
+						) // Check if the user is of role Owner or is the same user that requested
+						&& get(/databases/$(database)/documents/users/$(userId)).data.role != 'owner';
+      allow create, update: if isAuthenticated()
+            			&& isDifferentserId(userId)
+						&& isUserExisting(userId)
+      					&& isAdminUser()
+						&& get(/databases/$(database)/documents/users/$(userId)).data.role != 'owner';
+    }
+
+    match /companies/{companyId} {
+	  allow list: if isAuthenticated()
+            			&& isUserExisting(request.auth.uid)
+						// && (isAdminUser() || (isCompanyAdminUser() && resource.data.ownerUID == request.auth.uid))
+						&& (isAdminUser() || (isCompanyAdminUser()))
+						&& isListQueryValid(50)
+      allow get,
+            update,
+            delete: if isAuthenticated()
+            			&& isUserExisting(request.auth.uid)
+						&& (isAdminUser() || isCompanyAdmin(companyId))
+	  allow create: if isAuthenticated()
+            			&& isUserExisting(request.auth.uid)
+						&& (isAdminUser() || isCompanyAdminUser())
+		match /companyRoles/{userId} {
+			allow get: if isAuthenticated() && (isAdminUser() || isCompanyAdmin(companyId))
+			allow list: if isAuthenticated() && (isAdminUser() || isCompanyAdmin(companyId))
+						//  && isListQueryValid(500) // If this will be used, to add limit in Angular
+			allow create: if isAuthenticated() && (isAdminUser() || isCompanyAdminUser())
+			allow update: if isAuthenticated() && (isAdminUser() || isCompanyAdmin(companyId))
+			allow delete: if isAuthenticated() && (isAdminUser() || isCompanyOwner(companyId))
+		}
+    }
+
+	match /companiesNames/{companyName} {
+		allow list: if isAuthenticated() && (isAdminUser() || isCompanyAdminUser()) && isListQueryValid(25);
+		allow get: if isAuthenticated() && (isAdminUser() || isCompanyAdmin(resource.data.companyUID))
+				&& isValidName(companyName);
+		allow create: if isAuthenticated() && (isAdminUser() || isCompanyAdminUser())
+					&& (isValidName(companyName) && isCompanyNameAvailable(companyName))
+		allow update: if isAuthenticated() && (isAdminUser() || isCompanyAdmin(resource.data.companyUID))
+					&& (isValidName(companyName) && isCompanyNameAvailable(companyName))
+		allow delete: if isAuthenticated() && (isAdminUser() || isCompanyOwner(resource.data.companyUID))
+	}
+
+	match /companiesEIK/{companyEIK} {
+		allow list: if isAuthenticated() && (isAdminUser() || isCompanyAdminUser()) && isListQueryValid(25)
+		allow get: if isAuthenticated() && (isAdminUser() || isCompanyAdmin(resource.data.companyUID))
+					&& isValidCompanyEIK(companyEIK);
+		allow create: if isAuthenticated() && (isAdminUser() || isCompanyAdminUser())
+					&& (isValidCompanyEIK(companyEIK) && isCompanyEIKAvailable(companyEIK))
+		allow update: if isAuthenticated() && (isAdminUser() || isCompanyAdmin(resource.data.companyUID))
+					&& (isValidCompanyEIK(companyEIK) && isCompanyEIKAvailable(companyEIK))
+		allow delete: if isAuthenticated() && (isAdminUser() || isCompanyOwner(resource.data.companyUID))
+	}
+
+	match /companiesPendingReviews/{companyId} {
+		allow list: if isAuthenticated() && (isAdminUser() || isCompanyAdminUser()) && isListQueryValid(25)
+		allow get: if isAuthenticated() && (isAdminUser() || isCompanyAdmin(companyId))
+		allow create, update: if isAuthenticated()
+								&& (isAdminUser() || isCompanyAdmin(companyId))
+		allow delete: if isAuthenticated() && (isAdminUser() || isCompanyOwner(companyId))
+	}
+
+    match /restaurants/{restaurantId} {
+	  allow list: if isAuthenticated()
+            			&& isUserExisting(request.auth.uid)
+						&& (isAdminUser() || isCompanyAdminUser() || isRestaurantAdminUser())
+						&& isListQueryValid(50)
+      allow get,
+            update,
+            delete: if isAuthenticated()
+            			&& isUserExisting(request.auth.uid)
+						&& (isAdminUser() || isRestaurantAdmin(restaurantId))
+	  allow create: if isAuthenticated()
+            			&& isUserExisting(request.auth.uid)
+						&& (isAdminUser() || isCompanyAdminUser() || isRestaurantAdminUser())
+		match /restaurantRoles/{userId} {
+			allow get: if isAuthenticated() && (isAdminUser() || isRestaurantAdmin(restaurantId))
+			allow list: if isAuthenticated() && (isAdminUser() || isRestaurantAdmin(restaurantId))
+						//  && isListQueryValid(500) // If this will be used, to add limit in Angular
+			allow create: if isAuthenticated() && (isAdminUser() || isCompanyAdminUser() || isRestaurantAdminUser())
+			allow update: if isAuthenticated() && (isAdminUser() || isRestaurantAdmin(restaurantId))
+			allow delete: if isAuthenticated() && (isAdminUser() || isRestaurantOwner(restaurantId))
+		}
+		match /restaurantItems/{itemId} {
+			allow get: if isAuthenticated() && (isAdminUser() || isRestaurantAdmin(restaurantId))
+			allow list: if isAuthenticated() && (isAdminUser() || isRestaurantAdmin(restaurantId))
+						//  && isListQueryValid(500) // If this will be used, to add limit in Angular
+			allow create: if isAuthenticated() && (isAdminUser() || isCompanyAdminUser() || isRestaurantAdminUser())
+			allow update: if isAuthenticated() && (isAdminUser() || isRestaurantAdmin(restaurantId))
+			allow delete: if isAuthenticated() && (isAdminUser() || isRestaurantOwner(restaurantId))
+		}
+		match /restaurantTables/{tableId} {
+			allow get: if isAuthenticated() && (isAdminUser() || isRestaurantAdmin(restaurantId))
+			allow list: if isAuthenticated() && (isAdminUser() || isRestaurantAdmin(restaurantId))
+						//  && isListQueryValid(500) // If this will be used, to add limit in Angular
+			allow create: if isAuthenticated() && (isAdminUser() || isCompanyAdminUser() || isRestaurantAdminUser())
+			allow update: if isAuthenticated() && (isAdminUser() || isRestaurantAdmin(restaurantId))
+			allow delete: if isAuthenticated() && (isAdminUser() || isRestaurantOwner(restaurantId))
+		}
+    }
+
+	match /restaurantsNames/{restaurantName} {
+		allow list: if isAuthenticated() && (isAdminUser() || isCompanyAdminUser() || isRestaurantAdminUser()) && isListQueryValid(25);
+		allow get: if isAuthenticated() && (isAdminUser() || isRestaurantAdmin(resource.data.restaurantUID))
+				&& isValidName(restaurantName);
+		allow create: if isAuthenticated() && (isAdminUser() || isCompanyAdminUser() || isRestaurantAdminUser())
+					&& (isValidName(restaurantName) && isRestaurantNameAvailable(restaurantName))
+		allow update: if isAuthenticated() && (isAdminUser() || isRestaurantAdmin(resource.data.restaurantUID))
+					&& (isValidName(restaurantName) && isRestaurantNameAvailable(restaurantName))
+		allow delete: if isAuthenticated() && (isAdminUser() || isRestaurantOwner(resource.data.restaurantUID))
+	}
+
+	match /restaurantsPendingReviews/{restaurantId} {
+		allow list: if isAuthenticated() && (isAdminUser() || isCompanyAdminUser() || isRestaurantAdminUser()) && isListQueryValid(25)
+		allow get: if isAuthenticated() && (isAdminUser() || isRestaurantAdmin(restaurantId))
+		allow create, update: if isAuthenticated()
+								&& (isAdminUser() || isRestaurantAdmin(restaurantId))
+		allow delete: if isAuthenticated() && (isAdminUser() || isRestaurantOwner(restaurantId))
+	}
+
+	match /generalItems/{itemId} {
+		allow list: if isAuthenticated() && isAdminUser() && isListQueryValid(25);
+		allow get: if isAuthenticated() && isAdminUser();
+		allow create: if isAuthenticated() && isAdminUser() && isValidName(request.resource.data.name)
+		allow update: if isAuthenticated() && isAdminUser()
+		allow delete: if isAuthenticated() && isAdminUser()
+	}
+
+
+
+    // NEW: Function to provide a basic check against deleting the primary 'owner'.
+    // Includes a critical comment explaining the limitations of Firestore rules
+    // for complex validation.
+    function isNotResourceOwner(userId) {
+      // !! IMPORTANT !!
+      // Firestore rules CANNOT perform queries across collections to check for dependencies.
+      // For example, we cannot query the 'companies' or 'restaurants' collection here
+      // to see if this userId is used as an 'ownerUID'.
+      // Therefore, this rule is INCOMPLETE for ensuring a user is not a resource owner.
+      // The primary security for this check MUST be handled in a trusted backend environment
+      // (like a Cloud Function) or, with less security, in the application's service logic
+      // before calling delete. This rule only prevents the deletion of a user with the 'owner'
+      // role, which is a basic safeguard.
+      return get(/databases/$(database)/documents/users/$(userId)).data.role != 'owner';
+    }
+	// Functions to validate authentication
+	function isAuthenticated() {
+		// Check if the request is authenticated
+		return request.auth != null;
+	}
+
+	function isEmailVerified() {
+		// return true // below is not working, to check
+		return request.auth.token.email_verified == true
+	}
+
+	function isSameUserId(userId) {
+		// Make sure the uid of the requesting user matches name of the user
+		// document. The wildcard expression {userId} makes the userId variable
+		// available in rules.
+		return request.auth.uid == userId;
+	}
+
+	function isDifferentserId(userId) {
+		// Make sure the uid of the requesting user matches name of the user
+		// document. The wildcard expression {userId} makes the userId variable
+		// available in rules.
+		return request.auth.uid != userId;
+	}
+
+    function isAdminUser() {
+	  return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'owner'
+		  || get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin'
+    }
+
+    function isCompanyAdminUser() {
+	  return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'company_owner'
+    }
+
+    function isRestaurantAdminUser() {
+	  return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'restaurant_owner'
+    }
+
+    function isCompanyAdmin(companyId) {
+		return get(/databases/$(database)/documents/companies/$(companyId)/companyRoles/$(request.auth.uid)).data.role == 'owner'
+			|| get(/databases/$(database)/documents/companies/$(companyId)/companyRoles/$(request.auth.uid)).data.role == 'admin'
+	//   return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'company_owner'
+    }
+
+   function isRestaurantAdmin(restaurantId) {
+		return get(/databases/$(database)/documents/restaurants/$(restaurantId)/restaurantRoles/$(request.auth.uid)).data.role == 'owner'
+			|| get(/databases/$(database)/documents/restaurants/$(restaurantId)/restaurantRoles/$(request.auth.uid)).data.role == 'admin'
+	//   return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'company_owner'
+    }
+
+   function isRestaurantOwner(restaurantId) {
+		return get(/databases/$(database)/documents/restaurants/$(restaurantId)/restaurantRoles/$(request.auth.uid)).data.role == 'owner'
+	//   return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'company_owner'
+    }
+
+
+    function isCompanyOwner(companyId) {
+		return get(/databases/$(database)/documents/companies/$(companyId)/companyRoles/$(request.auth.uid)).data.role == 'owner'
+		// return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'company_owner'
+    }
+
+	  // Functions to validate if user Exists. If not existing, it can be created.
+	function isUserExisting(userId) {
+		return exists(/databases/$(database)/documents/users/$(userId))
+	}
+
+	// List query permissions
+  	function isListQueryValid(limitSize) {
+		// https://medium.com/firelayer/save-money-on-the-list-query-in-firestore-26ef9bee5474
+		return request.query.limit <= limitSize
+	}
+
+	function isValidName(companyName) {
+		// https://stackoverflow.com/questions/47405774/cloud-firestore-enforcing-unique-user-names
+			return companyName.matches('^([a-zA-Zа-яА-Я0-9-_.]){5,50}$');
+	}
+
+	function isValidCompanyEIK(companyEIK) {
+		// https://stackoverflow.com/questions/47405774/cloud-firestore-enforcing-unique-user-names
+		return companyEIK.matches('^([0-9]){9}$')
+	}
+
+	function isCompanyNameAvailable(companyName) {
+		//https://stackoverflow.com/questions/47405774/cloud-firestore-enforcing-unique-user-names
+		return !exists(/databases/$(database)/documents/companiesNames/$(companyName));
+	}
+
+	function isRestaurantNameAvailable(restaurantName) {
+		//https://stackoverflow.com/questions/47405774/cloud-firestore-enforcing-unique-user-names
+		return !exists(/databases/$(database)/documents/restaurantsNames/$(restaurantName));
+	}
+
+	function isCompanyEIKAvailable(companyEIK) {
+		//https://stackoverflow.com/questions/47405774/cloud-firestore-enforcing-unique-user-names
+		return !exists(/databases/$(database)/documents/companiesEIK/$(companyEIK))
+	}
+
+    function verifyFields(required) {
+		//request.resource.data doesn't contain the request data itself, but it rather contains the new version of the resource after the write operation. Therefore the check failed.
+     // https://firebase.google.com/docs/firestore/security/rules-fields
+      return request.resource.data.keys().hasAll(required)
+
+      // let allAllowedFields = required.concat(optional);
+      // return request.resource.data.keys().hasAll(required) &&
+		// request.resource.data.keys().hasOnly(allAllowedFields);
+
+		// request.resource.data.diff(resource.data).affectedKeys().hasOnly(["update_requested_time"])
+		// https://groups.google.com/g/google-cloud-firestore-discuss/c/WmDd5L6K-Qc/m/Dqnel8VPAgAJ?pli=1
+		// https://firebase.google.com/docs/reference/rules/rules.MapDiff
+    }
+  }
+
+    // [READ] Data that exists on the Firestore document
+    // function existingData() {
+    //   return resource.data;
+    // }
+
+    // [WRITE] Data that is sent to a Firestore document
+    // function incomingData() {
+    //   return request.resource.data;
+    // }
+}
+
+// Resources:
+
+    // function isOwner() {
+    // return true;
+    // https://firebase.google.com/docs/firestore/solutions/role-based-access
+    // https://articles.wesionary.team/all-you-need-to-know-about-cloud-firestore-security-rules-d00af7a65bfd
+    // return exists(/databases/$(database)/documents/users/$(request.auth.uid));
+    // }
+    // https://medium.com/firelayer/save-money-on-the-list-query-in-firestore-26ef9bee5474 - How to limit list
+
+    // https://firebase.blog/posts/2020/06/new-firestore-security-rules-features
+
+	// https://fireship.io/snippets/firestore-rules-recipes/
+	// https://stackoverflow.com/questions/47405774/cloud-firestore-enforcing-unique-user-names

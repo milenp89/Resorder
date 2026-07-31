@@ -1,0 +1,12 @@
+{
+	"email": {
+		"label": "Имейл",
+		"title": "Имейл",
+		"placeholder": "Пример: ivan.ivanov@gmail.com"
+	},
+	"role": {
+		"label": "Роля",
+		"title": "Роля",
+		"placeholder": "Пример: Администратор"
+	}
+}

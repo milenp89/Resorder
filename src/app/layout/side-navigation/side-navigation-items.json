@@ -1,0 +1,73 @@
+[
+	{
+		"displayName": "Admin",
+		"iconName": "medical_services",
+		"allowedRoles": ["owner", "admin"],
+		"children": [
+			{
+				"displayName": "Users",
+				"route": "/admin/users",
+				"allowedRoles": ["owner", "admin"]
+			},
+			{
+				"displayName": "Companies",
+				"route": "/admin/companies",
+				"allowedRoles": ["owner", "admin"]
+			},
+			{
+				"displayName": "Restaurants",
+				"route": "/admin/restaurants",
+				"allowedRoles": ["owner", "admin"]
+			},
+			{
+				"displayName": "Items",
+				"route": "/admin/items",
+				"allowedRoles": ["owner", "admin"]
+			}
+		]
+	},
+	{
+		"displayName": "Companies",
+		"iconName": "help",
+		"allowedRoles": ["owner", "admin", "company_owner", "company_admin"],
+		"children": [
+			{
+				"displayName": "List",
+				"route": "/companies",
+				"allowedRoles": [
+					"owner",
+					"admin",
+					"company_owner",
+					"company_admin"
+				]
+			},
+			{
+				"displayName": "New",
+				"route": "/companies/new",
+				"allowedRoles": ["owner", "admin", "company_owner"]
+			}
+		]
+	},
+	{
+		"displayName": "Restaurants",
+		"iconName": "fastfood",
+		"allowedRoles": ["owner", "admin", "company_owner", "company_admin"],
+		"children": [
+			{
+				"displayName": "List",
+				"route": "/restaurants",
+				"allowedRoles": [
+					"owner",
+					"admin",
+					"company_owner",
+					"company_admin"
+				]
+			},
+			{
+				"displayName": "New",
+				"route": "/restaurants/new",
+				"allowedRoles": ["owner", "admin", "company_owner"]
+			}
+		]
+	}
+]

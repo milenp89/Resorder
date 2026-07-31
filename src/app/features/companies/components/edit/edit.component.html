@@ -1,0 +1,67 @@
+<ngx-spinner name="companyLoadingData" [fullScreen]="true">
+	<p style="font-size: 20px; color: white">{{ companyLoadingDataText }}</p>
+</ngx-spinner>
+
+<ngx-spinner name="companySaveLoading" [fullScreen]="true">
+	<p style="font-size: 20px; color: white">{{ companySaveLoadingText }}</p>
+</ngx-spinner>
+
+<div *ngIf="companyDataGathered()" class="form-container">
+	<form [formGroup]="companyForm" (ngSubmit)="saveCompany()">
+		<mat-card>
+			<mat-card-content>
+				<div class="form-fields">
+					<mat-form-field appearance="fill">
+						<mat-label>Име на фирмата</mat-label>
+						<input matInput formControlName="name" required />
+						<mat-error *ngIf="companyForm.get('name')?.hasError('required')">
+							Името е задължително.
+						</mat-error>
+					</mat-form-field>
+
+					<mat-form-field appearance="fill">
+						<mat-label>ЕИК</mat-label>
+						<input matInput formControlName="EIK" />
+					</mat-form-field>
+
+					<mat-form-field appearance="fill">
+						<mat-label>Детайли</mat-label>
+						<textarea matInput formControlName="details" required></textarea>
+						<mat-error *ngIf="companyForm.get('details')?.hasError('required')">
+							Детайлите са задължителни.
+						</mat-error>
+					</mat-form-field>
+
+					<mat-form-field appearance="fill">
+						<mat-label>Имейл на собственика</mat-label>
+						<input matInput formControlName="ownerEmail" type="email" required />
+						<mat-error *ngIf="companyForm.get('ownerEmail')?.hasError('required')">
+							Имейлът е задължителен.
+						</mat-error>
+						<mat-error *ngIf="companyForm.get('ownerEmail')?.hasError('email')">
+							Моля, въведете валиден имейл.
+						</mat-error>
+					</mat-form-field>
+
+					<mat-form-field appearance="fill">
+						<mat-label>Имейл за поддръжка</mat-label>
+						<input matInput formControlName="supportEmail" type="email" required />
+						<mat-error *ngIf="companyForm.get('supportEmail')?.hasError('required')">
+							Имейлът е задължителен.
+						</mat-error>
+						<mat-error *ngIf="companyForm.get('supportEmail')?.hasError('email')">
+							Моля, въведете валиден имейл.
+						</mat-error>
+					</mat-form-field>
+
+					<app-address-form formControlName="address"></app-address-form>
+				</div>
+			</mat-card-content>
+			<mat-card-actions align="end">
+				<button mat-raised-button color="warn" type="button" (click)="saveCompany_cancel_returnToList(true)">Отказ</button>
+				<button mat-raised-button color="primary" type="submit" [disabled]="companyForm.invalid">Запази</button>
+			</mat-card-actions>
+		</mat-card>
+	</form>
+</div>
+

@@ -1,0 +1,84 @@
+.editOrNewForm-card {
+	margin-top: 15px;
+}
+
+mat-form-field {
+	&.editOrNewForm {
+		margin-right: 30px;
+		margin-left: 5px;
+		margin-top: 10px;
+		margin-bottom: 10px;
+	}
+
+	&.editOrNewForm-supportEmail,
+	&.editOrNewForm-ownerEmail,
+	&.editOrNewForm-name,
+	&.editOrNewForm-parentCompanyName,
+	&.editOrNewForm-email,
+	&.editOrNewForm-fullName,
+	&.editOrNewForm-phoneNumber,
+	&.editOrNewForm-email,
+	&.editOrNewForm-fullName,
+	&.editOrNewForm-phoneNumber {
+		width: 350px;
+	}
+
+	&.editOrNewForm-country,
+	&.editOrNewForm-district,
+	&.editOrNewForm-municipality,
+	&.editOrNewForm-neighborhood,
+	&.editOrNewForm-street {
+		width: 400px;
+	}
+
+	&.editOrNewForm-postCode,
+	&.editOrNewForm-streetNumber,
+	&.editOrNewForm-floor {
+		width: 150px;
+	}
+
+	&.editOrNewForm-role {
+		width: 250px;
+	}
+
+	&.editOrNewForm-placeDistrictMunicipality {
+		width: 450px;
+	}
+
+	&.editOrNewForm-details {
+		width: 735px;
+	}
+}
+
+@media (max-width: 959.99px) {
+	// Same as for fxShow.gt-sm
+	/* tablet, landscape iPad, lo-res laptops ands desktops */
+	mat-form-field.editOrNewForm {
+		width: 90%;
+	}
+}
+
+mat-slide-toggle {
+	padding-top: 15px;
+}
+.form-section {
+	margin-top: 25px;
+	margin-bottom: 25px;
+}
+img {
+	border-radius: 100%;
+}
+
+.img-thumbnail {
+	width: 150px;
+	// max-width: 5%;
+}
+
+.formButton {
+	width: 30%;
+	height: 65px;
+	margin-right: 1%;
+}
+::ng-deep button.mdc-switch:focus {
+	background-color: transparent;
+}

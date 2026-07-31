@@ -1,0 +1,37 @@
+<section class="form-section">
+	@if (providerPhotoURL()) {
+		own
+		<img
+			class="align-self-start mr-5 img-thumbnail rounded-circle"
+			[src]="providerPhotoURL()"
+			(error)="replaceSrc()"
+			[alt]="placeholder() || 'Image'"
+			referrerpolicy="no-referrer"
+		/>
+	} @else {
+		attached
+		<input
+			title="Crop and Save image"
+			#file
+			type="file"
+			accept="image/*"
+			[hidden]="true"
+			(change)="cropAndSaveImage($event)"
+		/>
+		<!-- Accessible, focusable trigger for file picker -->
+		<button
+			type="button"
+			(click)="file.click()"
+			aria-label="Изберете изображение"
+			class="rounded-image"
+		>
+			<img
+				class="align-self-start mr-5 img-thumbnail rounded-circle action-image"
+				[src]="imageUrl() || fallbackImage() || ''"
+				(error)="replaceSrc()"
+				[alt]="placeholder() || 'Please add image'"
+				referrerpolicy="no-referrer"
+			/>
+		</button>
+	}
+</section>

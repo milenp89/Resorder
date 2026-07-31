@@ -1,0 +1,22 @@
+[
+	{ "field": "index", "header": "No", "sort": true },
+	{ "field": "action", "header": "Действие" },
+	{
+		"field": "name",
+		"header": "Име на масата",
+		"sort": true,
+		"filter": true
+	},
+	{
+		"field": "capacity",
+		"header": "Капацитет",
+		"sort": true,
+		"filter": true
+	},
+	{
+		"field": "mergeable",
+		"header": "Може да се обединява",
+		"sort": true,
+		"filter": true
+	}
+]

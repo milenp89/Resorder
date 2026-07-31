@@ -1,0 +1,9 @@
+dist/
+node_modules/
+android/
+ios/
+coverage/
+.angular/
+functions/lib/
+**/*.min.css
+**/*.min.js

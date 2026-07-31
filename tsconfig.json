@@ -1,0 +1,36 @@
+{
+	"compilerOptions": {
+		"strict": true,
+		"noPropertyAccessFromIndexSignature": true,
+		"useUnknownInCatchVariables": true,
+		"forceConsistentCasingInFileNames": true,
+		"paths": {
+			"@app/*": ["./src/app/*"],
+			"@core/*": ["./src/app/core/*"],
+			"@shared/*": ["./src/app/shared/*"],
+			"@features/*": ["./src/app/features/*"],
+			"@assets/*": ["./src/assets/*"],
+			"@environments/*": ["./src/environments/*"]
+		},
+		"outDir": "./dist/out-tsc",
+		"sourceMap": true,
+		//"noImplicitAny": true,
+		"declaration": false,
+		"module": "esnext",
+		"lib": ["ES2022", "DOM"],
+		"moduleResolution": "bundler",
+		"experimentalDecorators": true,
+		"importHelpers": true,
+		"target": "ES2022",
+		"types": ["node"],
+		"typeRoots": ["node_modules/@types"],
+		"resolveJsonModule": true,
+		"esModuleInterop": true,
+		"skipLibCheck": true,
+		"useDefineForClassFields": false
+	},
+	"exclude": ["node_modules"],
+	"angularCompilerOptions": {
+		"strictTemplates": false // Disabled as per https://www.positronx.io/full-angular-firebase-authentication-system/
+	}
+}

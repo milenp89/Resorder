@@ -1,0 +1,34 @@
+[
+	{
+		"displayName": "Начало",
+		"iconName": "home",
+		"route": "/home"
+	},
+	{
+		"displayName": "Профил",
+		"iconName": "account_circle",
+		"children": [
+			{
+				"displayName": "Лични данни",
+				"iconName": "person",
+				"allowedRoles": [],
+				"route": "/profile",
+				"children": []
+			},
+			{
+				"displayName": "Адреси",
+				"iconName": "place",
+				"allowedRoles": [],
+				"route": "/profile/addresses",
+				"children": []
+			},
+			{
+				"displayName": "Изход",
+				"iconName": "logout",
+				"allowedRoles": [],
+				"route": "/logout",
+				"children": []
+			}
+		]
+	}
+]

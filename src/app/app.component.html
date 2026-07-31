@@ -1,0 +1,37 @@
+<mat-sidenav-container>
+	<mat-sidenav #sidenav role="navigation">
+		<app-side-navigation-main
+			(sidenavClose)="sidenav.close()"
+		></app-side-navigation-main>
+	</mat-sidenav>
+	<mat-sidenav-content>
+		@if (authService.isLoggedIn()) {
+			<app-header-navigation
+				(sidenavToggle)="sidenav.toggle()"
+			></app-header-navigation>
+		}
+		<main class="content-wrapper">
+			<mat-card class="app-mat-card">
+				<div class="app-mat-card-title">
+					@if (
+						stateServiceData()?.matCardSubTitle || isAdminEndpoint()
+					) {
+						<mat-card-subtitle>
+							@if (isAdminEndpoint()) {
+								Администраторски достъп
+							}
+							@if (sharedServiceData?.matCardSubTitle) {
+								{{ sharedServiceData!.matCardSubTitle }}
+							}
+						</mat-card-subtitle>
+					}
+				</div>
+				<mat-card-content>
+					<!-- <router-outlet (activate)="onChildLoaded($event)"></router-outlet> -->
+					<router-outlet></router-outlet>
+				</mat-card-content>
+			</mat-card>
+		</main>
+		<app-footer></app-footer>
+	</mat-sidenav-content>
+</mat-sidenav-container>

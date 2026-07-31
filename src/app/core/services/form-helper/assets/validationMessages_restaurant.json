@@ -1,0 +1,90 @@
+{
+	"name": [
+		{
+			"type": "required",
+			"message": "Моля въведете име на ресторанта."
+		},
+		{
+			"type": "minlength",
+			"message": "Моля въведете повече от 5 символа."
+		},
+		{
+			"type": "maxlength",
+			"message": "Моля въведете по-малко от 50 символа."
+		},
+		{
+			"type": "invalidRestaurantName",
+			"message": "Моля въведете име, без специални символа."
+		},
+		{
+			"type": "restaurantNameAlreadyTaken",
+			"message": "Моля изберето друго име на ресторанта, тъй като избраното е вече заето."
+		}
+	],
+	"details": [
+		{
+			"type": "required",
+			"message": "Моля въведете информация за ресторанта."
+		},
+		{
+			"type": "minlength",
+			"message": "Моля въведете повече от 10 символа."
+		},
+		{
+			"type": "maxlength",
+			"message": "Моля въведете по-малко от 255 символа."
+		}
+	],
+	"ownerEmail": [
+		{
+			"type": "required",
+			"message": "Моля въведете имейл на собственика."
+		},
+		{
+			"type": "email",
+			"message": "Имейл адресът е неправилен."
+		},
+		{
+			"type": "noUserFoundRegisteredWithThisEmail",
+			"message": "Не е намерен потребител регистриран с този имейл."
+		}
+	],
+	"supportEmail": [
+		{
+			"type": "required",
+			"message": "Моля въведете съпорт имейл."
+		},
+		{
+			"type": "email",
+			"message": "Имейл адресът е неправилен."
+		}
+	],
+	"supportPhoneNumber": [
+		{
+			"type": "required",
+			"message": "Моля въведете телефон за връзка със съпорт."
+		},
+		{
+			"type": "number",
+			"message": "Телефонът е неправилен."
+		}
+	],
+	"parentCompanyName": [
+		{
+			"type": "required",
+			"message": "Моля изберете фирма собственик на ресторанта."
+		},
+		{
+			"type": "minlength",
+			"message": "Моля въведете повече от 5 символа."
+		},
+		{
+			"type": "maxlength",
+			"message": "Моля въведете по-малко от 50 символа."
+		},
+		{
+			"type": "invalidParentCompany",
+			"message": "Моля изберете съществуваща активна фирма."
+		}
+	]
+}

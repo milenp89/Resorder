@@ -1,0 +1,362 @@
+@if (headers().length > 0) {
+	<div class="table-container">
+		<table
+			mat-table
+			[dataSource]="dataSource"
+			matSort
+			(matSortChange)="handleSortDataEvent($event)"
+			matSortActive="createdAt"
+			matSortDirection="desc"
+			matSortDisableClear
+		>
+			@for (
+				column of normalizedColumns();
+				track column.field;
+				let i = $index
+			) {
+				<ng-container [matColumnDef]="column.field">
+					<th
+						mat-header-cell
+						*matHeaderCellDef
+						mat-sort-header
+						[disabled]="!column.sort"
+					>
+						<span>{{ column.header }}</span>
+					</th>
+					<td
+						mat-cell
+						*matCellDef="let element"
+						[ngClass]="'status_' + (element.status || 'enabled')"
+					>
+						<ng-container
+							*ngTemplateOutlet="
+								companyDataMainTemplate;
+								context: { element: element, column: column }
+							"
+						></ng-container>
+					</td>
+				</ng-container>
+			}
+			<tr mat-header-row *matHeaderRowDef="headers()"></tr>
+			<tr mat-row *matRowDef="let row; columns: headers()"></tr>
+		</table>
+	</div>
+} @else {
+	<div class="table-container">
+		<p class="muted">Няма валидни колони за показване.</p>
+	</div>
+}
+
+<mat-paginator
+	#paginator
+	(page)="handlePaginatorEvent($event)"
+	[length]="paginatorLength"
+	[pageSize]="pageSize"
+	[disabled]="disabled"
+	[showFirstLastButtons]="showFirstLastButtons"
+	[pageSizeOptions]="showPageSizeOptions ? pageSizeOptions : []"
+	[hidePageSize]="hidePageSize"
+	[pageIndex]="pageIndex"
+	aria-label="Избор на страница"
+>
+</mat-paginator>
+<ng-template #companyDataMainTemplate let-element="element" let-column="column">
+	@if (!column.hidden) {
+		@if (column.field === "action") {
+			<button
+				type="button"
+				class="menu-trigger"
+				[matMenuTriggerFor]="afterMenu"
+				aria-label="Действия за {{ componentType() }}"
+				class="rounded-image"
+			>
+				<img
+					[src]="constructActionButtonImage(element)"
+					[alt]="componentType() + ' Image'"
+					class="align-self-start mr-5 img-thumbnail rounded-circle"
+					referrerpolicy="no-referrer"
+					(error)="onImageError($event)"
+				/>
+			</button>
+			<mat-menu #afterMenu="matMenu" xPosition="before">
+				@if (
+					(componentType() === "Company Users" ||
+						componentType() === "Restaurant Users") &&
+					element.role === "owner"
+				) {
+					<button type="button" disabled aria-disabled="true">
+						<mat-icon>edit</mat-icon>
+						<span fxHide fxShow.gt-sm>Редактирай</span>
+					</button>
+				} @else {
+					<button
+						mat-menu-item
+						type="button"
+						(click)="editEntity.emit(element.doc)"
+					>
+						<mat-icon>edit</mat-icon>
+						<span fxHide fxShow.gt-sm>Редактирай</span>
+					</button>
+				}
+
+				@if (componentType() === "Items") {
+					<button
+						mat-menu-item
+						type="button"
+						(click)="adjustPrice.emit(element.doc)"
+					>
+						<mat-icon>attach_money</mat-icon>
+						<span fxHide fxShow.gt-sm>Цена</span>
+					</button>
+
+					@if (isRestaurantItem) {
+						<button
+							mat-menu-item
+							type="button"
+							(click)="adjustQuantity.emit(element.doc)"
+						>
+							<mat-icon>shopping_cart</mat-icon>
+							<span fxHide fxShow.gt-sm>Наличности</span>
+						</button>
+					}
+				}
+
+				@if (
+					componentType() === "Restaurant" ||
+					componentType() === "Company"
+				) {
+					<button
+						mat-menu-item
+						type="button"
+						(click)="viewUsers.emit(element.doc)"
+					>
+						<mat-icon>person_pin</mat-icon>
+						<span fxHide fxShow.gt-sm>Потребители</span>
+					</button>
+
+					@if (componentType() === "Company") {
+						<a
+							mat-menu-item
+							[routerLink]="[adminPath + '/restaurants']"
+							[queryParams]="{ parentCompanyName: element.name }"
+						>
+							<mat-icon>fastfood</mat-icon>
+							<span fxHide fxShow.gt-sm>Ресторанти</span>
+						</a>
+					}
+
+					@if (componentType() === "Restaurant") {
+						<button
+							mat-menu-item
+							type="button"
+							(click)="viewItems.emit(element.doc)"
+						>
+							<mat-icon>restaurant_menu</mat-icon>
+							<span fxHide fxShow.gt-sm>Артикули</span>
+						</button>
+
+						<button
+							mat-menu-item
+							type="button"
+							(click)="viewTables.emit(element.doc)"
+						>
+							<mat-icon>event_seat</mat-icon>
+							<span fxHide fxShow.gt-sm>Маси</span>
+						</button>
+					}
+
+					@if (
+						isAdminEndpoint &&
+						element.status?.toLowerCase()?.includes("pendingreview")
+					) {
+						<button
+							mat-menu-item
+							type="button"
+							(click)="approvePendingReview.emit(element.doc)"
+						>
+							<mat-icon>check</mat-icon>
+							<span fxHide fxShow.gt-sm>Приеми промените</span>
+						</button>
+					}
+
+					@if (
+						((isAdminEndpoint &&
+							element.status
+								?.toLowerCase()
+								?.includes("pendingreview")) ||
+							(!element.status?.startsWith("disabled") &&
+								element.status
+									?.toLowerCase()
+									?.includes("pendingreview"))) &&
+						element.status !== "disabled_pendingReview"
+					) {
+						<button
+							mat-menu-item
+							type="button"
+							(click)="declinePendingReview.emit(element.doc)"
+						>
+							<mat-icon>cancel</mat-icon>
+							<span fxHide fxShow.gt-sm>Откажи промените</span>
+						</button>
+					}
+				}
+
+				@if (
+					(componentType() === "Company Users" ||
+						componentType() === "Restaurant Users") &&
+					element.role === "owner"
+				) {
+					<button
+						mat-menu-item
+						type="button"
+						disabled
+						aria-disabled="true"
+					>
+						<mat-icon>delete</mat-icon>
+						<span fxHide fxShow.gt-sm>Изтрий</span>
+					</button>
+				} @else {
+					<button
+						mat-menu-item
+						type="button"
+						(click)="deleteEntity.emit(element.doc)"
+					>
+						<mat-icon>delete</mat-icon>
+						<span fxHide fxShow.gt-sm>Изтрий</span>
+					</button>
+				}
+			</mat-menu>
+		} @else if (column.field === "createdAt") {
+			{{
+				$safeNavigationMigration(element?.createdAt?.seconds) * 1000
+					| date: "yyyy-MM-dd HH:mm"
+			}}
+		} @else if (column.field === "updatedAt") {
+			{{
+				$safeNavigationMigration(element?.updatedAt?.seconds) * 1000
+					| date: "yyyy-MM-dd HH:mm"
+			}}
+		} @else if (column.field === "EIK") {
+			<a
+				rel="noopener"
+				[href]="
+					'https://portal.registryagency.bg/CR/en/Reports/ActiveConditionTabResult?uic=' +
+					element.EIK
+				"
+				target="_blank"
+			>
+				{{ element.EIK }}
+			</a>
+		} @else if (column.field === "status") {
+			{{ helperFunctions.constructStatusText(element.status) }}
+
+			@if (
+				element.status === "enabled_updatePendingReview" &&
+				entityToCompareById !== element.doc.id
+			) {
+				<button
+					mat-raised-button
+					color="primary"
+					type="button"
+					(click)="showDifferencesById.emit(element.doc.id)"
+				>
+					<mat-icon>compare_arrows</mat-icon>
+					<mat-icon>expand_more</mat-icon>
+				</button>
+			} @else if (
+				element.status === "enabled_updatePendingReview" &&
+				entityToCompareById === element.doc.id
+			) {
+				<button
+					mat-raised-button
+					color="primary"
+					type="button"
+					(click)="showDifferencesById.emit()"
+				>
+					<mat-icon>compare_arrows</mat-icon>
+					<mat-icon>expand_less</mat-icon>
+				</button>
+			}
+		} @else if (column.field === "parentCompanyName") {
+			<a
+				[routerLink]="[adminPath + '/companies']"
+				[queryParams]="{ parentCompanyName: element.parentCompanyName }"
+			>
+				{{ element.parentCompanyName }}
+			</a>
+		} @else if (column.field === "useParentItem") {
+			{{ element?.useParentItem ? "Няма" : "Има" }}
+		} @else {
+			{{ element[column.field] }}
+		}
+	}
+
+	<ng-container
+		*ngTemplateOutlet="
+			companyDataToCompareTemplate;
+			context: { element: element, column: column }
+		"
+	>
+	</ng-container
+></ng-template>
+<ng-template
+	#companyDataToCompareTemplate
+	let-element="element"
+	let-column="column"
+>
+	@if (entityToCompareById === element.doc.id && entityToCompareById_data) {
+		<mat-accordion class="">
+			@if (!column.hidden) {
+				@if (
+					column.field === "action" &&
+					(entityToCompareById_data.hasOwnProperty("logoUrl") ||
+						entityToCompareById_data.hasOwnProperty(
+							"userAttachedPhotoURL"
+						))
+				) {
+					<div class="testExpanded">
+						<img
+							[src]="constructActionButtonImage(element)"
+							[alt]="componentType() + ' Image'"
+							class="align-self-start mr-5 img-thumbnail rounded-circle"
+							referrerpolicy="no-referrer"
+    						(error)="onImageError($event)"
+						/>
+					</div>
+				} @else if (
+					column.field === "updatedAt" &&
+					entityToCompareById_data[column.field]
+				) {
+					{{
+						(entityToCompareById_data.updatedAt.seconds
+							? entityToCompareById_data.updatedAt.seconds * 1000
+							: ""
+						) | date: "yyyy-MM-dd HH:mm"
+					}}
+				} @else if (
+					column.field === "EIK" &&
+					entityToCompareById_data[column.field]
+				) {
+					<div class="testExpanded">
+						<a
+							rel="noopener"
+							[href]="
+								'https://portal.registryagency.bg/CR/en/Reports/ActiveConditionTabResult?uic=' +
+								entityToCompareById_data.EIK
+							"
+							target="_blank"
+						>
+							{{ entityToCompareById_data.EIK }}
+						</a>
+					</div>
+				} @else {
+					@if (entityToCompareById_data[column.field]) {
+						<div class="testExpanded">
+							{{ entityToCompareById_data[column.field] }}
+						</div>
+					}
+				}
+			}
+		</mat-accordion>
+	}
+</ng-template>

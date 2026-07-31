@@ -1,0 +1,14 @@
+.form-container {
+	padding: 20px;
+}
+
+.form-fields {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+mat-card-actions {
+	justify-content: flex-end;
+	padding: 0 16px 16px;
+}

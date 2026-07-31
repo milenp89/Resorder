@@ -1,0 +1,11 @@
+mat-card {
+	word-wrap: break-word; // Text to not overflow
+}
+
+mat-card.app-mat-card {
+	padding: 15px;
+}
+
+div.app-mat-card-title {
+	padding-bottom: 20px;
+}

@@ -1,0 +1,145 @@
+<ngx-spinner
+	bdColor="rgba(0, 0, 0, 0.8)"
+	size="medium"
+	color="#fff"
+	type="ball-circus"
+	[fullScreen]="true"
+	name="addressLoadingData"
+>
+	<p style="color: white">{{ addressLoadingDataText }}</p>
+</ngx-spinner>
+<ngx-spinner
+	bdColor="rgba(0, 0, 0, 0.8)"
+	size="medium"
+	color="#fff"
+	type="ball-circus"
+	[fullScreen]="true"
+	name="addressSaveLoading"
+>
+	<p style="color: white">{{ addressSaveLoadingText() }}</p>
+</ngx-spinner>
+
+@if (!loading()) {
+	<mat-card class="edit-card">
+		<mat-card-content>
+			<form [formGroup]="addressForm" 
+			               appFormKeyboardShortcuts
+						   (ngSubmit)="saveAddress()"
+                (save)="saveAddress()"
+                (cancel)="cancel()">		
+				<!-- Personal Details Section -->
+				<section class="form-section">
+					<h2>Основни детайли</h2>
+					<mat-form-field class="form-field-fullName">
+						<mat-label>Име и фамилия</mat-label>
+						<input
+							matInput
+							formControlName="fullName"
+							id="formControl-fullName"
+							required
+						/>
+						@if (addressForm.get('fullName')?.value) {
+							<button
+								type="button"
+								matSuffix
+								mat-icon-button
+								(click)="addressForm.get('fullName')?.setValue('')"
+							>
+								<mat-icon>close</mat-icon>
+							</button>
+						}
+						@for (validation of validationMessages.fullName; track validation) {
+							@if (addressForm.get('fullName')?.hasError(validation.type) && addressForm.get('fullName')?.touched) {
+								<mat-error>{{ validation.message }}</mat-error>
+							}
+						}
+					</mat-form-field>
+
+					<mat-form-field class="form-field-email">
+						<mat-label>Имейл</mat-label>
+						<input
+							matInput
+							type="email"
+							formControlName="email"
+							id="formControl-email"
+							required
+						/>
+						@if (addressForm.get('email')?.value) {
+							<button
+								type="button"
+								matSuffix
+								mat-icon-button
+								(click)="addressForm.get('email')?.setValue('')"
+							>
+								<mat-icon>close</mat-icon>
+							</button>
+						}
+						@for (validation of validationMessages.email; track validation) {
+							@if (addressForm.get('email')?.hasError(validation.type) && addressForm.get('email')?.touched) {
+								<mat-error>{{ validation.message }}</mat-error>
+							}
+						}
+					</mat-form-field>
+
+					<mat-form-field class="form-field-phoneNumber">
+						<mat-label>Телефонен номер</mat-label>
+						<input
+							matInput
+							type="tel"
+							formControlName="phoneNumber"
+							id="formControl-phoneNumber"
+							required
+						/>
+						@if (addressForm.get('phoneNumber')?.value) {
+							<button
+								type="button"
+								matSuffix
+								mat-icon-button
+								(click)="addressForm.get('phoneNumber')?.setValue('')"
+							>
+								<mat-icon>close</mat-icon>
+							</button>
+						}
+						@for (validation of validationMessages.phoneNumber; track validation) {
+							@if (addressForm.get('phoneNumber')?.hasError(validation.type) && addressForm.get('phoneNumber')?.touched) {
+								<mat-error>{{ validation.message }}</mat-error>
+							}
+						}
+					</mat-form-field>
+				</section>
+
+				<!-- Address Section -->
+				<section class="form-section">
+					<h2>Адрес</h2>
+					<app-address-form
+						formControlName="address"
+						id="formControl-address"
+					></app-address-form>
+				</section>
+
+				<!-- Action Buttons -->
+				<div class="action-buttons">
+					<button
+						mat-raised-button
+						type="button"
+						class="button-form"
+						id="cancel-button"
+						(click)="cancel()"
+					>
+						Откажи
+					</button>
+					<button
+						mat-raised-button
+						color="primary"
+						type="submit"
+						class="button-form"
+						id="save-button"
+						[disabled]="addressForm.invalid"
+					>
+						Запази
+					</button>
+				</div>
+			</form>
+		</mat-card-content>
+	</mat-card>
+}

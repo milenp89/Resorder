@@ -1,0 +1,17 @@
+{
+	"name": {
+		"label": "Име на масата",
+		"title": "Име на масата",
+		"placeholder": "Маса 1"
+	},
+	"capacity": {
+		"label": "Капацитет",
+		"title": "Капацитет",
+		"placeholder": "8"
+	},
+	"mergeable": {
+		"label": "Може да се обединява",
+		"title": "Може да се обединява",
+		"placeholder": "Да"
+	}
+}

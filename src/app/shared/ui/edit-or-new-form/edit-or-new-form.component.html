@@ -1,0 +1,690 @@
+@if (editOrNewForm && editOrNewFormValidationMessages) {
+	<mat-card>
+		<mat-card-content>
+			<ng-container
+				*ngTemplateOutlet="editOrNewForm_Template"
+			></ng-container>
+		</mat-card-content>
+	</mat-card>
+}
+
+<ng-template #editOrNewForm_Template>
+	<form [formGroup]="editOrNewForm">
+		@if (editOrNewComponentType() === "Profile") {
+			<section class="form-section">
+				@if (editOrNewData().providerPhotoURL) {
+					<mat-slide-toggle
+						formControlName="useUserAttachedPhoto"
+						class="editOrNewForm"
+					>
+						{{
+							useUserAttachedPhoto_SliderTexts[
+								editOrNewForm.get("useUserAttachedPhoto").value
+							]
+						}}
+					</mat-slide-toggle>
+				}
+			</section>
+		}
+		<section class="form-section">
+			@if (editOrNewComponentType() !== "Address") {
+				<app-image-view-edit-crop
+					[control]="
+						editOrNewComponentType() === 'Profile'
+							? editOrNewForm.controls.userAttachedPhotoURL
+							: editOrNewForm.controls.logoUrl
+					"
+					[providerPhotoURL]="
+						editOrNewData().providerPhotoURL &&
+						((editOrNewForm.controls.useUserAttachedPhoto &&
+							!editOrNewForm.controls.useUserAttachedPhoto
+								.value) ||
+							!editOrNewForm.controls.userAttachedPhotoURL ||
+							(editOrNewForm.controls.userAttachedPhotoURL &&
+								!editOrNewForm.controls.userAttachedPhotoURL
+									.value))
+							? editOrNewData().providerPhotoURL
+							: ''
+					"
+					[title]="image_title"
+					[placeholder]="image_placeholder"
+					[fallbackImage]="editOrNewFallbackImage()"
+				>
+				</app-image-view-edit-crop>
+			}
+			<h2>Main details section</h2>
+			@if (editOrNewComponentType() === "Company") {
+				<ng-container
+					*ngTemplateOutlet="
+						formControl_Input_Template;
+						context: {
+							form: editOrNewForm,
+							formControlName: 'name',
+							nameFromFormControlValues: 'name-company',
+						}
+					"
+				></ng-container>
+				<ng-container
+					*ngTemplateOutlet="
+						formControl_Input_Template;
+						context: { form: editOrNewForm, formControlName: 'EIK' }
+					"
+				></ng-container>
+				@if (isAdminEndpoint) {
+					<ng-container
+						*ngTemplateOutlet="
+							formControl_Input_Template;
+							context: {
+								form: editOrNewForm,
+								formControlName: 'ownerEmail',
+							}
+						"
+					></ng-container>
+				}
+				<ng-container
+					*ngTemplateOutlet="
+						formControl_Input_Template;
+						context: {
+							form: editOrNewForm,
+							formControlName: 'supportEmail',
+						}
+					"
+				></ng-container>
+			} @else if (editOrNewComponentType() === "Restaurant") {
+				<ng-container
+					*ngTemplateOutlet="
+						formControl_Input_Template;
+						context: {
+							form: editOrNewForm,
+							formControlName: 'name',
+							nameFromFormControlValues: 'name-restaurant',
+						}
+					"
+				></ng-container>
+
+				<mat-form-field
+					appearance="outline"
+					class="editOrNewForm editOrNewForm-parentCompanyName"
+				>
+					<mat-label>Parent Company Name</mat-label>
+					<input
+						type="text"
+						matInput
+						formControlName="parentCompanyName"
+						[matAutocomplete]="autoGroup"
+						placeholder="Parent Company Name"
+						title="Parent Company Name"
+						id="formControl-parentCompanyName"
+						#searchInput
+						(keyup)="searchParentCompanies.emit(searchInput.value)"
+					/>
+					@if (editOrNewForm.get("parentCompanyName").value) {
+						<button
+							type="button"
+							matSuffix
+							mat-icon-button
+							aria-label="Clear"
+							tabindex="-1"
+							class="click-clear-button"
+							(click)="
+								editOrNewForm
+									.get('parentCompanyName')
+									?.setValue('');
+								searchParentCompanies.emit('')
+							"
+						>
+							<mat-icon>close</mat-icon>
+						</button>
+					}
+					<mat-autocomplete #autoGroup="matAutocomplete">
+						@if (companies$ | async; as companies) {
+							@for (company of companies; track company.name) {
+								<mat-option [value]="company.name">
+									{{ company.name }}
+								</mat-option>
+								@if ($index === 9) {
+									<mat-option disabled>
+										Лимит от 10 достигнат...
+									</mat-option>
+								}
+							} @empty {
+								<mat-option disabled>
+									Не са открити Фирми
+								</mat-option>
+							}
+						}
+					</mat-autocomplete>
+					@for (
+						validation of editOrNewFormValidationMessages.parentCompanyName;
+						track validation
+					) {
+						@if (
+							editOrNewForm
+								.get("parentCompanyName")
+								?.hasError(validation.type) &&
+							(editOrNewForm.get("parentCompanyName")?.dirty ||
+								editOrNewForm.get("parentCompanyName")?.touched)
+						) {
+							<mat-error class="error-message">{{
+								validation.message
+							}}</mat-error>
+						}
+					}
+				</mat-form-field>
+
+				@if (isAdminEndpoint) {
+					<ng-container
+						*ngTemplateOutlet="
+							formControl_Input_Template;
+							context: {
+								form: editOrNewForm,
+								formControlName: 'ownerEmail',
+							}
+						"
+					></ng-container>
+				}
+				<ng-container
+					*ngTemplateOutlet="
+						formControl_Input_Template;
+						context: {
+							form: editOrNewForm,
+							formControlName: 'supportEmail',
+						}
+					"
+				></ng-container>
+			} @else if (editOrNewComponentType() === "Profile") {
+				<div class="col-md-12">
+					<ng-container
+						*ngTemplateOutlet="
+							formControl_Input_Template;
+							context: {
+								form: editOrNewForm,
+								formControlName: 'firstName',
+							}
+						"
+					></ng-container>
+					<ng-container
+						*ngTemplateOutlet="
+							formControl_Input_Template;
+							context: {
+								form: editOrNewForm,
+								formControlName: 'lastName',
+							}
+						"
+					></ng-container>
+					<ng-container
+						*ngTemplateOutlet="
+							formControl_MatSelect_Template;
+							context: {
+								form: editOrNewForm,
+								formControlName: 'gender',
+								options: genders,
+							}
+						"
+					></ng-container>
+					<ng-container
+						*ngTemplateOutlet="
+							formControl_Input_Template;
+							context: {
+								form: editOrNewForm,
+								formControlName: 'displayName',
+							}
+						"
+					></ng-container>
+					<ng-container
+						*ngTemplateOutlet="
+							formControl_Input_Template;
+							context: {
+								form: editOrNewForm,
+								formControlName: 'email',
+							}
+						"
+					></ng-container>
+					<ng-container
+						*ngTemplateOutlet="
+							formControl_Input_Template;
+							context: {
+								form: editOrNewForm,
+								formControlName: 'phoneNumber',
+							}
+						"
+					></ng-container>
+
+					@if (
+						isAdminEndpoint &&
+						editOrNewForm.get("role")?.value !== "owner"
+					) {
+						<ng-container
+							*ngTemplateOutlet="
+								formControl_MatSelect_Template;
+								context: {
+									form: editOrNewForm,
+									formControlName: 'role',
+									options: roles,
+								}
+							"
+						></ng-container>
+					}
+				</div>
+			} @else if (editOrNewComponentType() === "Address") {
+				<div class="col-md-12">
+					<ng-container
+						*ngTemplateOutlet="
+							formControl_Input_Template;
+							context: {
+								form: editOrNewForm,
+								formControlName: 'fullName',
+							}
+						"
+					></ng-container>
+					<ng-container
+						*ngTemplateOutlet="
+							formControl_Input_Template;
+							context: {
+								form: editOrNewForm,
+								formControlName: 'email',
+							}
+						"
+					></ng-container>
+					<ng-container
+						*ngTemplateOutlet="
+							formControl_Input_Template;
+							context: {
+								form: editOrNewForm,
+								formControlName: 'phoneNumber',
+							}
+						"
+					></ng-container>
+				</div>
+			}
+		</section>
+		<section class="form-section">
+			<h2>Address section</h2>
+			@if (editOrNewComponentType() === "Profile") {
+				<ng-container
+					*ngTemplateOutlet="
+						formControl_Autocomplete_Template;
+						context: {
+							form: editOrNewForm,
+							formControlName: 'country',
+							autoComplete_scroll_height: country_scroll_height,
+							autoComplete_options: country_options,
+						}
+					"
+				></ng-container>
+			}
+			<ng-container
+				*ngTemplateOutlet="
+					formControl_Autocomplete_Template;
+					context: {
+						form: editOrNewForm,
+						formControlName: 'placeDistrictMunicipality',
+						autoComplete_scroll_height: place_scroll_height,
+						autoComplete_options: place_options,
+					}
+				"
+			></ng-container>
+			<ng-container
+				*ngTemplateOutlet="
+					formControl_Autocomplete_Template;
+					context: {
+						form: editOrNewForm,
+						formControlName: 'district',
+						autoComplete_scroll_height: district_scroll_height,
+						autoComplete_options: district_options,
+					}
+				"
+			></ng-container>
+			<ng-container
+				*ngTemplateOutlet="
+					formControl_Autocomplete_Template;
+					context: {
+						form: editOrNewForm,
+						formControlName: 'municipality',
+						autoComplete_scroll_height: municipality_scroll_height,
+						autoComplete_options: municipality_options,
+					}
+				"
+			></ng-container>
+			<ng-container
+				*ngTemplateOutlet="
+					formControl_Autocomplete_Template;
+					context: {
+						form: editOrNewForm,
+						formControlName: 'postCode',
+						autoComplete_scroll_height: postCode_scroll_height,
+						autoComplete_options: postCode_options,
+					}
+				"
+			></ng-container>
+			<ng-container
+				*ngTemplateOutlet="
+					formControl_Autocomplete_Template;
+					context: {
+						form: editOrNewForm,
+						formControlName: 'neighborhood',
+						autoComplete_scroll_height: neighborhood_scroll_height,
+						autoComplete_options: neighborhood_options,
+					}
+				"
+			></ng-container>
+			<ng-container
+				*ngTemplateOutlet="
+					formControl_Autocomplete_Template;
+					context: {
+						form: editOrNewForm,
+						formControlName: 'street',
+						autoComplete_scroll_height: street_scroll_height,
+						autoComplete_options: street_options,
+					}
+				"
+			></ng-container>
+			<ng-container
+				*ngTemplateOutlet="
+					formControl_Autocomplete_Template;
+					context: {
+						form: editOrNewForm,
+						formControlName: 'streetNumber',
+						autoComplete_scroll_height: 0,
+						autoComplete_options: [],
+					}
+				"
+			></ng-container>
+			<ng-container
+				*ngTemplateOutlet="
+					formControl_Autocomplete_Template;
+					context: {
+						form: editOrNewForm,
+						formControlName: 'floor',
+						autoComplete_scroll_height: floor_scroll_height,
+						autoComplete_options: floor_options,
+					}
+				"
+			></ng-container>
+
+			<div>
+				@if (
+					editOrNewComponentType() === "Company" ||
+					editOrNewComponentType() === "Restaurant"
+				) {
+					<mat-form-field
+						appearance="outline"
+						class="editOrNewForm editOrNewForm-details"
+					>
+						<mat-label>Детайли</mat-label>
+						<textarea
+							matInput
+							formControlName="details"
+							placeholder="Занимаваме се със..."
+							id="formControl-details"
+						>
+						</textarea>
+						@if (editOrNewForm.get("details").value) {
+							<button
+								type="button"
+								matSuffix
+								mat-icon-button
+								aria-label="Clear"
+								tabindex="-1"
+								class="click-clear-button"
+								(click)="
+									editOrNewForm.get('details')?.setValue('')
+								"
+							>
+								<mat-icon>close</mat-icon>
+							</button>
+						}
+						@for (
+							validation of editOrNewFormValidationMessages.details;
+							track validation
+						) {
+							@if (
+								editOrNewForm
+									.get("details")
+									?.hasError(validation.type) &&
+								(editOrNewForm.get("details")?.dirty ||
+									editOrNewForm.get("details")?.touched)
+							) {
+								<mat-error class="error-message">{{
+									validation.message
+								}}</mat-error>
+							}
+						}
+					</mat-form-field>
+				}
+			</div>
+		</section>
+		<div class="text-center">
+			<button
+				mat-raised-button
+				color="tertiary"
+				type="button"
+				class="button formButton cancel-button"
+				id="cancel-button"
+				(click)="cancel()"
+			>
+				Откажи
+			</button>
+			<button
+				mat-raised-button
+				color="primary"
+				type="button"
+				class="button formButton save-button"
+				id="save-button"
+				(click)="save()"
+			>
+				Запази
+			</button>
+		</div>
+	</form>
+</ng-template>
+<ng-template
+	#formControl_Autocomplete_Template
+	let-form="form"
+	let-formControlName="formControlName"
+	let-autoComplete_scroll_height="autoComplete_scroll_height"
+	let-autoComplete_options="autoComplete_options"
+>
+	<ng-container [formGroup]="form">
+		<mat-form-field
+			appearance="outline"
+			class="editOrNewForm editOrNewForm-{{ formControlName }}"
+		>
+			<mat-label>{{
+				formControlValues[formControlName].label
+			}}</mat-label>
+			<input
+				type="text"
+				matInput
+				formControlName="{{ formControlName }}"
+				[matAutocomplete]="autoGroup"
+				placeholder="{{
+					formControlValues[formControlName].placeholder
+				}}"
+				title="{{ formControlValues[formControlName].title }}"
+				id="formControl-{{ formControlName }}"
+			/>
+			@if (form.get(formControlName).value) {
+				<button
+					type="button"
+					matSuffix
+					mat-icon-button
+					aria-label="Clear"
+					tabindex="-1"
+					class="click-clear-button"
+					(click)="editOrNewForm.get(formControlName)?.setValue('')"
+				>
+					<mat-icon>close</mat-icon>
+				</button>
+			}
+			<mat-autocomplete
+				#autoGroup="matAutocomplete"
+				hideSingleSelectionIndicator
+			>
+				<cdk-virtual-scroll-viewport
+					class="autocomplete-test-viewport"
+					[ngStyle]="{ height: autoComplete_scroll_height }"
+					itemSize="50"
+					minBufferPx="200"
+					maxBufferPx="400"
+				>
+					@if (formControlName === "placeDistrictMunicipality") {
+						<mat-option
+							*cdkVirtualFor="let option of autoComplete_options"
+							[value]="option.placeDistrictMunicipality"
+							>{{ option.placeDistrictMunicipality }}</mat-option
+						>
+					} @else if (formControlName === "country") {
+						@for (option of autoComplete_options; track option) {
+							<mat-option
+								[value]="option.nationality_long_bg"
+								[id]="option.iso_alpha2"
+								>{{
+									option.nationality_long_bg +
+										" [" +
+										option.iso_alpha2 +
+										"]"
+								}}</mat-option
+							>
+						}
+					} @else if (formControlName === "floor") {
+						<mat-option
+							*cdkVirtualFor="let option of autoComplete_options"
+							[value]="option"
+							>{{ option === 0 ? "Партер" : option }}</mat-option
+						>
+					} @else {
+						<mat-option
+							*cdkVirtualFor="let option of autoComplete_options"
+							[value]="option"
+							>{{ option }}</mat-option
+						>
+					}
+				</cdk-virtual-scroll-viewport>
+			</mat-autocomplete>
+			@for (
+				validation of editOrNewFormValidationMessages[formControlName];
+				track validation
+			) {
+				@if (
+					form.get(formControlName)?.hasError(validation.type) &&
+					(form.get(formControlName)?.dirty ||
+						form.get(formControlName)?.touched)
+				) {
+					<mat-error class="error-message">{{
+						validation.message
+					}}</mat-error>
+				}
+			}
+		</mat-form-field>
+	</ng-container>
+</ng-template>
+
+<ng-template
+	#formControl_Input_Template
+	let-form="form"
+	let-formControlName="formControlName"
+	let-nameFromFormControlValues="nameFromFormControlValues"
+>
+	<ng-container [formGroup]="form">
+		<mat-form-field
+			appearance="outline"
+			class="editOrNewForm editOrNewForm-{{ formControlName }}"
+		>
+			<mat-label>{{
+				formControlValues[nameFromFormControlValues || formControlName]
+					.label
+			}}</mat-label>
+			<input
+				type="{{
+					formControlValues[
+						nameFromFormControlValues || formControlName
+					].type
+				}}"
+				matInput
+				[formControlName]="formControlName"
+				placeholder="{{
+					formControlValues[
+						nameFromFormControlValues || formControlName
+					].placeholder
+				}}"
+				title="{{
+					formControlValues[
+						nameFromFormControlValues || formControlName
+					].title
+				}}"
+				id="formControl-{{ formControlName }}"
+			/>
+			@if (form.get(formControlName).value) {
+				<button
+					type="button"
+					matSuffix
+					mat-icon-button
+					aria-label="Clear"
+					tabindex="-1"
+					class="click-clear-button"
+					(click)="form.get(formControlName)?.setValue('')"
+				>
+					<mat-icon>close</mat-icon>
+				</button>
+			}
+			@for (
+				validation of editOrNewFormValidationMessages[formControlName];
+				track validation
+			) {
+				@if (
+					form.get(formControlName)?.hasError(validation.type) &&
+					(form.get(formControlName)?.dirty ||
+						form.get(formControlName)?.touched)
+				) {
+					<mat-error class="error-message">{{
+						validation.message
+					}}</mat-error>
+				}
+			}
+		</mat-form-field>
+	</ng-container>
+</ng-template>
+
+<ng-template
+	#formControl_MatSelect_Template
+	let-form="form"
+	let-formControlName="formControlName"
+	let-options="options"
+>
+	<ng-container [formGroup]="form">
+		<mat-form-field
+			appearance="outline"
+			class="editOrNewForm editOrNewForm-{{ formControlName }}"
+		>
+			<mat-label>{{
+				formControlValues[formControlName].label
+			}}</mat-label>
+			<mat-select
+				matSelect
+				formControlName="{{ formControlName }}"
+				id="formControl-{{ formControlName }}"
+			>
+				@for (option of options; track option) {
+					<mat-option [value]="option.value">
+						{{ option.text }}
+					</mat-option>
+				}
+			</mat-select>
+			@for (
+				validation of editOrNewFormValidationMessages[formControlName];
+				track validation
+			) {
+				@if (
+					form.get(formControlName)?.hasError(validation.type) &&
+					(form.get(formControlName)?.dirty ||
+						form.get(formControlName)?.touched)
+				) {
+					<mat-error class="error-message">{{
+						validation.message
+					}}</mat-error>
+				}
+			}
+		</mat-form-field>
+	</ng-container>
+</ng-template>

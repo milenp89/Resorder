@@ -1,0 +1,62 @@
+<!-- header-navigation.component.html -->
+<!-- Move flex layout directives to the toolbar itself to avoid nested flex conflicts -->
+<mat-toolbar color="primary" fxLayout="row" fxLayoutAlign="start center">
+	<!-- Proper button for sidenav toggle -->
+	<button
+		mat-icon-button
+		type="button"
+		aria-label="Toggle navigation"
+		(click)="onToggleSidenav()"
+		class="nav-toggle"
+	>
+		<mat-icon>menu</mat-icon>
+	</button>
+
+	<h1 fxHide fxShow.gt-sm class="h1-fix">
+		<a
+			class="nav-item nav-link brand"
+			routerLink="/home"
+			routerLinkActive="active"
+			aria-label="Начало"
+		>
+			ПОС
+		</a>
+	</h1>
+
+	<span class="menu-spacer"></span>
+
+	<ng-container>
+		@for (item of navItems(); track item.route ?? item.displayName) {
+			@if (item.children?.length) {
+				<!-- Branch node: use mat-button (not mat-icon-button) to allow text + icon comfortably -->
+				<button
+					type="button"
+					class="nav-item nav-link"
+					mat-button
+					[matMenuTriggerFor]="menu.childMenu"
+					aria-haspopup="true"
+					[attr.aria-label]="item.displayName"
+				>
+					<span fxHide fxShow.gt-sm>{{ item.displayName }}</span>
+					<mat-icon>{{ item.iconName }}</mat-icon>
+				</button>
+
+				<app-header-navigation-children
+					#menu
+					[childrenNavItems]="item.children"
+				></app-header-navigation-children>
+			} @else {
+				<!-- Leaf node: anchor navigates with routerLink -->
+				<a
+					class="nav-item nav-link"
+					[routerLink]="item.route"
+					routerLinkActive="active"
+					[attr.aria-label]="item.displayName"
+				>
+					<span fxHide fxShow.gt-sm>{{ item.displayName }}</span>
+					<mat-icon>{{ item.iconName }}</mat-icon>
+				</a>
+			}
+		}
+	</ng-container>
+</mat-toolbar>

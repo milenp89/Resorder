@@ -1,0 +1,24 @@
+// image-cropper {
+//   border-radius: 100%
+// }
+
+// .confirm-dialog-container {
+//   max-width: none;
+//   width: 100vw;
+//   height: 100vh;
+// }
+
+.full-screen-modal .mat-dialog-container {
+	padding: 1em;
+	width: 100%;
+	height: 100%;
+}
+
+#save-crop-image-dialog-button {
+	height: 50px;
+	width: 50%;
+	background-color: #b6bece;
+	color: white;
+	border-radius: 0px;
+	margin-bottom: 15px;
+}

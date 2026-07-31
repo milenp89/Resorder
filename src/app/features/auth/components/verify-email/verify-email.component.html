@@ -1,0 +1,56 @@
+<div class="auth-container">
+	<mat-card>
+		<mat-card-header>
+			<mat-card-title>Waiting for Verification</mat-card-title>
+		</mat-card-header>
+
+		<mat-card-content>
+			<div class="waiting-container">
+				<!-- The spinner is always present -->
+				<mat-spinner diameter="60"></mat-spinner>
+
+				<h2>Check your inbox to continue</h2>
+
+				@if (authService.currentUser(); as user) {
+					<p class="main-text">
+						A verification link was sent to
+						<strong>{{ user.email }}</strong
+						>.
+					</p>
+				} @else {
+					<p class="main-text">
+						A verification link has been sent to your email address.
+					</p>
+				}
+
+				<p class="subtle-text">
+					This page is listening for your confirmation and will
+					redirect automatically once you're verified.
+				</p>
+
+				<!-- The resend button is part of the main waiting state -->
+				@if (isResending()) {
+					<mat-progress-spinner
+						mode="indeterminate"
+						diameter="20"
+					></mat-progress-spinner>
+				} @else {
+					<button
+						mat-stroked-button
+						class="resend-button"
+						[disabled]="isResending()"
+						(click)="onResendVerification()"
+					>
+						<mat-icon>send</mat-icon>
+						<span>Resend Verification Email</span>
+					</button>
+				}
+			</div>
+		</mat-card-content>
+
+		<mat-card-actions align="end">
+			<span>Verified already?</span>
+			<a mat-button routerLink="/login">Go to Sign In</a>
+		</mat-card-actions>
+	</mat-card>
+</div>

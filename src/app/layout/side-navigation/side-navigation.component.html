@@ -1,0 +1,32 @@
+<mat-nav-list>
+	@for (navItem of navItems(); track navItem) {
+		<!-- Handle main menu navItems here -->
+		@if (navItem.children) {
+			@if (authService.isAuthorized(navItem.allowedRoles)) {
+				<mat-list-item [matMenuTriggerFor]="menu.buildMenu">
+					<a matline>{{ navItem.displayName }}&nbsp;</a>
+					@if (navItem.iconName) {
+						<mat-icon>{{ navItem.iconName }}</mat-icon>
+					}
+				</mat-list-item>
+			}
+			<app-side-navigation-children
+				#menu
+				[childrenNavItems]="navItem.children"
+			></app-side-navigation-children>
+		} @else {
+			<!-- Leaf sub menu navItems here -->
+			@if (authService.isAuthorized(navItem.allowedRoles)) {
+				<mat-list-item
+					[routerLink]="navItem.route"
+					(click)="onSidenavClose()"
+				>
+					<a matline>{{ navItem.displayName }}&nbsp;</a>
+					@if (navItem.iconName) {
+						<mat-icon>{{ navItem.iconName }}</mat-icon>
+					}
+				</mat-list-item>
+			}
+		}
+	}
+</mat-nav-list>

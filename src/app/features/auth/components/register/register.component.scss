@@ -1,0 +1,63 @@
+:host {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100%;
+	//   background-color: #f5f5f5;
+}
+
+.auth-container {
+	max-width: 400px;
+	width: 100%;
+}
+
+mat-card {
+	padding: 24px;
+}
+
+mat-card-title {
+	text-align: center;
+	margin-bottom: 24px;
+}
+
+mat-form-field {
+	width: 100%;
+	margin-bottom: 8px;
+}
+
+.auth-button {
+	width: 100%;
+	padding: 18px 0;
+	font-size: 16px;
+}
+
+.google-btn {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 8px;
+}
+
+.separator {
+	display: flex;
+	align-items: center;
+	text-align: center;
+	margin: 24px 0;
+	color: rgba(0, 0, 0, 0.54);
+
+	mat-divider {
+		flex: 1;
+	}
+
+	span {
+		padding: 0 16px;
+	}
+}
+
+mat-card-actions {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 16px 0 0;
+	margin-top: 16px;
+}

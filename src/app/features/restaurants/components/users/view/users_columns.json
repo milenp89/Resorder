@@ -1,0 +1,16 @@
+[
+	{ "field": "index", "header": "No", "sort": true },
+	{ "field": "action", "header": "Действие" },
+	{
+		"field": "email",
+		"header": "Имейл",
+		"sort": true,
+		"filter": true
+	},
+	{
+		"field": "role",
+		"header": "Роля",
+		"sort": true,
+		"filter": true
+	}
+]

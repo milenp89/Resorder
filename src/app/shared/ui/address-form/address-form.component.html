@@ -1,0 +1,131 @@
+<div [formGroup]="addressForm" class="address-form-container">
+	<!-- Country -->
+	<mat-form-field class="form-field form-field-country">
+		<mat-label>{{ formControlValues["country"].placeholder }}</mat-label>
+		<input type="text" matInput formControlName="country" [matAutocomplete]="auto_country" id="formControl-country"/>
+		<mat-autocomplete #auto_country="matAutocomplete">
+			<cdk-virtual-scroll-viewport class="autocomplete-viewport" [style.height]="country_scroll_height" itemSize="50">
+				<mat-option *cdkVirtualFor="let option of country_options; trackBy: trackByCountry" [value]="option.nationality_long_bg">
+					{{ option.nationality_long_bg }}
+				</mat-option>
+			</cdk-virtual-scroll-viewport>
+		</mat-autocomplete>
+		@if(addressForm.get('country')?.value){ <button type="button" matSuffix mat-icon-button class="clear-button" (click)="addressForm.get('country')?.reset()"><mat-icon>close</mat-icon></button> }
+        @if(addressForm.get('country')?.hasError('required') && addressForm.get('country')?.touched){ <mat-error>Държавата е задължителна.</mat-error> }
+        @if(addressForm.get('country')?.hasError('mustMatch') && addressForm.get('country')?.touched){ <mat-error>Моля, изберете валидна държава от списъка.</mat-error> }
+	</mat-form-field>
+
+	<!-- District -->
+	<mat-form-field class="form-field form-field-district">
+		<mat-label>{{ formControlValues["district"].placeholder }}</mat-label>
+		<input type="text" matInput formControlName="district" [matAutocomplete]="auto_district" id="formControl-district"/>
+		<mat-autocomplete #auto_district="matAutocomplete">
+			<cdk-virtual-scroll-viewport class="autocomplete-viewport" [style.height]="district_scroll_height" itemSize="50">
+				<mat-option *cdkVirtualFor="let option of district_options; trackBy: trackByIndex" [value]="option">
+					{{ option }}
+				</mat-option>
+			</cdk-virtual-scroll-viewport>
+		</mat-autocomplete>
+        @if(addressForm.get('district')?.value){ <button type="button" matSuffix mat-icon-button class="clear-button" (click)="addressForm.get('district')?.reset()"><mat-icon>close</mat-icon></button> }
+        @if(addressForm.get('district')?.hasError('required') && addressForm.get('district')?.touched){ <mat-error>Областта е задължителна.</mat-error> }
+        @if(addressForm.get('district')?.hasError('mustMatch') && addressForm.get('district')?.touched){ <mat-error>Моля, изберете валидна област от списъка.</mat-error> }
+	</mat-form-field>
+
+	<!-- Municipality -->
+	<mat-form-field class="form-field form-field-municipality">
+		<mat-label>{{ formControlValues["municipality"].placeholder }}</mat-label>
+		<input type="text" matInput formControlName="municipality" [matAutocomplete]="auto_municipality" id="formControl-municipality"/>
+		<mat-autocomplete #auto_municipality="matAutocomplete">
+			<cdk-virtual-scroll-viewport class="autocomplete-viewport" [style.height]="municipality_scroll_height" itemSize="50">
+				<mat-option *cdkVirtualFor="let option of municipality_options; trackBy: trackByIndex" [value]="option">
+					{{ option }}
+				</mat-option>
+			</cdk-virtual-scroll-viewport>
+		</mat-autocomplete>
+        @if(addressForm.get('municipality')?.value){ <button type="button" matSuffix mat-icon-button class="clear-button" (click)="addressForm.get('municipality')?.reset()"><mat-icon>close</mat-icon></button> }
+        @if(addressForm.get('municipality')?.hasError('required') && addressForm.get('municipality')?.touched){ <mat-error>Общината е задължителна.</mat-error> }
+        @if(addressForm.get('municipality')?.hasError('mustMatch') && addressForm.get('municipality')?.touched){ <mat-error>Моля, изберете валидна община от списъка.</mat-error> }
+	</mat-form-field>
+
+	<!-- Place -->
+	<mat-form-field class="form-field form-field-placeDistrictMunicipality">
+		<mat-label>{{ formControlValues["placeDistrictMunicipality"].placeholder }}</mat-label>
+		<input type="text" matInput formControlName="placeDistrictMunicipality" [matAutocomplete]="auto_placeDistrictMunicipality" id="formControl-placeDistrictMunicipality"/>
+		<mat-autocomplete #auto_placeDistrictMunicipality="matAutocomplete">
+			<cdk-virtual-scroll-viewport class="autocomplete-viewport" [style.height]="place_scroll_height" itemSize="50">
+				<mat-option *cdkVirtualFor="let option of place_options; trackBy: trackByPlace" [value]="option.placeDistrictMunicipality">
+					{{ option.placeDistrictMunicipality }}
+				</mat-option>
+			</cdk-virtual-scroll-viewport>
+		</mat-autocomplete>
+        @if(addressForm.get('placeDistrictMunicipality')?.value){ <button type="button" matSuffix mat-icon-button class="clear-button" (click)="addressForm.get('placeDistrictMunicipality')?.reset()"><mat-icon>close</mat-icon></button> }
+        @if(addressForm.get('placeDistrictMunicipality')?.hasError('required') && addressForm.get('placeDistrictMunicipality')?.touched){ <mat-error>Населеното място е задължително.</mat-error> }
+        @if(addressForm.get('placeDistrictMunicipality')?.hasError('mustMatch') && addressForm.get('placeDistrictMunicipality')?.touched){ <mat-error>Моля, изберете валидно населено място от списъка.</mat-error> }
+	</mat-form-field>
+
+    <!-- Post Code -->
+    <mat-form-field class="form-field form-field-postCode">
+        <mat-label>{{ formControlValues["postCode"].placeholder }}</mat-label>
+        <input type="text" matInput formControlName="postCode" [matAutocomplete]="auto_postCode" id="formControl-postCode"/>
+        <mat-autocomplete #auto_postCode="matAutocomplete">
+            <mat-option *ngFor="let option of postCode_options" [value]="option">{{ option }}</mat-option>
+        </mat-autocomplete>
+        @if(addressForm.get('postCode')?.value){ <button type="button" matSuffix mat-icon-button (click)="addressForm.get('postCode')?.reset()"><mat-icon>close</mat-icon></button> }
+        @if(addressForm.get('postCode')?.hasError('mustMatch') && addressForm.get('postCode')?.touched){ <mat-error>Моля, изберете валиден код от списъка.</mat-error> }
+        @if(addressForm.get('postCode')?.hasError('invalidDigits') && addressForm.get('postCode')?.touched){ <mat-error>Моля, въведете валиден пощенски код.</mat-error> }
+
+	</mat-form-field>
+
+	<!-- Neighborhood -->
+	 @if (showNeighborhoodField) {
+	<mat-form-field class="form-field form-field-neighborhood">
+		<mat-label>{{ formControlValues["neighborhood"].placeholder }}</mat-label>
+		<input type="text" matInput formControlName="neighborhood" [matAutocomplete]="auto_neighborhood" id="formControl-neighborhood"/>
+		<mat-autocomplete #auto_neighborhood="matAutocomplete">
+			<cdk-virtual-scroll-viewport class="autocomplete-viewport" [style.height]="neighborhood_scroll_height" itemSize="50">
+				<mat-option *cdkVirtualFor="let option of neighborhood_options; trackBy: trackByIndex" [value]="option">
+					{{ option }}
+				</mat-option>
+			</cdk-virtual-scroll-viewport>
+		</mat-autocomplete>
+        @if(addressForm.get('neighborhood')?.value){ <button type="button" matSuffix mat-icon-button class="clear-button" (click)="addressForm.get('neighborhood')?.reset()"><mat-icon>close</mat-icon></button> }
+        @if(addressForm.get('neighborhood')?.hasError('mustMatch') && addressForm.get('neighborhood')?.touched){ <mat-error>Моля, изберете валиден квартал от списъка.</mat-error> }
+	</mat-form-field>
+	 }
+	<!-- Street -->
+	<mat-form-field class="form-field form-field-street">
+		<mat-label>{{ formControlValues["street"].placeholder }}</mat-label>
+		<input type="text" matInput formControlName="street" [matAutocomplete]="auto_street" id="formControl-street"/>
+		<mat-autocomplete #auto_street="matAutocomplete">
+			<cdk-virtual-scroll-viewport class="autocomplete-viewport" [style.height]="street_scroll_height" itemSize="50">
+				<mat-option *cdkVirtualFor="let option of street_options; trackBy: trackByIndex" [value]="option">
+					{{ option }}
+				</mat-option>
+			</cdk-virtual-scroll-viewport>
+		</mat-autocomplete>
+        @if(addressForm.get('street')?.value){ <button type="button" matSuffix mat-icon-button (click)="addressForm.get('street')?.reset()"><mat-icon>close</mat-icon></button> }
+        @if(addressForm.get('street')?.hasError('mustMatch') && addressForm.get('street')?.touched){ <mat-error>Моля, изберете валидна улица от списъка.</mat-error> }
+	    @if(addressForm.get('street')?.hasError('required') && addressForm.get('country')?.touched){ <mat-error>Улицата е задължителна.</mat-error> }
+	</mat-form-field>
+
+	<!-- Street Number -->
+	<mat-form-field class="form-field form-field-streetNumber">
+		<mat-label>{{ formControlValues["streetNumber"].placeholder }}</mat-label>
+		<input type="text" matInput formControlName="streetNumber" id="formControl-streetNumber"/>
+        @if(addressForm.get('streetNumber')?.value){ <button type="button" matSuffix mat-icon-button (click)="addressForm.get('streetNumber')?.reset()"><mat-icon>close</mat-icon></button> }
+        @if(addressForm.get('streetNumber')?.hasError('invalidNumber') && addressForm.get('streetNumber')?.touched){ <mat-error>Моля, въведете валиден номер.</mat-error> }
+	</mat-form-field>
+
+	<!-- Floor -->
+	<mat-form-field class="form-field form-field-floor">
+		<mat-label>{{ formControlValues["floor"].placeholder }}</mat-label>
+		<input type="text" matInput formControlName="floor" [matAutocomplete]="auto_floor" id="formControl-floor"/>
+		<mat-autocomplete #auto_floor="matAutocomplete">
+			<mat-option *ngFor="let option of floor_options" [value]="option">
+				{{ option === 0 ? 'Партер' : option }}
+			</mat-option>
+		</mat-autocomplete>
+        @if(addressForm.get('floor')?.value){ <button type="button" matSuffix mat-icon-button (click)="addressForm.get('floor')?.reset()"><mat-icon>close</mat-icon></button> }
+        @if(addressForm.get('floor')?.hasError('mustMatch') && addressForm.get('floor')?.touched){ <mat-error>Моля, изберете валиден етаж от списъка.</mat-error> }
+	</mat-form-field>
+</div>

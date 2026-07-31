@@ -1,0 +1,50 @@
+.multiselect-autocomplete-categories {
+	width: 750px;
+}
+.multiselect-autocomplete-ingredients {
+	width: 750px;
+}
+
+mat-form-field {
+	margin-right: 30px;
+	margin-left: 5px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+
+@media (max-width: 959.99px) {
+	// Same as for fxShow.gt-sm
+	/* tablet, landscape iPad, lo-res laptops ands desktops */
+	mat-form-field.multiselect-autocomplete {
+		width: 90%;
+	}
+}
+
+mat-chip-row {
+	max-width: 90%;
+	height: max-content;
+}
+
+:host ::ng-deep .mdc-evolution-chip-set__chips {
+	max-width: 100%;
+}
+
+:host ::ng-deep .mat-mdc-standard-chip .mdc-evolution-chip__cell--primary,
+:host ::ng-deep .mat-mdc-standard-chip .mdc-evolution-chip__action--primary,
+:host ::ng-deep .mat-mdc-standard-chip .mat-mdc-chip-action-label {
+	// https://stackoverflow.com/questions/76313304/angular-material-16-chip-text-with-overflow
+	// overflow: hidden;
+	white-space: normal;
+}
+
+//   mat-slide-toggle {
+// 	padding-top: 15px;
+//   }
+
+::ng-deep button.mdc-switch:focus {
+	background-color: transparent;
+}
+
+// .autocomplete_styling {
+// 	background-color: white;
+// }

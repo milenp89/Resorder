@@ -1,0 +1,105 @@
+mat-form-field {
+	&.formControl {
+		margin-right: 30px;
+		margin-left: 5px;
+		margin-top: 10px;
+		margin-bottom: 10px;
+	}
+
+	&.formControl-supportEmail,
+	&.formControl-ownerEmail,
+	&.formControl-name,
+	&.formControl-parentCompanyName,
+	&.formControl-email,
+	&.formControl-fullName,
+	&.formControl-phoneNumber,
+	&.formControl-email,
+	&.formControl-fullName,
+	&.formControl-phoneNumber {
+		width: 350px;
+	}
+
+	&.formControl-country,
+	&.formControl-district,
+	&.formControl-municipality,
+	&.formControl-neighborhood,
+	&.formControl-street {
+		width: 400px;
+	}
+
+	&.formControl-postCode,
+	&.formControl-streetNumber,
+	&.formControl-floor {
+		width: 150px;
+	}
+
+	&.formControl-role {
+		width: 250px;
+	}
+
+	&.formControl-placeDistrictMunicipality {
+		width: 450px;
+	}
+
+	&.formControl-details {
+		width: 735px;
+	}
+	&.formControl-generalItem {
+		width: 550px;
+	}
+}
+
+@media (max-width: 959.99px) {
+	// Same as for fxShow.gt-sm
+	/* tablet, landscape iPad, lo-res laptops ands desktops */
+	mat-form-field.formControl {
+		width: 90%;
+	}
+}
+
+mat-slide-toggle {
+	padding-top: 15px;
+}
+.form-section,
+.view-section {
+	margin-top: 25px;
+	margin-bottom: 25px;
+}
+
+img {
+	border-radius: 100%;
+}
+
+.img-thumbnail {
+	width: 150px;
+	// max-width: 5%;
+}
+
+.formButton {
+	width: 30%;
+	height: 65px;
+	margin-right: 1%;
+}
+::ng-deep button.mdc-switch:focus {
+	background-color: transparent;
+}
+
+.mat-list-subitem {
+	margin-left: 30px;
+}
+
+.click-to-edit:hover {
+	border-radius: 25px;
+	background-color: #f8f8f8;
+}
+
+[mattooltip] {
+	// https://github.com/angular/components/issues/4892
+	touch-action: auto !important;
+}
+
+.float-right {
+	float: right;
+	margin: 20px;
+	// width:300px; // or 33% for equal width independent of parent width
+}

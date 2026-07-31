@@ -1,0 +1,337 @@
+<div>
+	<mat-accordion class="" multi>
+		<mat-expansion-panel
+			[expanded]="filterPanelOpened"
+			(opened)="filterPanelOpened = true"
+			(closed)="filterPanelOpened = false"
+		>
+			<mat-expansion-panel-header collapsedHeight="*" expandedHeight="*">
+				<mat-panel-title>
+					<mat-icon>
+						@if (filterPanelOpened) {
+							filter_alt_off
+						} @else {
+							filter_alt
+						}
+					</mat-icon>
+					<span fxHide fxShow.gt-sm>Филтрирай търсенето</span>
+				</mat-panel-title>
+				<mat-panel-description>
+					{{ filterPanelDescriptionMessage }}
+				</mat-panel-description>
+			</mat-expansion-panel-header>
+			<form [formGroup]="filterForm">
+				<!-- Колона за филтриране -->
+				<mat-form-field appearance="outline" class="filter">
+					<mat-label>Колона за филтриране</mat-label>
+					<mat-select
+						matSelect
+						formControlName="filterColumn"
+						(valueChange)="applyFilter($event, 'filterColumn')"
+					>
+						@for (
+							column of filterableColumns();
+							track column.field
+						) {
+							<mat-option [value]="column.field">
+								{{ column.header }}
+							</mat-option>
+						}
+					</mat-select>
+				</mat-form-field>
+				<!-- Операция за филтриране -->
+				@if (
+					filterForm.value.filterColumn !== "status" &&
+					filterForm.value.filterColumn !== "gender" &&
+					filterForm.value.filterColumn !== "role" &&
+					filterForm.value.filterColumn !== "useParentItem"
+				) {
+					<mat-form-field appearance="outline" class="filter">
+						<mat-label>Операция за филтриране</mat-label>
+						<mat-select
+							matSelect
+							formControlName="filterOperation"
+							(valueChange)="
+								applyFilter($event, 'filterOperation')
+							"
+						>
+							@if (
+								filterForm.value.filterColumn === "createdAt" ||
+								filterForm.value.filterColumn === "updatedAt"
+							) {
+								@for (
+									filterOperation of filterOperationsDate;
+									track filterOperation
+								) {
+									<mat-option [value]="filterOperation.id">
+										{{ filterOperation.value }}
+									</mat-option>
+								}
+							} @else {
+								@for (
+									filterOperation of filterOperations;
+									track filterOperation
+								) {
+									<mat-option [value]="filterOperation.id">
+										{{ filterOperation.value }}
+									</mat-option>
+								}
+							}
+						</mat-select>
+					</mat-form-field>
+				}
+
+				<!-- Стойност за филтриране -->
+				@if (filterForm.value.filterColumn === "status") {
+					<mat-form-field appearance="outline" class="filter">
+						<mat-label>Статус</mat-label>
+						<mat-select
+							matSelect
+							formControlName="filterValue"
+							(valueChange)="
+								applyFilter(
+									$event,
+									'filterValue',
+									filterForm.value.filterColumn
+								)
+							"
+						>
+							@for (status of statuses; track status) {
+								<mat-option [value]="status.value">
+									{{ status.text }}
+								</mat-option>
+							}
+						</mat-select>
+					</mat-form-field>
+				} @else if (filterForm.value.filterColumn === "gender") {
+					<mat-form-field appearance="outline" class="filter">
+						<mat-label>Изберете пол</mat-label>
+						<mat-select
+							matSelect
+							formControlName="filterValue"
+							(valueChange)="
+								applyFilter(
+									$event,
+									'filterValue',
+									filterForm.value.filterColumn
+								)
+							"
+						>
+							@for (gender of genders; track gender) {
+								<mat-option [value]="gender.value">
+									{{ gender.text }}
+								</mat-option>
+							}
+						</mat-select>
+					</mat-form-field>
+				} @else if (filterForm.value.filterColumn === "useParentItem") {
+					<mat-form-field appearance="outline" class="filter">
+						<mat-label>Собствено описание</mat-label>
+						<mat-select
+							matSelect
+							formControlName="filterValue"
+							(valueChange)="
+								applyFilter(
+									$event,
+									'filterValue',
+									filterForm.value.filterColumn
+								)
+							"
+						>
+							@for (
+								useParentItemOption of useParentItemOptions;
+								track useParentItemOption
+							) {
+								<mat-option [value]="useParentItemOption.value">
+									{{ useParentItemOption.text }}
+								</mat-option>
+							}
+						</mat-select>
+					</mat-form-field>
+				} @else if (filterForm.value.filterColumn === "role") {
+					<mat-form-field appearance="outline" class="filter">
+						<mat-label>Изберете роля</mat-label>
+						<mat-select
+							matSelect
+							formControlName="filterValue"
+							(valueChange)="
+								applyFilter(
+									$event,
+									'filterValue',
+									filterForm.value.filterColumn
+								)
+							"
+						>
+							@for (role of roles; track role) {
+								<mat-option [value]="role.value">
+									{{ role.text }}
+								</mat-option>
+							}
+						</mat-select>
+					</mat-form-field>
+				} @else if (filterForm.value.filterColumn === "country") {
+					<mat-form-field appearance="outline" class="filter">
+						<mat-label>Държава</mat-label>
+						<input
+							type="text"
+							matInput
+							formControlName="filterValue"
+							[matAutocomplete]="countryCodeAutoGroup"
+							placeholder="Пример: България"
+							title="Държава"
+							(change)="applyFilter($event, 'filterValue')"
+						/>
+						<mat-autocomplete
+							#countryCodeAutoGroup="matAutocomplete"
+							(optionSelected)="
+								applyFilter($event, 'filterValue')
+							"
+						>
+							@for (country of country_options; track country) {
+								<mat-option
+									[value]="country.nationality_long_bg"
+									[id]="country.iso_alpha2"
+								>
+									{{
+										country.nationality_long_bg +
+											" [" +
+											country.iso_alpha2 +
+											"]"
+									}}
+								</mat-option>
+							}
+						</mat-autocomplete>
+					</mat-form-field>
+				} @else if (
+					filterForm.value.filterColumn ===
+					"placeDistrictMunicipality"
+				) {
+					<mat-form-field appearance="outline" class="filter">
+						<mat-label>Населено място</mat-label>
+						<input
+							type="text"
+							matInput
+							formControlName="filterValue"
+							[matAutocomplete]="
+								placeDistrictMunicipalityAutoGroup
+							"
+							placeholder="Пример: гр. София"
+							title="Населено място"
+							(change)="applyFilter($event, 'filterValue')"
+						/>
+						<mat-autocomplete
+							#placeDistrictMunicipalityAutoGroup="matAutocomplete"
+							(optionSelected)="
+								applyFilter($event, 'filterValue')
+							"
+						>
+							<cdk-virtual-scroll-viewport
+								class="autocomplete-test-viewport"
+								[ngStyle]="{ height: place_scroll_height }"
+								itemSize="50"
+								minBufferPx="200"
+								maxBufferPx="400"
+							>
+								<mat-option
+									*cdkVirtualFor="let place of place_options"
+									[value]="place.placeDistrictMunicipality"
+								>
+									{{ place.placeDistrictMunicipality }}
+								</mat-option>
+							</cdk-virtual-scroll-viewport>
+						</mat-autocomplete>
+					</mat-form-field>
+				} @else if (
+					filterForm.value.filterColumn === "createdAt" ||
+					filterForm.value.filterColumn === "updatedAt"
+				) {
+					<mat-form-field appearance="outline" class="filter">
+						<mat-label>Choose a date</mat-label>
+						<input
+							placeholder="Example: 12/30/2023"
+							matInput
+							formControlName="filterValue"
+							[matDatepicker]="picker"
+							(dateChange)="
+								applyFilter(
+									$event,
+									'filterValue',
+									filterForm.value.filterColumn
+								)
+							"
+						/>
+						<mat-hint>MM/DD/YYYY</mat-hint>
+						<mat-datepicker-toggle
+							matIconSuffix
+							[for]="picker"
+						></mat-datepicker-toggle>
+						<mat-datepicker #picker></mat-datepicker>
+					</mat-form-field>
+				} @else {
+					<mat-form-field appearance="outline" class="filter">
+						<mat-label>Стойност за филтриране</mat-label>
+						<input
+							type="text"
+							matInput
+							formControlName="filterValue"
+							placeholder="Пример: Иван"
+							(change)="applyFilter($event, 'filterValue')"
+						/>
+					</mat-form-field>
+				}
+
+				@if (verifyIfFilterIsApplied()) {
+					<button
+						mat-raised-button
+						color="secondary"
+						type="button"
+						class="button"
+						(click)="clearFilter()"
+					>
+						<mat-icon>clear</mat-icon>
+						Изчисти
+					</button>
+				}
+			</form>
+
+			@if (verifyIfFilterIsApplied()) {
+				<button
+					mat-raised-button
+					color="primary"
+					type="button"
+					class="button"
+					(click)="submitFilter()"
+				>
+					Приложи
+				</button>
+			}
+		</mat-expansion-panel>
+	</mat-accordion>
+</div>
+
+<div>
+	@if (!filterPanelOpened) {
+		<button
+			mat-icon-button
+			color="primary"
+			class="button"
+			(click)="refreshButton()"
+			aria-label="Refresh data"
+		>
+			<mat-icon class="refresh-icon">refresh</mat-icon>
+		</button>
+
+		@if (newEntityText()) {
+			<button
+				mat-raised-button
+				color="primary"
+				type="button"
+				class="button create"
+				(click)="newEntityButton()"
+			>
+				<span fxHide fxShow.gt-sm>{{ newEntityText() }}</span>
+				<mat-icon>exposure_plus_1</mat-icon>
+			</button>
+		}
+	}
+</div>

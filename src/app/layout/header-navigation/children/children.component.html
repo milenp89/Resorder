@@ -1,0 +1,33 @@
+<!-- header-navigation-children.component.html -->
+<mat-menu #childMenu="matMenu" [overlapTrigger]="false">
+	@for (
+		child of childrenNavItems() ?? [];
+		track child.route ?? child.displayName
+	) {
+		@if (child.children?.length) {
+			<!-- Branch node (submenu trigger) -->
+			<button
+				mat-menu-item
+				type="button"
+				[matMenuTriggerFor]="submenu.childMenu"
+			>
+				<mat-icon matMenuItemIcon>{{ child.iconName }}</mat-icon>
+				<span class="nav-link-children">{{ child.displayName }}</span>
+			</button>
+
+			<app-header-navigation-children
+				#submenu
+				[childrenNavItems]="child.children"
+			></app-header-navigation-children>
+		} @else {
+			<!-- Leaf node -->
+			@if (child.route === "/logout") {
+				<mat-divider></mat-divider>
+			}
+			<a mat-menu-item [routerLink]="child.route">
+				<mat-icon matMenuItemIcon>{{ child.iconName }}</mat-icon>
+				<span class="nav-link-children">{{ child.displayName }}</span>
+			</a>
+		}
+	}
+</mat-menu>

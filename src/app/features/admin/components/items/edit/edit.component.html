@@ -1,0 +1,32 @@
+@if (itemData()) {
+	<edit-or-new-form-item
+		[editOrNewComponentType]="componentType"
+		[editOrNewFallbackImage]="fallbackImage"
+		[editOrNewData]="itemData()"
+		[restaurantData]="restaurantData()"
+		(formSaved)="saveItem($event)"
+		(formCancelled)="saveItem_cancel_returnToList($event)"
+	>
+	</edit-or-new-form-item>
+} @else {
+	<ngx-spinner
+		bdColor="rgba(51,51,51,0.8)"
+		size="medium"
+		color="#ffffff"
+		type="ball-scale-multiple"
+		name="loadingData"
+	>
+		<p class="ngx-spinner">{{ loadingDataText }}</p>
+	</ngx-spinner>
+}
+
+<ngx-spinner
+	bdColor="rgba(51,51,51,0.8)"
+	size="medium"
+	color="#ffffff"
+	type="ball-scale-multiple"
+	name="saveLoading"
+	[fullScreen]="true"
+>
+	<p class="ngx-spinner">{{ saveLoadingText }}</p>
+</ngx-spinner>

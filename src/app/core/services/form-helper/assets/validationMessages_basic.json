@@ -1,0 +1,83 @@
+{
+	"country": [
+		{
+			"type": "required",
+			"message": "Моля изберете държава. Пример: \"България\"."
+		},
+		{
+			"type": "invalidCountry",
+			"message": "Моля изберете Държава от списъка."
+		}
+	],
+	"placeDistrictMunicipality": [
+		{
+			"type": "required",
+			"message": "Моля изберете населено място. Пример: \"гр. София (София | Столична)\"."
+		},
+		{
+			"type": "invalidPlaceDistrictMunicipality",
+			"message": "Моля изберете населено място от списъка."
+		}
+	],
+	"neighborhood": [],
+	"street": [
+		{
+			"type": "required",
+			"message": "Моля въведете улица."
+		}
+	],
+	"streetNumber": [
+		{
+			"type": "invalidNumber",
+			"message": "Моля въведете валиден номер на улица със цифри."
+		}
+	],
+	"floor": [
+		{
+			"type": "min",
+			"message": "Моля изберете етаж по-голям от 0."
+		},
+		{
+			"type": "max",
+			"message": "Моля изберете етаж по-малък от 44"
+		},
+		{
+			"type": "invalidNumber",
+			"message": "Моля въведете валиден номер на етаж със цифри."
+		}
+	],
+	"postCode": [
+		{
+			"type": "min",
+			"message": "Моля изберете валиден пощенски код между 1000 и 9999"
+		},
+		{
+			"type": "max",
+			"message": "Моля изберете валиден пощенски код между 1000 и 9999"
+		},
+		{
+			"type": "invalidNumber",
+			"message": "Моля въведете валиден пощенски код със цифри"
+		}
+	],
+	"district": [
+		{
+			"type": "required",
+			"message": "Моля изберете област. Пример: \"София\"."
+		},
+		{
+			"type": "invalidDistrict",
+			"message": "Моля изберете Област от списъка."
+		}
+	],
+	"municipality": [
+		{
+			"type": "required",
+			"message": "Моля изберете община. Пример: \"Столична\"."
+		},
+		{
+			"type": "invalidMunicipality",
+			"message": "Моля изберете община от списъка."
+		}
+	]
+}

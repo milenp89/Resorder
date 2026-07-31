@@ -1,0 +1,124 @@
+// Custom Theming for Angular Material
+// For more information: https://material.angular.io/guide/theming
+@use "@angular/material" as mat;
+@include mat.elevation-classes();
+@include mat.app-background();
+// @import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+// Include the common styles for Angular Material. We include this here so that you only
+// have to load a single css file for Angular Material in your app.
+// Be sure that you only ever include this mixin once!
+
+// Create the theme object. A theme consists of configurations for individual
+// theming systems such as "color" or "typography".
+// $POS-theme: mat.define-theme((
+//   color: (
+//     // theme-type: dark,
+//     theme-type: light,
+//     primary: mat.$blue-palette,
+// 		tertiary: mat.$red-palette
+//     // accent: mat.$violet-palette,
+//     // warn: mat.$red-palette
+//   ),
+//   typography: (
+//     brand-family: 'Comic Sans',
+//     bold-weight: 900,
+// 		// plain-family: 'Calibri'
+//   ),
+//   density: (
+//     scale: -1
+//   )
+// ));
+
+// Define the theme object.
+// $angular-material-theming-css-vars-theme: mat.define-theme(
+//   (
+//     color: (
+//       theme-type: light,
+//       primary: mat.$azure-palette,
+//       tertiary: mat.$blue-palette,
+//     ),
+//     density: (
+//       scale: 0,
+//     ),
+//   )
+// );
+
+$light-theme: mat.define-theme(
+	(
+		color: (
+			primary: mat.$orange-palette,
+			tertiary: mat.$yellow-palette,
+		),
+	)
+);
+
+$dark-theme: mat.define-theme(
+	(
+		color: (
+			theme-type: dark,
+		),
+	)
+);
+
+$cancel-button-theme: mat.define-theme(
+	(
+		color: (
+			primary: mat.$red-palette,
+		),
+	)
+);
+
+$save-button-theme: mat.define-theme(
+	(
+		color: (
+			primary: mat.$azure-palette,
+		),
+	)
+);
+
+// $menu-theme: mat.define-theme((
+//   color: (
+//     theme-type: light,
+//     primary: mat.$orange-palette, // https://material.angular.io/guide/theming
+//   )
+// ));
+
+// Include theme styles for core and each component used in your app.
+// Alternatively, you can import and @include the theme mixins for each component
+// that you are using.
+
+html {
+	@include mat.all-component-themes($light-theme);
+	// @include mat.core-theme($POS-theme);
+	// @include mat.all-component-themes($POS-theme);
+}
+
+// mat-sidenav, mat-toolbar, .mat-mdc-menu-panel {
+mat-sidenav,
+mat-toolbar {
+	// Override the colors to create a dark sidenav.
+	@include mat.all-component-colors($dark-theme);
+}
+
+app-footer {
+	background-color: black;
+	color: white;
+}
+
+// .mat-mdc-menu-panel {
+//   @include mat.all-component-colors($menu-theme);
+// }
+
+.save-button,
+.update-button,
+.ok-button,
+.yes-button {
+	@include mat.all-component-colors($save-button-theme);
+}
+
+.cancel-button,
+.delete-button,
+.no-button {
+	@include mat.all-component-colors($cancel-button-theme);
+}

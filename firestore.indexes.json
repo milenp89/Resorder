@@ -1,0 +1,93 @@
+{
+	"indexes": [
+		{
+			"collectionGroup": "companies",
+			"queryScope": "COLLECTION",
+			"fields": [
+				{
+					"fieldPath": "ownerUID",
+					"order": "ASCENDING"
+				},
+				{
+					"fieldPath": "createdAt",
+					"order": "DESCENDING"
+				}
+			]
+		},
+		{
+			"collectionGroup": "companies",
+			"queryScope": "COLLECTION",
+			"fields": [
+				{
+					"fieldPath": "ownerUID",
+					"order": "ASCENDING"
+				},
+				{
+					"fieldPath": "name",
+					"order": "DESCENDING"
+				}
+			]
+		},
+		{
+			"collectionGroup": "companies",
+			"queryScope": "COLLECTION",
+			"fields": [
+				{
+					"fieldPath": "roles.viewer",
+					"arrayConfig": "CONTAINS"
+				},
+				{
+					"fieldPath": "createdAt",
+					"order": "DESCENDING"
+				}
+			]
+		},
+		{
+			"collectionGroup": "companies",
+			"queryScope": "COLLECTION",
+			"fields": [
+				{
+					"fieldPath": "roles.viewer",
+					"arrayConfig": "CONTAINS"
+				},
+				{
+					"fieldPath": "status",
+					"order": "ASCENDING"
+				},
+				{
+					"fieldPath": "name",
+					"order": "ASCENDING"
+				}
+			]
+		},
+		{
+			"collectionGroup": "companies",
+			"queryScope": "COLLECTION",
+			"fields": [
+				{
+					"fieldPath": "status",
+					"order": "ASCENDING"
+				},
+				{
+					"fieldPath": "name",
+					"order": "ASCENDING"
+				}
+			]
+		},
+		{
+			"collectionGroup": "restaurants",
+			"queryScope": "COLLECTION",
+			"fields": [
+				{
+					"fieldPath": "roles.viewer",
+					"arrayConfig": "CONTAINS"
+				},
+				{
+					"fieldPath": "createdAt",
+					"order": "DESCENDING"
+				}
+			]
+		}
+	],
+	"fieldOverrides": []
+}

@@ -1,0 +1,46 @@
+.img-thumbnail {
+	max-width: 2rem;
+	border: none;
+	padding: 0rem;
+}
+
+mat-paginator {
+	margin-top: 15px;
+}
+
+.table-container {
+	//https://stackblitz.com/edit/material-table-column-search?file=src%2Fapp%2Fapp.component.scss
+	overflow: auto;
+	table {
+		width: 100%;
+	}
+	th,
+	td {
+		padding: 0 1rem;
+	}
+	th:nth-child(1) {
+		width: 20px;
+	}
+	::ng-deep .mat-form-field-wrapper {
+		padding-bottom: 0;
+	}
+	.no-default-height {
+		height: unset;
+	}
+}
+
+.status_disabled_pendingReview {
+	background-color: rgb(182, 179, 179);
+}
+
+.status_enabled_updatePendingReview {
+	background-color: rgb(236, 191, 66);
+}
+
+.testExpanded {
+	font-weight: 500;
+	margin-top: 10px;
+	border-top: 2px solid green;
+	border-top-style: double;
+	padding-top: 10px;
+}

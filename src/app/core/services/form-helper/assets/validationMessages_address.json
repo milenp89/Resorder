@@ -1,0 +1,24 @@
+{
+	"fullName": [
+		{
+			"type": "required",
+			"message": "Моля въведете име на лицето за контакт."
+		}
+	],
+	"email": [
+		{
+			"type": "required",
+			"message": "Моля въведете имейл адрес."
+		},
+		{
+			"type": "email",
+			"message": "Имейл адресът е неправилен."
+		}
+	],
+	"phoneNumber": [
+		{
+			"type": "required",
+			"message": "Моля въведете телефонен номер."
+		}
+	]
+}

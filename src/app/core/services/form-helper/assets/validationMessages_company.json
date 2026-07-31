@@ -1,0 +1,80 @@
+{
+	"name": [
+		{
+			"type": "required",
+			"message": "Моля въведете име на фирмата."
+		},
+		{
+			"type": "minlength",
+			"message": "Моля въведете повече от 5 символа."
+		},
+		{
+			"type": "maxlength",
+			"message": "Моля въведете по-малко от 50 символа."
+		},
+		{
+			"type": "invalidCompanyName",
+			"message": "Моля въведете име, без специални символа."
+		},
+		{
+			"type": "companyNameAlreadyTaken",
+			"message": "Моля изберето друго име на фирмата, тъй като избраното е вече заето."
+		}
+	],
+	"EIK": [
+		{
+			"type": "minlength",
+			"message": "ЕИК / БУЛСТАТ трябва да е точно 9 символа."
+		},
+		{
+			"type": "maxlength",
+			"message": "ЕИК / БУЛСТАТ трябва да е точно 9 символа."
+		},
+		{
+			"type": "invalidEIK",
+			"message": "Моля въведете ЕИК / БУЛСТАТ съдържащ само цифри."
+		},
+		{
+			"type": "EIKAlreadyTaken",
+			"message": "Този ЕИК / БУЛСТАТ е вече зает."
+		}
+	],
+	"details": [
+		{
+			"type": "required",
+			"message": "Моля въведете информация за компанията."
+		},
+		{
+			"type": "minlength",
+			"message": "Моля въведете повече от 10 символа."
+		},
+		{
+			"type": "maxlength",
+			"message": "Моля въведете по-малко от 255 символа."
+		}
+	],
+	"ownerEmail": [
+		{
+			"type": "required",
+			"message": "Моля въведете имейл на собственика."
+		},
+		{
+			"type": "email",
+			"message": "Имейл адресът е неправилен."
+		},
+		{
+			"type": "noUserFoundRegisteredWithThisEmail",
+			"message": "Не е намерен потребител регистриран с този имейл."
+		}
+	],
+	"supportEmail": [
+		{
+			"type": "required",
+			"message": "Моля въведете съпорт имейл."
+		},
+		{
+			"type": "email",
+			"message": "Имейл адресът е неправилен."
+		}
+	]
+}

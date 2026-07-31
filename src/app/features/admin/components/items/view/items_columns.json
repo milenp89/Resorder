@@ -1,0 +1,47 @@
+[
+	{ "field": "index", "header": "No", "sort": true },
+	{ "field": "action", "header": "Действие" },
+	{ "field": "name", "header": "Артикул", "sort": true, "filter": true },
+	{
+		"field": "categories",
+		"header": "Категории",
+		"sort": true,
+		"filter": true
+	},
+	{
+		"field": "ingredients",
+		"header": "Състав",
+		"sort": true,
+		"filter": true
+	},
+	{
+		"field": "createdAt",
+		"header": "Създаден на",
+		"sort": true,
+		"filter": true
+	},
+	{
+		"field": "updatedAt",
+		"header": "Последно обновяване",
+		"sort": true,
+		"filter": true
+	},
+	{
+		"field": "useParentItem",
+		"header": "Собствено описание",
+		"sort": true,
+		"filter": true
+	},
+	{
+		"field": "price",
+		"header": "Цена (лв.)",
+		"sort": true,
+		"filter": true
+	},
+	{
+		"field": "quantity",
+		"header": "Наличности (бр.)",
+		"sort": true,
+		"filter": true
+	}
+]

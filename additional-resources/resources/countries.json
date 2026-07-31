@@ -1,0 +1,1745 @@
+[
+	{
+		"iso_alpha2": "AF",
+		"iso_alpha3": "AFG",
+		"ioc": "AFG",
+		"nationality_long_bg": "Афганистан",
+		"nationality_long_en": "Afghanistan"
+	},
+	{
+		"iso_alpha2": "AL",
+		"iso_alpha3": "ALB",
+		"ioc": "ALB",
+		"nationality_long_bg": "Албания",
+		"nationality_long_en": "Albania"
+	},
+	{
+		"iso_alpha2": "DZ",
+		"iso_alpha3": "DZA",
+		"ioc": "ALG",
+		"nationality_long_bg": "Алжир",
+		"nationality_long_en": "Algeria"
+	},
+	{
+		"iso_alpha2": "AS",
+		"iso_alpha3": "ASM",
+		"ioc": "ASA",
+		"nationality_long_bg": "Американска Самоа",
+		"nationality_long_en": "American Samoa"
+	},
+	{
+		"iso_alpha2": "AD",
+		"iso_alpha3": "AND",
+		"ioc": "AND",
+		"nationality_long_bg": "Андора",
+		"nationality_long_en": "Andorra"
+	},
+	{
+		"iso_alpha2": "AO",
+		"iso_alpha3": "AGO",
+		"ioc": "ANG",
+		"nationality_long_bg": "Ангола",
+		"nationality_long_en": "Angola"
+	},
+	{
+		"iso_alpha2": "AI",
+		"iso_alpha3": "AIA",
+		"ioc": "AIA",
+		"nationality_long_bg": "Ангила",
+		"nationality_long_en": "Anguilla"
+	},
+	{
+		"iso_alpha2": "AQ",
+		"iso_alpha3": "ATA",
+		"ioc": "",
+		"nationality_long_bg": "Антарктика",
+		"nationality_long_en": "Antarctica"
+	},
+	{
+		"iso_alpha2": "AG",
+		"iso_alpha3": "ATG",
+		"ioc": "ANT",
+		"nationality_long_bg": "Антигуа и Барбуда",
+		"nationality_long_en": "Antigua and Barbuda"
+	},
+	{
+		"iso_alpha2": "AR",
+		"iso_alpha3": "ARG",
+		"ioc": "ARG",
+		"nationality_long_bg": "Аржентина",
+		"nationality_long_en": "Argentina"
+	},
+	{
+		"iso_alpha2": "AM",
+		"iso_alpha3": "ARM",
+		"ioc": "ARM",
+		"nationality_long_bg": "Армения",
+		"nationality_long_en": "Armenia"
+	},
+	{
+		"iso_alpha2": "AW",
+		"iso_alpha3": "ABW",
+		"ioc": "ARU",
+		"nationality_long_bg": "Аруба",
+		"nationality_long_en": "Aruba"
+	},
+	{
+		"iso_alpha2": "AU",
+		"iso_alpha3": "AUS",
+		"ioc": "AUS",
+		"nationality_long_bg": "Австралия",
+		"nationality_long_en": "Australia"
+	},
+	{
+		"iso_alpha2": "AT",
+		"iso_alpha3": "AUT",
+		"ioc": "AUT",
+		"nationality_long_bg": "Австрия",
+		"nationality_long_en": "Austria"
+	},
+	{
+		"iso_alpha2": "AZ",
+		"iso_alpha3": "AZE",
+		"ioc": "AZE",
+		"nationality_long_bg": "Азербайджан",
+		"nationality_long_en": "Azerbaijan"
+	},
+	{
+		"iso_alpha2": "BS",
+		"iso_alpha3": "BHS",
+		"ioc": "BAH",
+		"nationality_long_bg": "Бахамски острови",
+		"nationality_long_en": "Bahamas"
+	},
+	{
+		"iso_alpha2": "BH",
+		"iso_alpha3": "BHR",
+		"ioc": "BRN",
+		"nationality_long_bg": "Бахрейн",
+		"nationality_long_en": "Bahrain"
+	},
+	{
+		"iso_alpha2": "BD",
+		"iso_alpha3": "BGD",
+		"ioc": "BAN",
+		"nationality_long_bg": "Бангладеш",
+		"nationality_long_en": "Bangladesh"
+	},
+	{
+		"iso_alpha2": "BB",
+		"iso_alpha3": "BRB",
+		"ioc": "BAR",
+		"nationality_long_bg": "Барбадос",
+		"nationality_long_en": "Barbados"
+	},
+	{
+		"iso_alpha2": "BY",
+		"iso_alpha3": "BLR",
+		"ioc": "BLR",
+		"nationality_long_bg": "Беларус",
+		"nationality_long_en": "Belarus"
+	},
+	{
+		"iso_alpha2": "BE",
+		"iso_alpha3": "BEL",
+		"ioc": "BEL",
+		"nationality_long_bg": "Белгия",
+		"nationality_long_en": "Belgium"
+	},
+	{
+		"iso_alpha2": "BZ",
+		"iso_alpha3": "BLZ",
+		"ioc": "BIZ",
+		"nationality_long_bg": "Белиз",
+		"nationality_long_en": "Belize"
+	},
+	{
+		"iso_alpha2": "BJ",
+		"iso_alpha3": "BEN",
+		"ioc": "BEN",
+		"nationality_long_bg": "Бенин",
+		"nationality_long_en": "Benin"
+	},
+	{
+		"iso_alpha2": "BM",
+		"iso_alpha3": "BMU",
+		"ioc": "BER",
+		"nationality_long_bg": "Бермуда",
+		"nationality_long_en": "Bermuda"
+	},
+	{
+		"iso_alpha2": "BT",
+		"iso_alpha3": "BTN",
+		"ioc": "BHU",
+		"nationality_long_bg": "Бутан",
+		"nationality_long_en": "Bhutan"
+	},
+	{
+		"iso_alpha2": "BO",
+		"iso_alpha3": "BOL",
+		"ioc": "BOL",
+		"nationality_long_bg": "Боливия",
+		"nationality_long_en": "Bolivia"
+	},
+	{
+		"iso_alpha2": "BQ",
+		"iso_alpha3": "BES",
+		"ioc": "AHO",
+		"nationality_long_bg": "Бонер",
+		"nationality_long_en": "Bonaire, Sint Eustatius and Saba"
+	},
+	{
+		"iso_alpha2": "BA",
+		"iso_alpha3": "BIH",
+		"ioc": "BIH",
+		"nationality_long_bg": "Босна и Херцеговина",
+		"nationality_long_en": "Bosnia and Herzegovina"
+	},
+	{
+		"iso_alpha2": "BW",
+		"iso_alpha3": "BWA",
+		"ioc": "BOT",
+		"nationality_long_bg": "Ботсуана",
+		"nationality_long_en": "Botswana"
+	},
+	{
+		"iso_alpha2": "BV",
+		"iso_alpha3": "BVT",
+		"ioc": "",
+		"nationality_long_bg": "Oстров Буве",
+		"nationality_long_en": "Bouvet Island"
+	},
+	{
+		"iso_alpha2": "BR",
+		"iso_alpha3": "BRA",
+		"ioc": "BRA",
+		"nationality_long_bg": "Бразилия",
+		"nationality_long_en": "Brazil"
+	},
+	{
+		"iso_alpha2": "IO",
+		"iso_alpha3": "IOT",
+		"ioc": "",
+		"nationality_long_bg": "Британски територии в Индийския океан",
+		"nationality_long_en": "British Indian Ocean Territory"
+	},
+	{
+		"iso_alpha2": "BN",
+		"iso_alpha3": "BRN",
+		"ioc": "BRU",
+		"nationality_long_bg": "Бруней",
+		"nationality_long_en": "Brunei Darussalam"
+	},
+	{
+		"iso_alpha2": "BG",
+		"iso_alpha3": "BGR",
+		"ioc": "BUL",
+		"nationality_long_bg": "България",
+		"nationality_long_en": "Bulgaria"
+	},
+	{
+		"iso_alpha2": "BF",
+		"iso_alpha3": "BFA",
+		"ioc": "BUR",
+		"nationality_long_bg": "Буркина Фасо",
+		"nationality_long_en": "Burkina Faso"
+	},
+	{
+		"iso_alpha2": "BI",
+		"iso_alpha3": "BDI",
+		"ioc": "BDI",
+		"nationality_long_bg": "Бурунди",
+		"nationality_long_en": "Burundi"
+	},
+	{
+		"iso_alpha2": "KH",
+		"iso_alpha3": "KHM",
+		"ioc": "CAM",
+		"nationality_long_bg": "Камбоджа",
+		"nationality_long_en": "Cambodia"
+	},
+	{
+		"iso_alpha2": "CM",
+		"iso_alpha3": "CMR",
+		"ioc": "CMR",
+		"nationality_long_bg": "Камерун",
+		"nationality_long_en": "Cameroon"
+	},
+	{
+		"iso_alpha2": "CA",
+		"iso_alpha3": "CAN",
+		"ioc": "CAN",
+		"nationality_long_bg": "Канада",
+		"nationality_long_en": "Canada"
+	},
+	{
+		"iso_alpha2": "CV",
+		"iso_alpha3": "CPV",
+		"ioc": "CPV",
+		"nationality_long_bg": "Кабо Верде",
+		"nationality_long_en": "Cape Verde"
+	},
+	{
+		"iso_alpha2": "KY",
+		"iso_alpha3": "CYM",
+		"ioc": "CAY",
+		"nationality_long_bg": "Кайманови острови",
+		"nationality_long_en": "Cayman Islands"
+	},
+	{
+		"iso_alpha2": "CF",
+		"iso_alpha3": "CAF",
+		"ioc": "CAF",
+		"nationality_long_bg": "Централноафриканска република",
+		"nationality_long_en": "Central African Republic"
+	},
+	{
+		"iso_alpha2": "TD",
+		"iso_alpha3": "TCD",
+		"ioc": "CHA",
+		"nationality_long_bg": "Чад",
+		"nationality_long_en": "Chad"
+	},
+	{
+		"iso_alpha2": "CL",
+		"iso_alpha3": "CHL",
+		"ioc": "CHI",
+		"nationality_long_bg": "Чили",
+		"nationality_long_en": "Chile"
+	},
+	{
+		"iso_alpha2": "CN",
+		"iso_alpha3": "CHN",
+		"ioc": "CHN",
+		"nationality_long_bg": "Китай",
+		"nationality_long_en": "China"
+	},
+	{
+		"iso_alpha2": "CX",
+		"iso_alpha3": "CXR",
+		"ioc": "",
+		"nationality_long_bg": "Oстров Рождество",
+		"nationality_long_en": "Christmas Island"
+	},
+	{
+		"iso_alpha2": "CC",
+		"iso_alpha3": "CCK",
+		"ioc": "",
+		"nationality_long_bg": "Кокосови острови",
+		"nationality_long_en": "Cocos (Keeling) Islands"
+	},
+	{
+		"iso_alpha2": "CO",
+		"iso_alpha3": "COL",
+		"ioc": "COL",
+		"nationality_long_bg": "Колумбия",
+		"nationality_long_en": "Colombia"
+	},
+	{
+		"iso_alpha2": "KM",
+		"iso_alpha3": "COM",
+		"ioc": "COM",
+		"nationality_long_bg": "Коморски острови",
+		"nationality_long_en": "Comoros"
+	},
+	{
+		"iso_alpha2": "CG",
+		"iso_alpha3": "COG",
+		"ioc": "CGO",
+		"nationality_long_bg": "Конго",
+		"nationality_long_en": "Congo"
+	},
+	{
+		"iso_alpha2": "CD",
+		"iso_alpha3": "COD",
+		"ioc": "COD",
+		"nationality_long_bg": "Демократична република Конго",
+		"nationality_long_en": "Congo, the Democratic Republic"
+	},
+	{
+		"iso_alpha2": "CK",
+		"iso_alpha3": "COK",
+		"ioc": "COK",
+		"nationality_long_bg": "Oстрови Кук",
+		"nationality_long_en": "Cook Islands"
+	},
+	{
+		"iso_alpha2": "CR",
+		"iso_alpha3": "CRI",
+		"ioc": "CRC",
+		"nationality_long_bg": "Коста Рика",
+		"nationality_long_en": "Costa Rica"
+	},
+	{
+		"iso_alpha2": "HR",
+		"iso_alpha3": "HRV",
+		"ioc": "CRO",
+		"nationality_long_bg": "Хърватия",
+		"nationality_long_en": "Croatia"
+	},
+	{
+		"iso_alpha2": "CU",
+		"iso_alpha3": "CUB",
+		"ioc": "CUB",
+		"nationality_long_bg": "Куба",
+		"nationality_long_en": "Cuba"
+	},
+	{
+		"iso_alpha2": "CW",
+		"iso_alpha3": "CUW",
+		"ioc": "",
+		"nationality_long_bg": "Кюрасао",
+		"nationality_long_en": "Curaçao"
+	},
+	{
+		"iso_alpha2": "CY",
+		"iso_alpha3": "CYP",
+		"ioc": "CYP",
+		"nationality_long_bg": "Кипър",
+		"nationality_long_en": "Cyprus"
+	},
+	{
+		"iso_alpha2": "CZ",
+		"iso_alpha3": "CZE",
+		"ioc": "CZE",
+		"nationality_long_bg": "Чешка република",
+		"nationality_long_en": "Czech Republic"
+	},
+	{
+		"iso_alpha2": "CI",
+		"iso_alpha3": "CIV",
+		"ioc": "CIV",
+		"nationality_long_bg": "Кот д’Ивоар",
+		"nationality_long_en": "Côte d'Ivoire"
+	},
+	{
+		"iso_alpha2": "DK",
+		"iso_alpha3": "DNK",
+		"ioc": "DEN",
+		"nationality_long_bg": "Дания",
+		"nationality_long_en": "Denmark"
+	},
+	{
+		"iso_alpha2": "DJ",
+		"iso_alpha3": "DJI",
+		"ioc": "DJI",
+		"nationality_long_bg": "Джибути",
+		"nationality_long_en": "Djibouti"
+	},
+	{
+		"iso_alpha2": "DM",
+		"iso_alpha3": "DMA",
+		"ioc": "DMA",
+		"nationality_long_bg": "Доминика",
+		"nationality_long_en": "Dominica"
+	},
+	{
+		"iso_alpha2": "DO",
+		"iso_alpha3": "DOM",
+		"ioc": "DOM",
+		"nationality_long_bg": "Доминиканска република",
+		"nationality_long_en": "Dominican Republic"
+	},
+	{
+		"iso_alpha2": "EC",
+		"iso_alpha3": "ECU",
+		"ioc": "ECU",
+		"nationality_long_bg": "Еквадор",
+		"nationality_long_en": "Ecuador"
+	},
+	{
+		"iso_alpha2": "EG",
+		"iso_alpha3": "EGY",
+		"ioc": "EGY",
+		"nationality_long_bg": "Египет",
+		"nationality_long_en": "Egypt"
+	},
+	{
+		"iso_alpha2": "SV",
+		"iso_alpha3": "SLV",
+		"ioc": "ESA",
+		"nationality_long_bg": "Ел Салвадор",
+		"nationality_long_en": "El Salvador"
+	},
+	{
+		"iso_alpha2": "GQ",
+		"iso_alpha3": "GNQ",
+		"ioc": "GEQ",
+		"nationality_long_bg": "Екваториална Гвинея",
+		"nationality_long_en": "Equatorial Guinea"
+	},
+	{
+		"iso_alpha2": "ER",
+		"iso_alpha3": "ERI",
+		"ioc": "ERI",
+		"nationality_long_bg": "Еритрея",
+		"nationality_long_en": "Eritrea"
+	},
+	{
+		"iso_alpha2": "EE",
+		"iso_alpha3": "EST",
+		"ioc": "EST",
+		"nationality_long_bg": "Естония",
+		"nationality_long_en": "Estonia"
+	},
+	{
+		"iso_alpha2": "ET",
+		"iso_alpha3": "ETH",
+		"ioc": "ETH",
+		"nationality_long_bg": "Етиопия",
+		"nationality_long_en": "Ethiopia"
+	},
+	{
+		"iso_alpha2": "FK",
+		"iso_alpha3": "FLK",
+		"ioc": "FLK",
+		"nationality_long_bg": "Фолкландски острови",
+		"nationality_long_en": "Falkland Islands (Malvinas)"
+	},
+	{
+		"iso_alpha2": "FO",
+		"iso_alpha3": "FRO",
+		"ioc": "FAR",
+		"nationality_long_bg": "Фарьорски острови",
+		"nationality_long_en": "Faroe Islands"
+	},
+	{
+		"iso_alpha2": "FJ",
+		"iso_alpha3": "FJI",
+		"ioc": "FIJ",
+		"nationality_long_bg": "Фиджи",
+		"nationality_long_en": "Fiji"
+	},
+	{
+		"iso_alpha2": "FI",
+		"iso_alpha3": "FIN",
+		"ioc": "FIN",
+		"nationality_long_bg": "Финландия",
+		"nationality_long_en": "Finland"
+	},
+	{
+		"iso_alpha2": "FR",
+		"iso_alpha3": "FRA",
+		"ioc": "FRA",
+		"nationality_long_bg": "Франция",
+		"nationality_long_en": "France"
+	},
+	{
+		"iso_alpha2": "GF",
+		"iso_alpha3": "GUF",
+		"ioc": "FGU",
+		"nationality_long_bg": "Френска Гвиана",
+		"nationality_long_en": "French Guiana"
+	},
+	{
+		"iso_alpha2": "PF",
+		"iso_alpha3": "PYF",
+		"ioc": "FPO",
+		"nationality_long_bg": "Френска Полинезия",
+		"nationality_long_en": "French Polynesia"
+	},
+	{
+		"iso_alpha2": "TF",
+		"iso_alpha3": "ATF",
+		"ioc": "",
+		"nationality_long_bg": "Френски южни и антарктически територии",
+		"nationality_long_en": "French Southern Territories"
+	},
+	{
+		"iso_alpha2": "GA",
+		"iso_alpha3": "GAB",
+		"ioc": "GAB",
+		"nationality_long_bg": "Габон",
+		"nationality_long_en": "Gabon"
+	},
+	{
+		"iso_alpha2": "GM",
+		"iso_alpha3": "GMB",
+		"ioc": "GAM",
+		"nationality_long_bg": "Гамбия",
+		"nationality_long_en": "Gambia"
+	},
+	{
+		"iso_alpha2": "GE",
+		"iso_alpha3": "GEO",
+		"ioc": "GEO",
+		"nationality_long_bg": "Грузия",
+		"nationality_long_en": "Georgia"
+	},
+	{
+		"iso_alpha2": "DE",
+		"iso_alpha3": "DEU",
+		"ioc": "GER",
+		"nationality_long_bg": "Германия",
+		"nationality_long_en": "Germany"
+	},
+	{
+		"iso_alpha2": "GH",
+		"iso_alpha3": "GHA",
+		"ioc": "GHA",
+		"nationality_long_bg": "Гана",
+		"nationality_long_en": "Ghana"
+	},
+	{
+		"iso_alpha2": "GI",
+		"iso_alpha3": "GIB",
+		"ioc": "GIB",
+		"nationality_long_bg": "Гибралтар",
+		"nationality_long_en": "Gibraltar"
+	},
+	{
+		"iso_alpha2": "GR",
+		"iso_alpha3": "GRC",
+		"ioc": "GRE",
+		"nationality_long_bg": "Гърция",
+		"nationality_long_en": "Greece"
+	},
+	{
+		"iso_alpha2": "GL",
+		"iso_alpha3": "GRL",
+		"ioc": "GRL",
+		"nationality_long_bg": "Гренландия",
+		"nationality_long_en": "Greenland"
+	},
+	{
+		"iso_alpha2": "GD",
+		"iso_alpha3": "GRD",
+		"ioc": "GRN",
+		"nationality_long_bg": "Гренада",
+		"nationality_long_en": "Grenada"
+	},
+	{
+		"iso_alpha2": "GP",
+		"iso_alpha3": "GLP",
+		"ioc": "GUD",
+		"nationality_long_bg": "Гваделупа",
+		"nationality_long_en": "Guadeloupe"
+	},
+	{
+		"iso_alpha2": "GU",
+		"iso_alpha3": "GUM",
+		"ioc": "GUM",
+		"nationality_long_bg": "Гуам",
+		"nationality_long_en": "Guam"
+	},
+	{
+		"iso_alpha2": "GT",
+		"iso_alpha3": "GTM",
+		"ioc": "GUA",
+		"nationality_long_bg": "Гватемала",
+		"nationality_long_en": "Guatemala"
+	},
+	{
+		"iso_alpha2": "GG",
+		"iso_alpha3": "GGY",
+		"ioc": "",
+		"nationality_long_bg": "Гърнзи",
+		"nationality_long_en": "Guernsey"
+	},
+	{
+		"iso_alpha2": "GN",
+		"iso_alpha3": "GIN",
+		"ioc": "GUI",
+		"nationality_long_bg": "Гвинея",
+		"nationality_long_en": "Guinea"
+	},
+	{
+		"iso_alpha2": "GW",
+		"iso_alpha3": "GNB",
+		"ioc": "GBS",
+		"nationality_long_bg": "Гвинея Бисау",
+		"nationality_long_en": "Guinea-Bissau"
+	},
+	{
+		"iso_alpha2": "GY",
+		"iso_alpha3": "GUY",
+		"ioc": "GUY",
+		"nationality_long_bg": "Гвиана",
+		"nationality_long_en": "Guyana"
+	},
+	{
+		"iso_alpha2": "HT",
+		"iso_alpha3": "HTI",
+		"ioc": "HAI",
+		"nationality_long_bg": "Хаити",
+		"nationality_long_en": "Haiti"
+	},
+	{
+		"iso_alpha2": "HM",
+		"iso_alpha3": "HMD",
+		"ioc": "",
+		"nationality_long_bg": "Хърд и Макдоналд",
+		"nationality_long_en": "Heard Island and McDonald Mcdonald Islands"
+	},
+	{
+		"iso_alpha2": "VA",
+		"iso_alpha3": "VAT",
+		"ioc": "",
+		"nationality_long_bg": "Светия престол/град държава Ватикан",
+		"nationality_long_en": "Holy See (Vatican City State)"
+	},
+	{
+		"iso_alpha2": "HN",
+		"iso_alpha3": "HND",
+		"ioc": "HON",
+		"nationality_long_bg": "Хондурас",
+		"nationality_long_en": "Honduras"
+	},
+	{
+		"iso_alpha2": "HK",
+		"iso_alpha3": "HKG",
+		"ioc": "HKG",
+		"nationality_long_bg": "Хонконг",
+		"nationality_long_en": "Hong Kong"
+	},
+	{
+		"iso_alpha2": "HU",
+		"iso_alpha3": "HUN",
+		"ioc": "HUN",
+		"nationality_long_bg": "Унгария",
+		"nationality_long_en": "Hungary"
+	},
+	{
+		"iso_alpha2": "IS",
+		"iso_alpha3": "ISL",
+		"ioc": "ISL",
+		"nationality_long_bg": "Исландия",
+		"nationality_long_en": "Iceland"
+	},
+	{
+		"iso_alpha2": "IN",
+		"iso_alpha3": "IND",
+		"ioc": "IND",
+		"nationality_long_bg": "Индия",
+		"nationality_long_en": "India"
+	},
+	{
+		"iso_alpha2": "ID",
+		"iso_alpha3": "IDN",
+		"ioc": "INA",
+		"nationality_long_bg": "Индонезия",
+		"nationality_long_en": "Indonesia"
+	},
+	{
+		"iso_alpha2": "IR",
+		"iso_alpha3": "IRN",
+		"ioc": "IRI",
+		"nationality_long_bg": "Иран",
+		"nationality_long_en": "Iran"
+	},
+	{
+		"iso_alpha2": "IQ",
+		"iso_alpha3": "IRQ",
+		"ioc": "IRQ",
+		"nationality_long_bg": "Ирак",
+		"nationality_long_en": "Iraq"
+	},
+	{
+		"iso_alpha2": "IE",
+		"iso_alpha3": "IRL",
+		"ioc": "IRL",
+		"nationality_long_bg": "Ирландия",
+		"nationality_long_en": "Ireland"
+	},
+	{
+		"iso_alpha2": "IM",
+		"iso_alpha3": "IMN",
+		"ioc": "",
+		"nationality_long_bg": "Остров Ман",
+		"nationality_long_en": "Isle of Man"
+	},
+	{
+		"iso_alpha2": "IL",
+		"iso_alpha3": "ISR",
+		"ioc": "ISR",
+		"nationality_long_bg": "Израел",
+		"nationality_long_en": "Israel"
+	},
+	{
+		"iso_alpha2": "IT",
+		"iso_alpha3": "ITA",
+		"ioc": "ITA",
+		"nationality_long_bg": "Италия",
+		"nationality_long_en": "Italy"
+	},
+	{
+		"iso_alpha2": "JM",
+		"iso_alpha3": "JAM",
+		"ioc": "JAM",
+		"nationality_long_bg": "Ямайка",
+		"nationality_long_en": "Jamaica"
+	},
+	{
+		"iso_alpha2": "JP",
+		"iso_alpha3": "JPN",
+		"ioc": "JPN",
+		"nationality_long_bg": "Япония",
+		"nationality_long_en": "Japan"
+	},
+	{
+		"iso_alpha2": "JE",
+		"iso_alpha3": "JEY",
+		"ioc": "",
+		"nationality_long_bg": "Джърси",
+		"nationality_long_en": "Jersey"
+	},
+	{
+		"iso_alpha2": "JO",
+		"iso_alpha3": "JOR",
+		"ioc": "JOR",
+		"nationality_long_bg": "Йордания",
+		"nationality_long_en": "Jordan"
+	},
+	{
+		"iso_alpha2": "KZ",
+		"iso_alpha3": "KAZ",
+		"ioc": "KAZ",
+		"nationality_long_bg": "Казахстан",
+		"nationality_long_en": "Kazakhstan"
+	},
+	{
+		"iso_alpha2": "KE",
+		"iso_alpha3": "KEN",
+		"ioc": "KEN",
+		"nationality_long_bg": "Кения",
+		"nationality_long_en": "Kenya"
+	},
+	{
+		"iso_alpha2": "KI",
+		"iso_alpha3": "KIR",
+		"ioc": "KIR",
+		"nationality_long_bg": "Кирибати",
+		"nationality_long_en": "Kiribati"
+	},
+	{
+		"iso_alpha2": "KP",
+		"iso_alpha3": "PRK",
+		"ioc": "PRK",
+		"nationality_long_bg": "Северна Корея",
+		"nationality_long_en": "North Korea"
+	},
+	{
+		"iso_alpha2": "KR",
+		"iso_alpha3": "KOR",
+		"ioc": "KOR",
+		"nationality_long_bg": "Южна Корея",
+		"nationality_long_en": "South Korea"
+	},
+	{
+		"iso_alpha2": "KW",
+		"iso_alpha3": "KWT",
+		"ioc": "KUW",
+		"nationality_long_bg": "Кувейт",
+		"nationality_long_en": "Kuwait"
+	},
+	{
+		"iso_alpha2": "KG",
+		"iso_alpha3": "KGZ",
+		"ioc": "KGZ",
+		"nationality_long_bg": "Киргизстан",
+		"nationality_long_en": "Kyrgyzstan"
+	},
+	{
+		"iso_alpha2": "LA",
+		"iso_alpha3": "LAO",
+		"ioc": "LAO",
+		"nationality_long_bg": "Лаос",
+		"nationality_long_en": "Lao People's Democratic Republic"
+	},
+	{
+		"iso_alpha2": "LV",
+		"iso_alpha3": "LVA",
+		"ioc": "LAT",
+		"nationality_long_bg": "Латвия",
+		"nationality_long_en": "Latvia"
+	},
+	{
+		"iso_alpha2": "LB",
+		"iso_alpha3": "LBN",
+		"ioc": "LIB",
+		"nationality_long_bg": "Ливан",
+		"nationality_long_en": "Lebanon"
+	},
+	{
+		"iso_alpha2": "LS",
+		"iso_alpha3": "LSO",
+		"ioc": "LES",
+		"nationality_long_bg": "Лесото",
+		"nationality_long_en": "Lesotho"
+	},
+	{
+		"iso_alpha2": "LR",
+		"iso_alpha3": "LBR",
+		"ioc": "LBR",
+		"nationality_long_bg": "Либерия",
+		"nationality_long_en": "Liberia"
+	},
+	{
+		"iso_alpha2": "LY",
+		"iso_alpha3": "LBY",
+		"ioc": "LBA",
+		"nationality_long_bg": "Либия",
+		"nationality_long_en": "Libya"
+	},
+	{
+		"iso_alpha2": "LI",
+		"iso_alpha3": "LIE",
+		"ioc": "LIE",
+		"nationality_long_bg": "Лихтенщайн",
+		"nationality_long_en": "Liechtenstein"
+	},
+	{
+		"iso_alpha2": "LT",
+		"iso_alpha3": "LTU",
+		"ioc": "LTU",
+		"nationality_long_bg": "Литва",
+		"nationality_long_en": "Lithuania"
+	},
+	{
+		"iso_alpha2": "LU",
+		"iso_alpha3": "LUX",
+		"ioc": "LUX",
+		"nationality_long_bg": "Люксембург",
+		"nationality_long_en": "Luxembourg"
+	},
+	{
+		"iso_alpha2": "MO",
+		"iso_alpha3": "MAC",
+		"ioc": "MAC",
+		"nationality_long_bg": "Макао",
+		"nationality_long_en": "Macao"
+	},
+	{
+		"iso_alpha2": "MK",
+		"iso_alpha3": "MKD",
+		"ioc": "MKD",
+		"nationality_long_bg": "Македония",
+		"nationality_long_en": "Macedonia"
+	},
+	{
+		"iso_alpha2": "MG",
+		"iso_alpha3": "MDG",
+		"ioc": "MAD",
+		"nationality_long_bg": "Мадагаскар",
+		"nationality_long_en": "Madagascar"
+	},
+	{
+		"iso_alpha2": "MW",
+		"iso_alpha3": "MWI",
+		"ioc": "MAW",
+		"nationality_long_bg": "Малави",
+		"nationality_long_en": "Malawi"
+	},
+	{
+		"iso_alpha2": "MY",
+		"iso_alpha3": "MYS",
+		"ioc": "MAS",
+		"nationality_long_bg": "Малайзия",
+		"nationality_long_en": "Malaysia"
+	},
+	{
+		"iso_alpha2": "MV",
+		"iso_alpha3": "MDV",
+		"ioc": "MDV",
+		"nationality_long_bg": "Малдивски острови",
+		"nationality_long_en": "Maldives"
+	},
+	{
+		"iso_alpha2": "ML",
+		"iso_alpha3": "MLI",
+		"ioc": "MLI",
+		"nationality_long_bg": "Мали",
+		"nationality_long_en": "Mali"
+	},
+	{
+		"iso_alpha2": "MT",
+		"iso_alpha3": "MLT",
+		"ioc": "MLT",
+		"nationality_long_bg": "Малта",
+		"nationality_long_en": "Malta"
+	},
+	{
+		"iso_alpha2": "MH",
+		"iso_alpha3": "MHL",
+		"ioc": "MSH",
+		"nationality_long_bg": "Маршалови острови",
+		"nationality_long_en": "Marshall Islands"
+	},
+	{
+		"iso_alpha2": "MQ",
+		"iso_alpha3": "MTQ",
+		"ioc": "MRT",
+		"nationality_long_bg": "Мартиника",
+		"nationality_long_en": "Martinique"
+	},
+	{
+		"iso_alpha2": "MR",
+		"iso_alpha3": "MRT",
+		"ioc": "MTN",
+		"nationality_long_bg": "Мавритания",
+		"nationality_long_en": "Mauritania"
+	},
+	{
+		"iso_alpha2": "MU",
+		"iso_alpha3": "MUS",
+		"ioc": "MRI",
+		"nationality_long_bg": "Мавриций",
+		"nationality_long_en": "Mauritius"
+	},
+	{
+		"iso_alpha2": "YT",
+		"iso_alpha3": "MYT",
+		"ioc": "MAY",
+		"nationality_long_bg": "Майот",
+		"nationality_long_en": "Mayotte"
+	},
+	{
+		"iso_alpha2": "MX",
+		"iso_alpha3": "MEX",
+		"ioc": "MEX",
+		"nationality_long_bg": "Мексико",
+		"nationality_long_en": "Mexico"
+	},
+	{
+		"iso_alpha2": "FM",
+		"iso_alpha3": "FSM",
+		"ioc": "FSM",
+		"nationality_long_bg": "Микронезия",
+		"nationality_long_en": "Micronesia"
+	},
+	{
+		"iso_alpha2": "MD",
+		"iso_alpha3": "MDA",
+		"ioc": "MDA",
+		"nationality_long_bg": "Молдова",
+		"nationality_long_en": "Moldova"
+	},
+	{
+		"iso_alpha2": "MC",
+		"iso_alpha3": "MCO",
+		"ioc": "MON",
+		"nationality_long_bg": "Монако",
+		"nationality_long_en": "Monaco"
+	},
+	{
+		"iso_alpha2": "MN",
+		"iso_alpha3": "MNG",
+		"ioc": "MGL",
+		"nationality_long_bg": "Монголия",
+		"nationality_long_en": "Mongolia"
+	},
+	{
+		"iso_alpha2": "ME",
+		"iso_alpha3": "MNE",
+		"ioc": "MGO",
+		"nationality_long_bg": "Черна гора",
+		"nationality_long_en": "Montenegro"
+	},
+	{
+		"iso_alpha2": "MS",
+		"iso_alpha3": "MSR",
+		"ioc": "MNT",
+		"nationality_long_bg": "Монтсерат",
+		"nationality_long_en": "Montserrat"
+	},
+	{
+		"iso_alpha2": "MA",
+		"iso_alpha3": "MAR",
+		"ioc": "MAR",
+		"nationality_long_bg": "Мароко",
+		"nationality_long_en": "Morocco"
+	},
+	{
+		"iso_alpha2": "MZ",
+		"iso_alpha3": "MOZ",
+		"ioc": "MOZ",
+		"nationality_long_bg": "Мозамбик",
+		"nationality_long_en": "Mozambique"
+	},
+	{
+		"iso_alpha2": "MM",
+		"iso_alpha3": "MMR",
+		"ioc": "MYA",
+		"nationality_long_bg": "Мианмар/Бирма",
+		"nationality_long_en": "Myanmar"
+	},
+	{
+		"iso_alpha2": "NA",
+		"iso_alpha3": "NAM",
+		"ioc": "NAM",
+		"nationality_long_bg": "Намибия",
+		"nationality_long_en": "Namibia"
+	},
+	{
+		"iso_alpha2": "NR",
+		"iso_alpha3": "NRU",
+		"ioc": "NRU",
+		"nationality_long_bg": "Науру",
+		"nationality_long_en": "Nauru"
+	},
+	{
+		"iso_alpha2": "NP",
+		"iso_alpha3": "NPL",
+		"ioc": "NEP",
+		"nationality_long_bg": "Непал",
+		"nationality_long_en": "Nepal"
+	},
+	{
+		"iso_alpha2": "NL",
+		"iso_alpha3": "NLD",
+		"ioc": "NED",
+		"nationality_long_bg": "Нидерландия",
+		"nationality_long_en": "Netherlands"
+	},
+	{
+		"iso_alpha2": "NC",
+		"iso_alpha3": "NCL",
+		"ioc": "NCD",
+		"nationality_long_bg": "Нова Каледония",
+		"nationality_long_en": "New Caledonia"
+	},
+	{
+		"iso_alpha2": "NZ",
+		"iso_alpha3": "NZL",
+		"ioc": "NZL",
+		"nationality_long_bg": "Нова Зеландия",
+		"nationality_long_en": "New Zealand"
+	},
+	{
+		"iso_alpha2": "NI",
+		"iso_alpha3": "NIC",
+		"ioc": "NCA",
+		"nationality_long_bg": "Никарагуа",
+		"nationality_long_en": "Nicaragua"
+	},
+	{
+		"iso_alpha2": "NE",
+		"iso_alpha3": "NER",
+		"ioc": "NIG",
+		"nationality_long_bg": "Нигер",
+		"nationality_long_en": "Niger"
+	},
+	{
+		"iso_alpha2": "NG",
+		"iso_alpha3": "NGA",
+		"ioc": "NGR",
+		"nationality_long_bg": "Нигерия",
+		"nationality_long_en": "Nigeria"
+	},
+	{
+		"iso_alpha2": "NU",
+		"iso_alpha3": "NIU",
+		"ioc": "NIU",
+		"nationality_long_bg": "Ниуе",
+		"nationality_long_en": "Niue"
+	},
+	{
+		"iso_alpha2": "NF",
+		"iso_alpha3": "NFK",
+		"ioc": "NFI",
+		"nationality_long_bg": "Oстров Норфолк",
+		"nationality_long_en": "Norfolk Island"
+	},
+	{
+		"iso_alpha2": "MP",
+		"iso_alpha3": "MNP",
+		"ioc": "NMA",
+		"nationality_long_bg": "Северни Мариански острови",
+		"nationality_long_en": "Northern Mariana Islands"
+	},
+	{
+		"iso_alpha2": "NO",
+		"iso_alpha3": "NOR",
+		"ioc": "NOR",
+		"nationality_long_bg": "Норвегия",
+		"nationality_long_en": "Norway"
+	},
+	{
+		"iso_alpha2": "OM",
+		"iso_alpha3": "OMN",
+		"ioc": "OMA",
+		"nationality_long_bg": "Оман",
+		"nationality_long_en": "Oman"
+	},
+	{
+		"iso_alpha2": "PK",
+		"iso_alpha3": "PAK",
+		"ioc": "PAK",
+		"nationality_long_bg": "Пакистан",
+		"nationality_long_en": "Pakistan"
+	},
+	{
+		"iso_alpha2": "PW",
+		"iso_alpha3": "PLW",
+		"ioc": "PLW",
+		"nationality_long_bg": "Палау",
+		"nationality_long_en": "Palau"
+	},
+	{
+		"iso_alpha2": "PS",
+		"iso_alpha3": "PSE",
+		"ioc": "PLE",
+		"nationality_long_bg": "Палестина",
+		"nationality_long_en": "Palestine"
+	},
+	{
+		"iso_alpha2": "PA",
+		"iso_alpha3": "PAN",
+		"ioc": "PAN",
+		"nationality_long_bg": "Панама",
+		"nationality_long_en": "Panama"
+	},
+	{
+		"iso_alpha2": "PG",
+		"iso_alpha3": "PNG",
+		"ioc": "PNG",
+		"nationality_long_bg": "Папуа-Нова Гвинея",
+		"nationality_long_en": "Papua New Guinea"
+	},
+	{
+		"iso_alpha2": "PY",
+		"iso_alpha3": "PRY",
+		"ioc": "PAR",
+		"nationality_long_bg": "Парагвай",
+		"nationality_long_en": "Paraguay"
+	},
+	{
+		"iso_alpha2": "PE",
+		"iso_alpha3": "PER",
+		"ioc": "PER",
+		"nationality_long_bg": "Перу",
+		"nationality_long_en": "Peru"
+	},
+	{
+		"iso_alpha2": "PH",
+		"iso_alpha3": "PHL",
+		"ioc": "PHI",
+		"nationality_long_bg": "Филипини",
+		"nationality_long_en": "Philippines"
+	},
+	{
+		"iso_alpha2": "PN",
+		"iso_alpha3": "PCN",
+		"ioc": "",
+		"nationality_long_bg": "Oстрови Питкерн",
+		"nationality_long_en": "Pitcairn"
+	},
+	{
+		"iso_alpha2": "PL",
+		"iso_alpha3": "POL",
+		"ioc": "POL",
+		"nationality_long_bg": "Полша",
+		"nationality_long_en": "Poland"
+	},
+	{
+		"iso_alpha2": "PT",
+		"iso_alpha3": "PRT",
+		"ioc": "POR",
+		"nationality_long_bg": "Португалия",
+		"nationality_long_en": "Portugal"
+	},
+	{
+		"iso_alpha2": "PR",
+		"iso_alpha3": "PRI",
+		"ioc": "PUR",
+		"nationality_long_bg": "Пуерто Рико",
+		"nationality_long_en": "Puerto Rico"
+	},
+	{
+		"iso_alpha2": "QA",
+		"iso_alpha3": "QAT",
+		"ioc": "QAT",
+		"nationality_long_bg": "Катар",
+		"nationality_long_en": "Qatar"
+	},
+	{
+		"iso_alpha2": "RO",
+		"iso_alpha3": "ROU",
+		"ioc": "ROU",
+		"nationality_long_bg": "Румъния",
+		"nationality_long_en": "Romania"
+	},
+	{
+		"iso_alpha2": "RU",
+		"iso_alpha3": "RUS",
+		"ioc": "RUS",
+		"nationality_long_bg": "Русия",
+		"nationality_long_en": "Russian Federation"
+	},
+	{
+		"iso_alpha2": "RW",
+		"iso_alpha3": "RWA",
+		"ioc": "RWA",
+		"nationality_long_bg": "Руанда",
+		"nationality_long_en": "Rwanda"
+	},
+	{
+		"iso_alpha2": "RE",
+		"iso_alpha3": "REU",
+		"ioc": "REU",
+		"nationality_long_bg": "Реюнион",
+		"nationality_long_en": "Réunion"
+	},
+	{
+		"iso_alpha2": "BL",
+		"iso_alpha3": "BLM",
+		"ioc": "",
+		"nationality_long_bg": "Сен Бартелеми",
+		"nationality_long_en": "Saint Barthélemy"
+	},
+	{
+		"iso_alpha2": "SH",
+		"iso_alpha3": "SHN",
+		"ioc": "HEL",
+		"nationality_long_bg": "Света Елена, Възнесение и Тристан да Куня",
+		"nationality_long_en": "Saint Helena, Ascension and Tristan da Cunha"
+	},
+	{
+		"iso_alpha2": "KN",
+		"iso_alpha3": "KNA",
+		"ioc": "SKN",
+		"nationality_long_bg": "Сейнт Китс и Невис",
+		"nationality_long_en": "Saint Kitts and Nevis"
+	},
+	{
+		"iso_alpha2": "LC",
+		"iso_alpha3": "LCA",
+		"ioc": "LCA",
+		"nationality_long_bg": "Сейнт Лусия",
+		"nationality_long_en": "Saint Lucia"
+	},
+	{
+		"iso_alpha2": "MF",
+		"iso_alpha3": "MAF",
+		"ioc": "",
+		"nationality_long_bg": "Сен Мартен",
+		"nationality_long_en": "Saint Martin (French part)"
+	},
+	{
+		"iso_alpha2": "PM",
+		"iso_alpha3": "SPM",
+		"ioc": "SPM",
+		"nationality_long_bg": "Сен Пиер и Микелон",
+		"nationality_long_en": "Saint Pierre and Miquelon"
+	},
+	{
+		"iso_alpha2": "VC",
+		"iso_alpha3": "VCT",
+		"ioc": "VIN",
+		"nationality_long_bg": "Сейнт Винсънт и Гренадини",
+		"nationality_long_en": "Saint Vincent and the Grenadines"
+	},
+	{
+		"iso_alpha2": "WS",
+		"iso_alpha3": "WSM",
+		"ioc": "SAM",
+		"nationality_long_bg": "Самоа",
+		"nationality_long_en": "Samoa"
+	},
+	{
+		"iso_alpha2": "SM",
+		"iso_alpha3": "SMR",
+		"ioc": "SMR",
+		"nationality_long_bg": "Сан Марино",
+		"nationality_long_en": "San Marino"
+	},
+	{
+		"iso_alpha2": "ST",
+		"iso_alpha3": "STP",
+		"ioc": "STP",
+		"nationality_long_bg": "Сао Томе и Принсипи",
+		"nationality_long_en": "Sao Tome and Principe"
+	},
+	{
+		"iso_alpha2": "SA",
+		"iso_alpha3": "SAU",
+		"ioc": "KSA",
+		"nationality_long_bg": "Саудитска Арабия",
+		"nationality_long_en": "Saudi Arabia"
+	},
+	{
+		"iso_alpha2": "SN",
+		"iso_alpha3": "SEN",
+		"ioc": "SEN",
+		"nationality_long_bg": "Сенегал",
+		"nationality_long_en": "Senegal"
+	},
+	{
+		"iso_alpha2": "RS",
+		"iso_alpha3": "SRB",
+		"ioc": "SRB",
+		"nationality_long_bg": "Сърбия",
+		"nationality_long_en": "Serbia"
+	},
+	{
+		"iso_alpha2": "SC",
+		"iso_alpha3": "SYC",
+		"ioc": "SEY",
+		"nationality_long_bg": "Сейшелски острови",
+		"nationality_long_en": "Seychelles"
+	},
+	{
+		"iso_alpha2": "SL",
+		"iso_alpha3": "SLE",
+		"ioc": "SLE",
+		"nationality_long_bg": "Сиера Леоне",
+		"nationality_long_en": "Sierra Leone"
+	},
+	{
+		"iso_alpha2": "SG",
+		"iso_alpha3": "SGP",
+		"ioc": "SIN",
+		"nationality_long_bg": "Сингапур",
+		"nationality_long_en": "Singapore"
+	},
+	{
+		"iso_alpha2": "SX",
+		"iso_alpha3": "SXM",
+		"ioc": "",
+		"nationality_long_bg": "Синт Мартен",
+		"nationality_long_en": "Sint Maarten (Dutch part)"
+	},
+	{
+		"iso_alpha2": "SK",
+		"iso_alpha3": "SVK",
+		"ioc": "SVK",
+		"nationality_long_bg": "Словакия",
+		"nationality_long_en": "Slovakia"
+	},
+	{
+		"iso_alpha2": "SI",
+		"iso_alpha3": "SVN",
+		"ioc": "SLO",
+		"nationality_long_bg": "Словения",
+		"nationality_long_en": "Slovenia"
+	},
+	{
+		"iso_alpha2": "SB",
+		"iso_alpha3": "SLB",
+		"ioc": "SOL",
+		"nationality_long_bg": "Соломонови острови",
+		"nationality_long_en": "Solomon Islands"
+	},
+	{
+		"iso_alpha2": "SO",
+		"iso_alpha3": "SOM",
+		"ioc": "SOM",
+		"nationality_long_bg": "Сомалия",
+		"nationality_long_en": "Somalia"
+	},
+	{
+		"iso_alpha2": "ZA",
+		"iso_alpha3": "ZAF",
+		"ioc": "RSA",
+		"nationality_long_bg": "Южна Африка",
+		"nationality_long_en": "South Africa"
+	},
+	{
+		"iso_alpha2": "GS",
+		"iso_alpha3": "SGS",
+		"ioc": "",
+		"nationality_long_bg": "Южна Джорджия и Южни Сандвичеви острови",
+		"nationality_long_en": "South Georgia and the South Sandwich Islands"
+	},
+	{
+		"iso_alpha2": "SS",
+		"iso_alpha3": "SSD",
+		"ioc": "",
+		"nationality_long_bg": "Южен Судан",
+		"nationality_long_en": "South Sudan"
+	},
+	{
+		"iso_alpha2": "ES",
+		"iso_alpha3": "ESP",
+		"ioc": "ESP",
+		"nationality_long_bg": "Испания",
+		"nationality_long_en": "Spain"
+	},
+	{
+		"iso_alpha2": "LK",
+		"iso_alpha3": "LKA",
+		"ioc": "SRI",
+		"nationality_long_bg": "Шри Ланка",
+		"nationality_long_en": "Sri Lanka"
+	},
+	{
+		"iso_alpha2": "SD",
+		"iso_alpha3": "SDN",
+		"ioc": "SUD",
+		"nationality_long_bg": "Судан",
+		"nationality_long_en": "Sudan"
+	},
+	{
+		"iso_alpha2": "SR",
+		"iso_alpha3": "SUR",
+		"ioc": "SUR",
+		"nationality_long_bg": "Суринам",
+		"nationality_long_en": "Suriname"
+	},
+	{
+		"iso_alpha2": "SJ",
+		"iso_alpha3": "SJM",
+		"ioc": "",
+		"nationality_long_bg": "Свалбард и Ян Майен",
+		"nationality_long_en": "Svalbard and Jan Mayen"
+	},
+	{
+		"iso_alpha2": "SZ",
+		"iso_alpha3": "SWZ",
+		"ioc": "SWZ",
+		"nationality_long_bg": "Свазиленд",
+		"nationality_long_en": "Swaziland"
+	},
+	{
+		"iso_alpha2": "SE",
+		"iso_alpha3": "SWE",
+		"ioc": "SWE",
+		"nationality_long_bg": "Швеция",
+		"nationality_long_en": "Sweden"
+	},
+	{
+		"iso_alpha2": "CH",
+		"iso_alpha3": "CHE",
+		"ioc": "SUI",
+		"nationality_long_bg": "Швейцария",
+		"nationality_long_en": "Switzerland"
+	},
+	{
+		"iso_alpha2": "SY",
+		"iso_alpha3": "SYR",
+		"ioc": "SYR",
+		"nationality_long_bg": "Сирия",
+		"nationality_long_en": "Syrian Arab Republic"
+	},
+	{
+		"iso_alpha2": "TW",
+		"iso_alpha3": "TWN",
+		"ioc": "TPE",
+		"nationality_long_bg": "Тайван",
+		"nationality_long_en": "Taiwan"
+	},
+	{
+		"iso_alpha2": "TJ",
+		"iso_alpha3": "TJK",
+		"ioc": "TJK",
+		"nationality_long_bg": "Таджикистан",
+		"nationality_long_en": "Tajikistan"
+	},
+	{
+		"iso_alpha2": "TZ",
+		"iso_alpha3": "TZA",
+		"ioc": "TAN",
+		"nationality_long_bg": "Танзания",
+		"nationality_long_en": "Tanzania"
+	},
+	{
+		"iso_alpha2": "TH",
+		"iso_alpha3": "THA",
+		"ioc": "THA",
+		"nationality_long_bg": "Тайланд",
+		"nationality_long_en": "Thailand"
+	},
+	{
+		"iso_alpha2": "TL",
+		"iso_alpha3": "TLS",
+		"ioc": "TLS",
+		"nationality_long_bg": "Източен Тимор",
+		"nationality_long_en": "Timor-Leste"
+	},
+	{
+		"iso_alpha2": "TG",
+		"iso_alpha3": "TGO",
+		"ioc": "TOG",
+		"nationality_long_bg": "Того",
+		"nationality_long_en": "Togo"
+	},
+	{
+		"iso_alpha2": "TK",
+		"iso_alpha3": "TKL",
+		"ioc": "",
+		"nationality_long_bg": "Токелау",
+		"nationality_long_en": "Tokelau"
+	},
+	{
+		"iso_alpha2": "TO",
+		"iso_alpha3": "TON",
+		"ioc": "TGA",
+		"nationality_long_bg": "Тонга",
+		"nationality_long_en": "Tonga"
+	},
+	{
+		"iso_alpha2": "TT",
+		"iso_alpha3": "TTO",
+		"ioc": "TTO",
+		"nationality_long_bg": "Тринидад и Тобаго",
+		"nationality_long_en": "Trinidad and Tobago"
+	},
+	{
+		"iso_alpha2": "TN",
+		"iso_alpha3": "TUN",
+		"ioc": "TUN",
+		"nationality_long_bg": "Тунис",
+		"nationality_long_en": "Tunisia"
+	},
+	{
+		"iso_alpha2": "TR",
+		"iso_alpha3": "TUR",
+		"ioc": "TUR",
+		"nationality_long_bg": "Турция",
+		"nationality_long_en": "Turkey"
+	},
+	{
+		"iso_alpha2": "TM",
+		"iso_alpha3": "TKM",
+		"ioc": "TKM",
+		"nationality_long_bg": "Туркменистан",
+		"nationality_long_en": "Turkmenistan"
+	},
+	{
+		"iso_alpha2": "TC",
+		"iso_alpha3": "TCA",
+		"ioc": "TKS",
+		"nationality_long_bg": "Търкс и Кайкос",
+		"nationality_long_en": "Turks and Caicos Islands"
+	},
+	{
+		"iso_alpha2": "TV",
+		"iso_alpha3": "TUV",
+		"ioc": "TUV",
+		"nationality_long_bg": "Тувалу",
+		"nationality_long_en": "Tuvalu"
+	},
+	{
+		"iso_alpha2": "UG",
+		"iso_alpha3": "UGA",
+		"ioc": "UGA",
+		"nationality_long_bg": "Уганда",
+		"nationality_long_en": "Uganda"
+	},
+	{
+		"iso_alpha2": "UA",
+		"iso_alpha3": "UKR",
+		"ioc": "UKR",
+		"nationality_long_bg": "Украйна",
+		"nationality_long_en": "Ukraine"
+	},
+	{
+		"iso_alpha2": "AE",
+		"iso_alpha3": "ARE",
+		"ioc": "UAE",
+		"nationality_long_bg": "Обединени арабски емирства",
+		"nationality_long_en": "United Arab Emirates"
+	},
+	{
+		"iso_alpha2": "GB",
+		"iso_alpha3": "GBR",
+		"ioc": "GBR",
+		"nationality_long_bg": "Великобритания",
+		"nationality_long_en": "United Kingdom"
+	},
+	{
+		"iso_alpha2": "US",
+		"iso_alpha3": "USA",
+		"ioc": "USA",
+		"nationality_long_bg": "Съединени щати",
+		"nationality_long_en": "United States"
+	},
+	{
+		"iso_alpha2": "UM",
+		"iso_alpha3": "UMI",
+		"ioc": "",
+		"nationality_long_bg": "Малки отдалечени острови на Съединените щати (UM1)",
+		"nationality_long_en": "United States Minor Outlying Islands"
+	},
+	{
+		"iso_alpha2": "UY",
+		"iso_alpha3": "URY",
+		"ioc": "URU",
+		"nationality_long_bg": "Уругвай",
+		"nationality_long_en": "Uruguay"
+	},
+	{
+		"iso_alpha2": "UZ",
+		"iso_alpha3": "UZB",
+		"ioc": "UZB",
+		"nationality_long_bg": "Узбекистан",
+		"nationality_long_en": "Uzbekistan"
+	},
+	{
+		"iso_alpha2": "VU",
+		"iso_alpha3": "VUT",
+		"ioc": "VAN",
+		"nationality_long_bg": "Вануату",
+		"nationality_long_en": "Vanuatu"
+	},
+	{
+		"iso_alpha2": "VE",
+		"iso_alpha3": "VEN",
+		"ioc": "VEN",
+		"nationality_long_bg": "Венецуела",
+		"nationality_long_en": "Venezuela"
+	},
+	{
+		"iso_alpha2": "VN",
+		"iso_alpha3": "VNM",
+		"ioc": "VIE",
+		"nationality_long_bg": "Виетнам",
+		"nationality_long_en": "Viet Nam"
+	},
+	{
+		"iso_alpha2": "VG",
+		"iso_alpha3": "VGB",
+		"ioc": "IVB",
+		"nationality_long_bg": "Британски Вирджински острови",
+		"nationality_long_en": "Virgin Islands, British"
+	},
+	{
+		"iso_alpha2": "VI",
+		"iso_alpha3": "VIR",
+		"ioc": "ISV",
+		"nationality_long_bg": "Американски Вирджински острови",
+		"nationality_long_en": "Virgin Islands, U.S."
+	},
+	{
+		"iso_alpha2": "WF",
+		"iso_alpha3": "WLF",
+		"ioc": "WAF",
+		"nationality_long_bg": "Уолис и Футуна",
+		"nationality_long_en": "Wallis and Futuna"
+	},
+	{
+		"iso_alpha2": "EH",
+		"iso_alpha3": "ESH",
+		"ioc": "",
+		"nationality_long_bg": "Западна Сахара",
+		"nationality_long_en": "Western Sahara"
+	},
+	{
+		"iso_alpha2": "YE",
+		"iso_alpha3": "YEM",
+		"ioc": "YEM",
+		"nationality_long_bg": "Йемен",
+		"nationality_long_en": "Yemen"
+	},
+	{
+		"iso_alpha2": "ZM",
+		"iso_alpha3": "ZMB",
+		"ioc": "ZAM",
+		"nationality_long_bg": "Замбия",
+		"nationality_long_en": "Zambia"
+	},
+	{
+		"iso_alpha2": "ZW",
+		"iso_alpha3": "ZWE",
+		"ioc": "ZIM",
+		"nationality_long_bg": "Зимбабве",
+		"nationality_long_en": "Zimbabwe"
+	},
+	{
+		"iso_alpha2": "AX",
+		"iso_alpha3": "ALA",
+		"ioc": "",
+		"nationality_long_bg": "Oстрови Оланд",
+		"nationality_long_en": "Åland Islands"
+	}
+]

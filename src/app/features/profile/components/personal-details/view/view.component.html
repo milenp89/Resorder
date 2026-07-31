@@ -1,0 +1,157 @@
+@if (profileData()) {
+	<mat-card>
+		<mat-card-subtitle>
+			<button
+				mat-raised-button
+				color="primary"
+				type="button"
+				class="button update update-button"
+				(click)="updateUserProfile()"
+			>
+				<span fxHide fxShow.gt-sm>Редактирай</span>
+				<mat-icon>edit</mat-icon>
+			</button>
+		</mat-card-subtitle>
+		<mat-card-content>
+			<div class="col-md-12">
+				<div class="media">
+					<input
+						title="Crop and Save image"
+						#file
+						type="file"
+						accept="image/*"
+						[hidden]="true"
+						(change)="cropAndSaveImage($event)"
+					/>
+
+					@if (isImageClickable()) {
+						<!-- CASE 1: The image is interactive. Wrap it in a button. -->
+						<button
+							type="button"
+							(click)="file.click()"
+							aria-label="Профилна снимка или Изберете изображение"
+							class="rounded-image"
+						>
+							<img
+								class="align-self-start mr-5 img-thumbnail rounded-circle action-image"
+								[src]="profilePictureUrl()"
+								(error)="onImageLoadError()"
+								[alt]="profileData()?.displayName || ''"
+								referrerpolicy="no-referrer"
+							/>
+						</button>
+					} @else {
+						<!-- CASE 2: The image is for display only. -->
+						<img
+							class="align-self-start mr-5 img-thumbnail rounded-circle"
+							[src]="profilePictureUrl()"
+							(error)="onImageLoadError()"
+							[alt]="profileData()?.displayName || ''"
+							referrerpolicy="no-referrer"
+						/>
+					}
+				</div>
+
+				<div class="media-body">
+					@if (profileData()?.displayName) {
+						<p>
+							Псевдоним (<i>Наричайте ме</i>):
+							<strong>{{ profileData()?.displayName }}</strong>
+						</p>
+					}
+					@if (profileData()?.firstName) {
+						<p>
+							Име: <strong>{{ profileData()?.firstName }}</strong>
+						</p>
+					}
+					@if (profileData()?.lastName) {
+						<p>
+							Фамилия:
+							<strong>{{ profileData()?.lastName }}</strong>
+						</p>
+					}
+					@if (profileData()?.gender) {
+						<p>
+							Пол:
+							<strong>{{
+								profileData()?.gender === "male"
+									? "мъж"
+									: "жена"
+							}}</strong>
+						</p>
+					}
+					@if (profileData()?.email) {
+						<p>
+							Имейл: <strong>{{ profileData()?.email }}</strong>
+						</p>
+					}
+					@if (profileData()?.phoneNumber) {
+						<p>
+							Телефонен Номер:
+							<strong>{{ profileData()?.phoneNumber }}</strong>
+						</p>
+					}
+					@if (profileData()?.country) {
+						<p>
+							Държава:
+							<strong>{{ profileData()?.country }}</strong>
+						</p>
+					}
+					@if (profileData()?.place) {
+						<p>
+							Населено място: <strong>{{ place() }}</strong>
+						</p>
+					}
+					@if (profileData()?.neighborhood) {
+						<p>
+							Жилищен район:
+							<strong>{{ profileData()?.neighborhood }}</strong>
+						</p>
+					}
+					@if (profileData()?.role) {
+						<p>
+							Роля на акаунта:
+							<strong>{{ profileData()?.role }}</strong>
+						</p>
+					}
+					@if (profileData()?.status) {
+						<p>
+							Статус: <strong>{{ profileData()?.status }}</strong>
+						</p>
+					}
+					@if (
+						profileData()?.userAttachedPhotoURL ||
+						profileData()?.providerPhotoURL
+					) {
+						<p>
+							URL за снимка:
+							<strong>{{
+								profileData()?.userAttachedPhotoURL ||
+									profileData()?.providerPhotoURL
+							}}</strong>
+						</p>
+					}
+				</div>
+			</div>
+
+			<button
+				mat-raised-button
+				color="warn"
+				type="button"
+				class="button delete delete-button"
+				(click)="deleteUserProfile()"
+			>
+				<span fxHide fxShow.gt-sm>Изтрий профила</span>
+				<mat-icon>delete</mat-icon>
+			</button>
+		</mat-card-content>
+	</mat-card>
+}
+<ngx-spinner
+	bdColor="rgba(51,51,51,0.8)"
+	size="medium"
+	color="#ffffff"
+	type="ball-scale-multiple"
+>
+	<p class="ngx-spinner">Профила се зарежда...</p>
+</ngx-spinner>

@@ -1,0 +1,32 @@
+.address-card {
+	margin-top: 15px;
+}
+
+button.delete,
+button.update,
+button.favorite,
+button.disabled {
+	margin: 2px;
+	float: right;
+}
+
+button.favorite,
+button.disabled {
+	background-color: transparent;
+}
+
+button.disabled {
+	cursor: default;
+}
+
+@media (max-width: 959.99px) {
+	// Same as for fxShow.gt-sm
+	/* tablet, landscape iPad, lo-res laptops ands desktops */
+	mat-form-field.address {
+		width: 90%;
+	}
+}
+
+.new-address-button-container {
+	padding-right: 10px;
+}

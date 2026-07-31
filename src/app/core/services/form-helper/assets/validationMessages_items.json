@@ -1,0 +1,23 @@
+{
+	"name": [
+		{
+			"type": "required",
+			"message": "Моля въведете име на артикула."
+		},
+		{
+			"type": "ItemNameAlreadyTaken",
+			"message": "Това име за артикул е вече заето."
+		},
+		{
+			"type": "RestaurantItemNameAlreadyTaken",
+			"message": "Това име за артикул е вече заето за вашия ресторант."
+		}
+	],
+	"categories": [
+		{
+			"type": "required",
+			"message": "Моля въведете отговарящите на артикула категории."
+		}
+	],
+	"ingredients": []
+}

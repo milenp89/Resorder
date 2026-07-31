@@ -1,0 +1,48 @@
+{
+	"firstName": [
+		{
+			"type": "required",
+			"message": "Моля въведете първо име"
+		}
+	],
+	"lastName": [
+		{
+			"type": "required",
+			"message": "Моля въведете фамилно име"
+		}
+	],
+	"displayName": [
+		{
+			"type": "required",
+			"message": "Моля въведете име на лицето за контакт"
+		}
+	],
+	"email": [
+		{
+			"type": "required",
+			"message": "Моля въведете имейл адрес"
+		},
+		{
+			"type": "email",
+			"message": "Имейл адресът е неправилен"
+		}
+	],
+	"phoneNumber": [
+		{
+			"type": "required",
+			"message": "Моля въведете телефонен номер"
+		}
+	],
+	"gender": [{ "type": "", "message": "" }],
+	"userAttachedPhotoURL": [{ "type": "", "message": "" }],
+	"role": [
+		{
+			"type": "invalidRole",
+			"message": "Моля изберете коректна роля от списъка"
+		},
+		{
+			"type": "required",
+			"message": "Моля изберете роля от списъка"
+		}
+	]
+}

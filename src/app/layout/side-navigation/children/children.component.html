@@ -1,0 +1,41 @@
+<mat-menu #buildMenu="matMenu" [overlapTrigger]="false">
+	@for (childNavItem of childrenNavItems; track childNavItem) {
+		@if (childNavItem.children) {
+			<!-- Handle main menu children -->
+			@if (
+				authenticationService.isAuthorized(childNavItem.allowedRoles)
+			) {
+				<button
+					mat-menu-item
+					color="warn"
+					[matMenuTriggerFor]="menu.buildMenu"
+				>
+					{{ childNavItem.displayName }}
+					@if (childNavItem.iconName) {
+						<mat-icon>{{ childNavItem.iconName }}</mat-icon>
+					}
+				</button>
+			}
+			<app-side-navigation-children
+				#menu
+				[childrenNavItems]="childNavItem.children"
+			></app-side-navigation-children>
+		} @else {
+			<!-- Handle sub menu children -->
+			@if (
+				authenticationService.isAuthorized(childNavItem.allowedRoles)
+			) {
+				<button
+					mat-menu-item
+					[routerLink]="childNavItem.route"
+					(click)="onSidenavClose()"
+				>
+					{{ childNavItem.displayName }}
+					@if (childNavItem.iconName) {
+						<mat-icon>{{ childNavItem.iconName }}</mat-icon>
+					}
+				</button>
+			}
+		}
+	}
+</mat-menu>

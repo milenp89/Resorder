@@ -1,0 +1,15 @@
+{
+	"dependencies": {
+		"csvtojson": "^2.0.10",
+		"fresh-tabula-js": "^2.0.0",
+		"pdf-data-parser": "^1.0.5",
+		"pdf-extract": "^1.0.11",
+		"pdf-parse": "^1.1.1",
+		"pdf-table-extractor": "^1.0.3",
+		"pdf-to-excel": "^0.3.2",
+		"pdf2json": "^2.0.1",
+		"pdf2table": "^0.0.2",
+		"pdfkit-table": "^0.1.99",
+		"tabula-js": "^1.0.1"
+	}
+}

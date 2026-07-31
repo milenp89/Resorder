@@ -1,0 +1,83 @@
+:host {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100%;
+}
+
+.auth-container {
+	max-width: 400px;
+	width: 100%;
+}
+
+mat-card {
+	padding: 24px;
+}
+
+mat-card-title {
+	text-align: center;
+	margin-bottom: 24px;
+}
+
+.general-error {
+	text-align: center;
+	margin-bottom: 16px;
+	display: block;
+}
+
+mat-form-field {
+	width: 100%;
+	margin-bottom: 8px;
+}
+
+.forgot-password {
+	text-align: right;
+	margin-bottom: 20px;
+
+	a {
+		font-size: 14px;
+		color: #3f51b5; // Material primary color
+		text-decoration: none;
+		&:hover {
+			text-decoration: underline;
+		}
+	}
+}
+
+.auth-button {
+	width: 100%;
+	min-height: 52px; // Ensures height consistency with and without spinner
+	padding: 18px 0;
+	font-size: 16px;
+}
+
+.google-btn {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 8px;
+}
+
+.separator {
+	display: flex;
+	align-items: center;
+	text-align: center;
+	margin: 24px 0;
+	color: rgba(0, 0, 0, 0.54);
+
+	mat-divider {
+		flex: 1;
+	}
+
+	span {
+		padding: 0 16px;
+	}
+}
+
+mat-card-actions {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 16px 0 0;
+	margin-top: 16px;
+}

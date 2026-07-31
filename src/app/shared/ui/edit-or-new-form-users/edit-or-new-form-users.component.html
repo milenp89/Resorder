@@ -1,0 +1,185 @@
+@if (editOrNewForm && editOrNewFormValidationMessages) {
+	<mat-card>
+		<mat-card-content>
+			<ng-container
+				*ngTemplateOutlet="editOrNewForm_Template"
+			></ng-container>
+		</mat-card-content>
+	</mat-card>
+}
+
+<ng-template #editOrNewForm_Template>
+	<form [formGroup]="editOrNewForm">
+		<section class="form-section">
+			@if (isNewEntity) {
+				<ng-container
+					*ngTemplateOutlet="
+						formControl_Input_Template;
+						context: {
+							form: editOrNewForm,
+							formControlName: 'email',
+						}
+					"
+				></ng-container>
+			}
+
+			<ng-container
+				*ngTemplateOutlet="
+					formControl_MatSelect_Template;
+					context: {
+						form: editOrNewForm,
+						formControlName: 'role',
+						options: roles,
+					}
+				"
+			></ng-container>
+		</section>
+
+		<div class="text-center">
+			<button
+				mat-raised-button
+				color="secondary"
+				type="button"
+				class="button formButton cancel-button"
+				id="cancel-button"
+				(click)="cancel()"
+			>
+				Откажи
+			</button>
+
+			<button
+				mat-raised-button
+				color="primary"
+				type="button"
+				class="button formButton save-button"
+				id="save-button"
+				(click)="save()"
+			>
+				Запази
+			</button>
+		</div>
+
+		<ng-template
+			#formControl_Input_Template
+			let-form="form"
+			let-formControlName="formControlName"
+			let-nameFromFormControlValues="nameFromFormControlValues"
+		>
+			<ng-container [formGroup]="form">
+				<mat-form-field
+					appearance="outline"
+					class="editOrNewForm editOrNewForm-{{ formControlName }}"
+				>
+					<mat-label>
+						{{
+							formControlValues()[
+								nameFromFormControlValues || formControlName
+							].label
+						}}
+					</mat-label>
+
+					<input
+						[type]="
+							formControlValues()[
+								nameFromFormControlValues || formControlName
+							].type
+						"
+						matInput
+						[formControlName]="formControlName"
+						[placeholder]="
+							formControlValues()[
+								nameFromFormControlValues || formControlName
+							].placeholder
+						"
+						[title]="
+							formControlValues()[
+								nameFromFormControlValues || formControlName
+							].title
+						"
+						id="formControl-{{ formControlName }}"
+					/>
+
+					@if (form.get(formControlName).value) {
+						<button
+							type="button"
+							matSuffix
+							mat-icon-button
+							aria-label="Clear"
+							tabindex="-1"
+							class="click-clear-button"
+							(click)="form.get(formControlName)?.setValue('')"
+						>
+							<mat-icon>close</mat-icon>
+						</button>
+					}
+
+					@for (
+						validation of editOrNewFormValidationMessages[
+							formControlName
+						];
+						track validation
+					) {
+						@if (
+							form
+								.get(formControlName)
+								?.hasError(validation.type) &&
+							(form.get(formControlName)?.dirty ||
+								form.get(formControlName)?.touched)
+						) {
+							<mat-error class="error-message">{{
+								validation.message
+							}}</mat-error>
+						}
+					}
+				</mat-form-field>
+			</ng-container>
+		</ng-template>
+		<ng-template
+			#formControl_MatSelect_Template
+			let-form="form"
+			let-formControlName="formControlName"
+			let-options="options"
+		>
+			<ng-container [formGroup]="form">
+				<mat-form-field
+					appearance="outline"
+					class="editOrNewForm editOrNewForm-{{ formControlName }}"
+				>
+					<mat-label>{{
+						formControlValues()[formControlName].label
+					}}</mat-label>
+
+					<mat-select
+						[formControlName]="formControlName"
+						id="formControl-{{ formControlName }}"
+					>
+						@for (option of options; track option) {
+							<mat-option [value]="option.value">{{
+								option.text
+							}}</mat-option>
+						}
+					</mat-select>
+
+					@for (
+						validation of editOrNewFormValidationMessages[
+							formControlName
+						];
+						track validation
+					) {
+						@if (
+							form
+								.get(formControlName)
+								?.hasError(validation.type) &&
+							(form.get(formControlName)?.dirty ||
+								form.get(formControlName)?.touched)
+						) {
+							<mat-error class="error-message">{{
+								validation.message
+							}}</mat-error>
+						}
+					}
+				</mat-form-field>
+			</ng-container>
+		</ng-template>
+	</form></ng-template
+>

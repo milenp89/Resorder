@@ -1,0 +1,27 @@
+[
+	{ "field": "index", "header": "No", "sort": true },
+	{ "field": "action", "header": "Действие" },
+	{ "field": "email", "header": "Имейл", "sort": true, "filter": true },
+	{
+		"field": "createdAt",
+		"header": "Създаден на",
+		"sort": true,
+		"filter": true
+	},
+	{
+		"field": "updatedAt",
+		"header": "Последно обновяване",
+		"sort": true,
+		"filter": true
+	},
+	{ "field": "country", "header": "Държава", "sort": true, "filter": true },
+	{
+		"field": "placeDistrictMunicipality",
+		"header": "Населено място",
+		"sort": true,
+		"filter": true
+	},
+	{ "field": "firstName", "header": "Име", "sort": true, "filter": true },
+	{ "field": "lastName", "header": "Фамилия", "sort": true, "filter": true },
+	{ "field": "gender", "header": "Пол", "sort": true, "filter": true }
+]

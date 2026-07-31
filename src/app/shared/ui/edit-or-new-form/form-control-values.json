@@ -1,0 +1,123 @@
+{
+	"country": {
+		"label": "Държава",
+		"title": "Държава",
+		"placeholder": "Пример: България"
+	},
+	"placeDistrictMunicipality": {
+		"label": "Населено място",
+		"title": "Населено място",
+		"placeholder": "Пример: София"
+	},
+	"municipality": {
+		"label": "Община",
+		"title": "Община",
+		"placeholder": "Община"
+	},
+	"district": {
+		"label": "Област",
+		"title": "Област",
+		"placeholder": "Област"
+	},
+	"postCode": {
+		"label": "Пощенски код",
+		"title": "Пощенски код",
+		"placeholder": "Пощенски код"
+	},
+	"neighborhood": {
+		"label": "Жилищен район",
+		"placeholder": "Пример: Сухата река",
+		"title": "Жилищен район"
+	},
+	"street": {
+		"label": "Улица",
+		"title": "Улица",
+		"placeholder": "Пример: бул. Витоша"
+	},
+	"streetNumber": {
+		"label": "Улица Номер",
+		"title": "Улица Номер",
+		"placeholder": "Пример: 21"
+	},
+	"floor": {
+		"label": "Етаж",
+		"title": "Етаж",
+		"placeholder": "Пример: 6"
+	},
+	"firstName": {
+		"label": "Първо име",
+		"placeholder": "Иван",
+		"title": "Първо име",
+		"type": "text"
+	},
+	"lastName": {
+		"label": "Фамилно име",
+		"title": "Фамилно име",
+		"placeholder": "Иванов",
+		"type": "text"
+	},
+	"displayName": {
+		"label": "Псевдоним",
+		"title": "Псевдоним",
+		"placeholder": "Пример: Жоро",
+		"type": "text"
+	},
+	"email": {
+		"label": "Имейл",
+		"title": "Имейл",
+		"placeholder": "Пример: georgi.georgiev@gmail.com",
+		"type": "email"
+	},
+	"phoneNumber": {
+		"label": "Телефонен номер",
+		"title": "Телефонен номер",
+		"placeholder": "Пример: 08xxxxxxxx",
+		"type": "number"
+	},
+	"name-company": {
+		"label": "Име на фирмата",
+		"title": "Име на фирмата",
+		"placeholder": "Фирма1",
+		"type": "text"
+	},
+	"name-restaurant": {
+		"label": "Име на ресторанта",
+		"title": "Име на ресторанта",
+		"placeholder": "Ресторант1",
+		"type": "text"
+	},
+	"EIK": {
+		"label": "ЕИК / БУЛСТАТ",
+		"title": "ЕИК / БУЛСТАТ",
+		"placeholder": "Пример: 207265943",
+		"type": "text"
+	},
+	"ownerEmail": {
+		"label": "Имейл на собственика",
+		"title": "Имейл на собственика",
+		"placeholder": "Пример: owner@mycompany.com",
+		"type": "email"
+	},
+	"supportEmail": {
+		"label": "Съпорт Имейл",
+		"title": "Съпорт Имейл",
+		"placeholder": "Пример: support@mycompany.com",
+		"type": "email"
+	},
+	"fullName": {
+		"label": "Име",
+		"title": "Име",
+		"placeholder": "Пример: Георги Георгиев",
+		"type": "text"
+	},
+	"gender": {
+		"label": "Пол",
+		"title": "Пол",
+		"placeholder": "Пример: Мъж"
+	},
+	"role": {
+		"label": "Роля",
+		"title": "Роля",
+		"placeholder": "Пример: Администратор"
+	}
+}

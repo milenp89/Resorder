@@ -1,0 +1,60 @@
+[
+	{ "field": "index", "header": "No", "sort": true },
+	{ "field": "action", "header": "Действие" },
+	{
+		"field": "name",
+		"header": "Име на ресторанта",
+		"sort": true,
+		"filter": true
+	},
+	{
+		"field": "status",
+		"header": "Статус",
+		"sort": true,
+		"filter": true
+	},
+	{
+		"field": "supportEmail",
+		"header": "Съпорт Имейл",
+		"sort": true,
+		"filter": true
+	},
+	{
+		"field": "ownerEmail",
+		"header": "Имейл на собственика",
+		"sort": true,
+		"filter": true,
+		"hidden": false
+	},
+	{
+		"field": "createdAt",
+		"header": "Създаден на",
+		"sort": true,
+		"filter": true
+	},
+	{
+		"field": "updatedAt",
+		"header": "Последно обновяване",
+		"sort": true,
+		"filter": true
+	},
+	{ "field": "country", "header": "Държава", "sort": true, "filter": true },
+	{
+		"field": "placeDistrictMunicipality",
+		"header": "Населено място",
+		"sort": true,
+		"filter": true
+	},
+	{
+		"field": "parentCompanyName",
+		"header": "Фирма",
+		"sort": true,
+		"filter": true
+	},
+	{
+		"field": "details",
+		"header": "Детайли",
+		"sort": false,
+		"filter": false
+	}
+]

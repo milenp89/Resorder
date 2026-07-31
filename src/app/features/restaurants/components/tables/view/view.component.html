@@ -1,0 +1,26 @@
+<app-filter-shared
+	[componentType]="componentType"
+	[dataSource]="tableListComponent.dataSource"
+	[columns]="columns()"
+	[newEntityText]="newTableText"
+	(newEntity)="newTable()"
+	(refreshOnDemand)="tableListComponent.refreshOnDemand()"
+>
+</app-filter-shared>
+<app-table-list-shared
+	[componentType]="componentType"
+	[filterForm]="filterComponent.filterForm"
+	[columns]="columns()"
+	(editEntity)="editTable($event)"
+	(deleteEntity)="removeTable($event)"
+>
+</app-table-list-shared>
+
+<ngx-spinner
+	bdColor="rgba(51,51,51,0.8)"
+	size="medium"
+	color="#ffffff"
+	type="ball-scale-multiple"
+>
+	<p class="ngx-spinner">Масите се зареждат...</p>
+</ngx-spinner>

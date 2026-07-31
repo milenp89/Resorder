@@ -1,0 +1,48 @@
+.address-form-container {
+	display: flex;
+	flex-wrap: wrap; // Allows items to wrap onto the next line
+}
+
+mat-form-field {
+	margin-right: 20px;
+	margin-bottom: 10px;
+}
+
+// Apply specific widths from the old monolithic component
+.form-field-country,
+.form-field-district,
+.form-field-municipality,
+.form-field-neighborhood,
+.form-field-street {
+	width: 400px;
+}
+
+.form-field-placeDistrictMunicipality {
+	width: 450px;
+}
+
+.form-field-postCode,
+.form-field-streetNumber,
+.form-field-floor {
+	width: 150px;
+}
+
+// Responsive adjustments
+@media (max-width: 959.99px) {
+	.address-form-container > mat-form-field {
+		width: 90%;
+		margin-right: 0;
+	}
+}
+
+// Ensure virtual scroll viewport has a background
+.cdk-virtual-scroll-viewport {
+    background: white;
+}
+
+
+
+.autocomplete-viewport .mat-option {
+  height: 48px;
+  line-height: 48px;
+}

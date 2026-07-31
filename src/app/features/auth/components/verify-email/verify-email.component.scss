@@ -1,0 +1,79 @@
+// Consistent base styles
+:host {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100%;
+}
+
+.auth-container {
+	max-width: 450px;
+	width: 100%;
+}
+
+mat-card {
+	padding: 24px;
+}
+
+mat-card-header {
+	padding-bottom: 16px;
+}
+
+mat-card-title {
+	text-align: center;
+	font-size: 1.5em; // Make title more prominent
+}
+
+mat-card-content {
+	min-height: 380px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+// A single, unified container for the waiting state
+.waiting-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	gap: 18px; // Uniform spacing
+
+	h2 {
+		margin: 8px 0 0;
+		font-size: 1.4em;
+		font-weight: 500;
+	}
+
+	p {
+		margin: 0;
+		line-height: 1.5;
+		max-width: 380px;
+
+		&.subtle-text {
+			font-size: 0.95em;
+			color: rgba(0, 0, 0, 0.6);
+			margin-top: -8px;
+		}
+	}
+
+	.resend-button {
+		margin-top: 24px;
+		min-width: 250px;
+		min-height: 40px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 8px;
+	}
+}
+
+mat-card-actions {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding-top: 16px;
+	margin-top: 16px;
+	border-top: 1px solid rgba(0, 0, 0, 0.08);
+}

@@ -1,0 +1,78 @@
+<mat-form-field
+	appearance="outline"
+	class="multiselect-autocomplete multiselect-autocomplete-{{ controlName }}"
+>
+	<mat-label>{{ label }}</mat-label>
+	<mat-chip-grid #chipGrid aria-label="placeholder">
+		@for (select of selectData; track select.item) {
+			<mat-chip-row (removed)="removeChip(select)">
+				{{ select.item }}
+				<button
+					matChipRemove
+					[attr.aria-label]="'remove ' + select.item"
+				>
+					<mat-icon>cancel</mat-icon>
+				</button>
+			</mat-chip-row>
+		}
+	</mat-chip-grid>
+	<input
+		id="formControl-{{ controlName }}"
+		[formControl]="control_forFilter"
+		[placeholder]="placeholder"
+		[matChipInputFor]="chipGrid"
+		[matAutocomplete]="auto"
+	/>
+	<!-- 	 	[matChipInputSeparatorKeyCodes]="separatorKeysCodes"
+					(matChipInputTokenEnd)="add($event)"
+		-->
+	@if (selectData.length > 0) {
+		<button
+			type="button"
+			matSuffix
+			mat-icon-button
+			aria-label="Clear"
+			tabindex="-1"
+			class="click-clear-button"
+			(click)="clearAllValues()"
+		>
+			<mat-icon>close</mat-icon>
+		</button>
+	}
+	@for (validation of validationMessages[controlName]; track validation) {
+		@if (
+			control.hasError(validation.type) &&
+			(control.dirty || control.touched)
+		) {
+			<mat-error class="error-message">{{
+				validation.message
+			}}</mat-error>
+		}
+	}
+
+	<!-- <mat-autocomplete #auto="matAutocomplete" [displayWith]="displayFn"> -->
+	<mat-autocomplete #auto="matAutocomplete">
+		<cdk-virtual-scroll-viewport
+			class="autocomplete-test-viewport autocomplete_styling"
+			[ngStyle]="{ height: autoComplete_scroll_height }"
+			itemSize="50"
+			minBufferPx="200"
+			maxBufferPx="400"
+		>
+			<!-- <mat-option *cdkVirtualFor="let data of filteredData | async; templateCacheSize: 0"  -->
+			<mat-option
+				*cdkVirtualFor="let data of filteredData | async"
+				(click)="toggleSelection(data)"
+			>
+				<!-- {{ data.item }} || {{ data.selected }} -->
+				<mat-checkbox
+					[checked]="data.selected"
+					(change)="toggleSelection(data)"
+					(click)="$event.stopPropagation()"
+				>
+					{{ data.item }}
+				</mat-checkbox>
+			</mat-option>
+		</cdk-virtual-scroll-viewport>
+	</mat-autocomplete>
+</mat-form-field>

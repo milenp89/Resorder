@@ -1,0 +1,196 @@
+rules_version = '2';
+service firebase.storage {
+	// https://firebase.google.com/docs/rules/manage-deploy#cloud-storage_1
+	match /b/{bucket}/o {
+		match /images {
+			match /profilePhotos {
+				// Cascade read to any image type at any path
+				// Allow read files from the path "images/profilePhotos/*", subject to the constraints:
+				// 1) Image filename to have the requested uid as a name
+				match /{allImages=**} {
+					allow read: if isAuthenticated()
+						&& isEmailVerified()
+						&& resource.name == "images/profilePhotos/" + request.auth.uid;
+				}
+			// match /{userId=**} {
+				//   allow read;
+				// }
+
+				// Allow write files to the path "images/profilePhotos/*", subject to the constraints:
+				// 1) File is less than 1MB
+				// 2) Content type is an image
+				// 3) REMOVED VALIDATION - Uploaded content type matches existing content type
+				// 4) File name (stored in imageId wildcard variable) is less than 32 characters
+				// 5) The user is authenticated
+				// 6) The userId in the Acces Token and the uid in the request are the same or the user is Owner or Admin of the Application
+				match /{imageId} {
+					allow read: if isAuthenticated()
+							&& firestore.exists(/databases/(default)/documents/users/$(request.auth.uid)) // Check if user exists
+							&& isEmailVerified()
+							&& (isPictureNameSameAsUserId(imageId) || isApplicationAdmin());
+					allow write: if request.resource.size < 1 * 1024 * 1024
+						&& firestore.exists(/databases/(default)/documents/users/$(request.auth.uid)) // Check if user exists
+							&& request.resource.contentType.matches('image/.*')
+						//&& request.resource.contentType == resource.contentType
+							&& imageId.size() < 32
+							&& isAuthenticated()
+							&& isEmailVerified()
+							&& (isPictureNameSameAsUserId(imageId) || isApplicationAdmin());
+					allow delete: if isAuthenticated()
+							&& isEmailVerified()
+							&& (isPictureNameSameAsUserId(imageId) || isApplicationAdmin());
+				}
+			}
+
+			match /companyLogoPhotos {
+				// Allow write files to the path "images/companyLogoPhotos/*", subject to the constraints:
+				// 1) File is less than 1MB
+				// 2) Content type is an image
+				// 3) REMOVED VALIDATION - Uploaded content type matches existing content type
+				// 4) File name (stored in imageId wildcard variable) is less than 32 characters
+				// 5) The user is authenticated
+				// 6) The userId in the Acces Token and the uid in the request are the same or the user is Owner or Admin of the Company
+				// 7) Check if the User is Application or Company admin or owner
+				match /{imageId} {
+					allow read: if isAuthenticated()
+							&& firestore.exists(/databases/(default)/documents/users/$(request.auth.uid)) // Check if user exists
+							&& isEmailVerified()
+							&& (isCompanyAdmin(imageId) || isApplicationAdmin());
+					allow write: if request.resource.size < 1 * 1024 * 1024
+							&& firestore.exists(/databases/(default)/documents/users/$(request.auth.uid)) // Check if user exists
+							&& request.resource.contentType.matches('image/.*')
+							//&& request.resource.contentType == resource.contentType
+							&& imageId.size() < 32
+							&& isAuthenticated()
+							&& isEmailVerified()
+							&& (isCompanyAdmin(imageId) || isApplicationAdmin());
+					allow delete: if isAuthenticated()
+							&& isEmailVerified()
+							&& (isCompanyAdmin(imageId) || isApplicationAdmin());
+					}
+				}
+				function isCompanyAdmin(companyId) {
+					// Make sure that the user is an Admin of the Company
+					return firestore.get(/databases/(default)/documents/companies/$(companyId)/companyRoles/$(request.auth.uid)).data.role == 'owner'
+						|| firestore.get(/databases/(default)/documents/companies/$(companyId)/companyRoles/$(request.auth.uid)).data.role == 'admin'
+			}
+
+			match /restaurantLogoPhotos {
+			// Allow write files to the path "images/restaurantLogoPhotos/*", subject to the constraints:
+			// 1) File is less than 1MB
+			// 2) Content type is an image
+			// 3) REMOVED VALIDATION - Uploaded content type matches existing content type
+			// 4) File name (stored in imageId wildcard variable) is less than 32 characters
+			// 5) The user is authenticated
+			// 6) The userId in the Acces Token and the uid in the request are the same or the user is Owner or Admin of the Company
+			// 7) Check if the User is Application or Company admin or owner
+				match /{imageId} {
+					allow read: if isAuthenticated()
+							&& firestore.exists(/databases/(default)/documents/users/$(request.auth.uid)) // Check if user exists
+							&& isEmailVerified()
+							&& (isRestaurantAdmin(imageId) || isApplicationAdmin());
+					allow write: if request.resource.size < 1 * 1024 * 1024
+							&& firestore.exists(/databases/(default)/documents/users/$(request.auth.uid)) // Check if user exists
+							&& request.resource.contentType.matches('image/.*')
+							//&& request.resource.contentType == resource.contentType
+							&& imageId.size() < 32
+							&& isAuthenticated()
+							&& isEmailVerified()
+							&& (isRestaurantAdmin(imageId) || isApplicationAdmin());
+					allow delete: if isAuthenticated()
+							&& isEmailVerified()
+							&& (isRestaurantAdmin(imageId) || isApplicationAdmin());
+				}
+				function isRestaurantAdmin(restaurantId) {
+					// Make sure that the user is an Admin of the Restaurant
+					return firestore.get(/databases/(default)/documents/restaurants/$(restaurantId)/restaurantRoles/$(request.auth.uid)).data.role == 'owner'
+						|| firestore.get(/databases/(default)/documents/restaurants/$(restaurantId)/restaurantRoles/$(request.auth.uid)).data.role == 'admin'
+				}
+			}
+
+			match /restaurantItemsPhotos {
+			// Allow write files to the path "images/restaurantLogoPhotos/*", subject to the constraints:
+			// 1) File is less than 1MB
+			// 2) Content type is an image
+			// 3) REMOVED VALIDATION - Uploaded content type matches existing content type
+			// 4) File name (stored in imageId wildcard variable) is less than 32 characters
+			// 5) The user is authenticated
+			// 6) The userId in the Acces Token and the uid in the request are the same or the user is Owner or Admin of the Company
+			// 7) Check if the User is Application or Company admin or owner
+				match /{restaurantId}/{imageId} {
+					allow read: if isAuthenticated()
+							&& firestore.exists(/databases/(default)/documents/users/$(request.auth.uid)) // Check if user exists
+							&& isEmailVerified()
+							&& (isRestaurantAdmin(restaurantId) || isApplicationAdmin());
+					allow write: if request.resource.size < 1 * 1024 * 1024
+							&& firestore.exists(/databases/(default)/documents/users/$(request.auth.uid)) // Check if user exists
+							&& request.resource.contentType.matches('image/.*')
+							//&& request.resource.contentType == resource.contentType
+							&& imageId.size() < 32
+							&& isAuthenticated()
+							&& isEmailVerified()
+							&& (isRestaurantAdmin(restaurantId) || isApplicationAdmin());
+					allow delete: if isAuthenticated()
+							&& isEmailVerified()
+							&& (isRestaurantAdmin(restaurantId) || isApplicationAdmin());
+				}
+				function isRestaurantAdmin(restaurantId) {
+					// Make sure that the user is an Admin of the Restaurant
+					return firestore.get(/databases/(default)/documents/restaurants/$(restaurantId)/restaurantRoles/$(request.auth.uid)).data.role == 'owner'
+						|| firestore.get(/databases/(default)/documents/restaurants/$(restaurantId)/restaurantRoles/$(request.auth.uid)).data.role == 'admin'
+				}
+			}
+
+			match /generalItemsPhotos {
+			// Allow write files to the path "images/generalItems/*", subject to the constraints:
+			// 1) File is less than 1MB
+			// 2) Content type is an image
+			// 3) REMOVED VALIDATION - Uploaded content type matches existing content type
+			// 4) File name (stored in imageId wildcard variable) is less than 32 characters
+			// 5) The user is authenticated
+			// 6) The userId in the Acces Token and the uid in the request are the same or the user is Owner or Admin of the Company
+			// 7) Check if the User is Application or Company admin or owner
+				match /{imageId} {
+					allow read: if isAuthenticated()
+							&& firestore.exists(/databases/(default)/documents/users/$(request.auth.uid)) // Check if user exists
+							&& isEmailVerified()
+							&& isApplicationAdmin();
+					allow write: if request.resource.size < 1 * 1024 * 1024
+							&& firestore.exists(/databases/(default)/documents/users/$(request.auth.uid)) // Check if user exists
+							&& request.resource.contentType.matches('image/.*')
+							//&& request.resource.contentType == resource.contentType
+							&& imageId.size() < 32
+							&& isAuthenticated()
+							&& isEmailVerified()
+							&& isApplicationAdmin();
+					allow delete: if isAuthenticated()
+							&& isEmailVerified()
+							&& isApplicationAdmin();
+				}
+			}
+		}
+		function isApplicationAdmin() {
+			// Make sure that the user is an Application admin
+			return firestore.get(/databases/(default)/documents/users/$(request.auth.uid)).data.role == 'owner'
+				|| firestore.get(/databases/(default)/documents/users/$(request.auth.uid)).data.role == 'admin'
+		}
+	}
+
+	// Functions to validate authentication
+	function isAuthenticated() {
+		// Check if the request is authenticated
+		return request.auth != null;
+	}
+
+	function isEmailVerified() {
+		// return true // below is not working, to check
+		return request.auth.token.email_verified == true
+	}
+
+	function isPictureNameSameAsUserId(imageId) {
+		// Make sure the uid of the requesting user matches name of the user
+		// document. The wildcard expression {userId} makes the userId variable
+		// available in rules.
+		return request.auth.uid == imageId;
+	}
+}

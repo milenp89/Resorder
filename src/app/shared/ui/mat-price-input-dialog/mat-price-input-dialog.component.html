@@ -1,0 +1,52 @@
+<div class="dialog-root">
+	<div class="content-container">
+		<p>Въведете нова цена за артикул "{{ data.name }}"</p>
+	</div>
+	<div class="content-container">
+		<button
+			type="button"
+			mat-icon-button
+			id="close-icon"
+			aria-label="Затвори диалога"
+			(click)="closeDialog()"
+		>
+			<mat-icon>close</mat-icon>
+		</button>
+		<mat-form-field
+			appearance="outline"
+			class="formControl formControl-mat-price-input-dialog"
+		>
+			<mat-label>Нова цена</mat-label>
+			<input
+				matInput
+				type="number"
+				step="0.01"
+				inputmode="decimal"
+				placeholder="0"
+				[formControl]="price"
+				required
+				aria-describedby="price-help"
+			/>
+			<span matTextSuffix>лв.</span>
+
+			@if ((price.touched || price.dirty) && price.invalid) {
+				<div class="error-container">
+					<mat-error>{{ errorMessage }}</mat-error>
+				</div>
+			}
+		</mat-form-field>
+	</div>
+	<div class="button-container">
+		<button
+			mat-flat-button
+			color="primary"
+			class="ok-button"
+			id="ok-button"
+			type="button"
+			[disabled]="price.invalid"
+			(click)="saveDialog()"
+		>
+			Запази
+		</button>
+	</div>
+</div>

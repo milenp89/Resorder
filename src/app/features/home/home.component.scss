@@ -1,0 +1,27 @@
+.test-img {
+	height: 1rem;
+	width: auto;
+}
+
+.test-img-as-text {
+	height: 2.5rem;
+	width: auto;
+}
+
+/* Style buttons */
+.btn2 {
+	background-color: grey; /* Blue background */
+	border: none; /* Remove borders */
+	color: white; /* White text */
+	// padding: 12px 16px; /* Some padding */
+	font-size: 16px; /* Set a font size */
+	cursor: pointer; /* Mouse pointer on hover */
+	height: 3rem;
+	width: 400px;
+	margin-top: 10px;
+}
+
+/* Darker background on mouse-over */
+.btn2:hover {
+	background-color: RoyalBlue;
+}

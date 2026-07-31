@@ -1,0 +1,34 @@
+<app-filter-shared
+	[componentType]="componentType"
+	[dataSource]="tableListComponent.dataSource"
+	[columns]="columns()"
+	[directFilter]="parentCompanyName_keyValuePair"
+	[newEntityText]="newRestaurantText"
+	(refreshOnDemand)="tableListComponent.refreshOnDemand()"
+	(newEntity)="newRestaurant()"
+>
+</app-filter-shared>
+
+<app-table-list-shared
+	[componentType]="componentType"
+	[filterForm]="filterComponent.filterForm"
+	[columns]="columns()"
+	(editEntity)="editRestaurant($event)"
+	(deleteEntity)="deleteRestaurant($event)"
+	(approvePendingReview)="approvePendingReview($event)"
+	(declinePendingReview)="declinePendingReview($event)"
+	(showDifferencesById)="getRestaurantDataDifferencesById($event)"
+	(viewUsers)="viewRestaurantUsers($event)"
+	(viewItems)="viewRestaurantItems($event)"
+	(viewTables)="viewRestarutantTables($event)"
+>
+</app-table-list-shared>
+
+<ngx-spinner
+	bdColor="rgba(51,51,51,0.8)"
+	size="medium"
+	color="#ffffff"
+	type="ball-scale-multiple"
+>
+	<p class="ngx-spinner">Ресторантите се зареждат...</p>
+</ngx-spinner>

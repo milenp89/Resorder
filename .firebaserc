@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "milen-test-1e7d7"
+  },
+  "targets": {
+    "milen-test-1e7d7": {
+      "hosting": {
+        "POS": [
+          "milen-test-1e7d7"
+        ]
+      }
+    }
+  }
+}

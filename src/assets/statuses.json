@@ -1,0 +1,16 @@
+[
+	{ "value": "enabled", "text": "Активна" },
+	{ "value": "disabled", "text": "Неактивна" },
+	{
+		"value": "disabled_pendingReview",
+		"text": "Неактивна - Изчаква одобрение"
+	},
+	{
+		"value": "enabled_updatePendingReview",
+		"text": "Активна - Заявено обновяване"
+	},
+	{
+		"value": "enabled_deletePendingReview",
+		"text": "Активна - Заявено изтриване"
+	}
+]

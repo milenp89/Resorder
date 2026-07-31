@@ -1,0 +1,379 @@
+@if (selectGeneralItemForm) {
+	<form [formGroup]="selectGeneralItemForm">
+		@if (isNewEntity() && restaurantData() && !isParentItemValid()) {
+			<ng-container
+				*ngTemplateOutlet="
+					formControl_Autocomplete_Async_Template;
+					context: {
+						form: selectGeneralItemForm,
+						formControlName: 'generalItem',
+						autoComplete_options: generalItems,
+					}
+				"
+			></ng-container>
+			<div class="text-center">
+				<button
+					mat-raised-button
+					color="secondary"
+					type="button"
+					class="button formButton cancel-button"
+					id="cancel-button"
+					(click)="cancel()"
+				>
+					Откажи
+				</button>
+			</div>
+		} @else if (isNewEntity() && restaurantData() && isParentItemValid()) {
+			@if (
+				selectGeneralItemForm.get("generalItem")?.value ===
+				"Не мога да избера"
+			) {
+				Не е избран основен артикул.
+				<a
+					class="normal-text-anchor-text"
+					id="change-generalItem-button"
+					href="javascript:void(0);"
+					(click)="changeGeneralItemSelected()"
+					>Избери <mat-icon>autorenew</mat-icon></a
+				>
+			} @else {
+				Избран е основен артикул
+				<b>{{ selectGeneralItemForm.get("generalItem")?.value }}</b
+				>.
+				<a
+					class="normal-text-anchor-text"
+					id="change-generalItem-button"
+					href="javascript:void(0);"
+					(click)="changeGeneralItemSelected()"
+					>Замени <mat-icon>autorenew</mat-icon></a
+				>
+			}
+		}
+	</form>
+}
+
+@if (parentItemData()) {
+	<ng-container *ngTemplateOutlet="useParentItem_Template"></ng-container>
+} @else if (editOrNewForm) {
+	<ng-container *ngTemplateOutlet="editOrNewForm_Template"></ng-container>
+}
+
+<ng-template #editOrNewForm_Template>
+	<!-- <mat-card> -->
+	<form [formGroup]="editOrNewForm">
+		<!-- Item Form to be filled -->
+		<section class="form-section">
+			<app-image-view-edit-crop
+				[control]="editOrNewForm.controls.imageUrl"
+				[title]="image_title"
+				[placeholder]="image_placeholder"
+				[fallbackImage]="editOrNewFallbackImage()"
+				(optionSelected)="selectedOption($event)"
+			>
+			</app-image-view-edit-crop>
+
+			<ng-container
+				*ngTemplateOutlet="
+					formControl_Input_Template;
+					context: { form: editOrNewForm, formControlName: 'name' }
+				"
+			></ng-container>
+
+			<app-multiselect-autocomplete
+				[control]="editOrNewForm.controls.categories"
+				[placeholder]="formControlValues().categories.placeholder"
+				[label]="formControlValues().categories.label"
+				[data]="categoriesOptions()"
+				[validationMessages]="editOrNewFormValidationMessages"
+				(optionSelected)="selectedOption($event)"
+			>
+			</app-multiselect-autocomplete>
+			<app-multiselect-autocomplete
+				[control]="editOrNewForm.controls.ingredients"
+				[placeholder]="formControlValues().ingredients.placeholder"
+				[label]="formControlValues().ingredients.label"
+				[data]="ingredientsOptions()"
+				[validationMessages]="editOrNewFormValidationMessages"
+				(optionSelected)="selectedOption($event)"
+			>
+			</app-multiselect-autocomplete>
+		</section>
+		<div class="text-center">
+			<button
+				mat-raised-button
+				color="secondary"
+				type="button"
+				class="button formButton cancel-button"
+				id="cancel-button"
+				(click)="cancel()"
+			>
+				Откажи
+			</button>
+			<button
+				mat-raised-button
+				color="primary"
+				type="button"
+				class="button formButton save-button"
+				id="save-button"
+				(click)="save()"
+			>
+				Запази
+			</button>
+		</div>
+	</form>
+</ng-template>
+
+<ng-template #useParentItem_Template>
+	@if (parentItemData()) {
+		<!-- Only view the Item parameters -->
+		<!-- <section class="view-section click-to-edit" (click)="testFunction()"> https://material.angular.io/components/tooltip/overview -->
+		<!-- <section class="view-section click-to-edit" matTooltip="Информация за избрания артикул. Ако желаете да променяте информация за него ще е нужно да натиснете бутона Редактирай" matTooltipPosition="above" (mouseenter)="showEditButton=!showEditButton" (mouseleave)="showEditButton=!showEditButton"> https://material.angular.io/components/tooltip/overview -->
+		<section
+			class="view-section click-to-edit"
+			(mouseenter)="showEditButton.set(true)"
+			(mouseleave)="showEditButton.set(false)"
+		>
+			<!-- https://material.angular.io/components/tooltip/overview -->
+			<div class="float-right" [hidden]="!showEditButton()">
+				<button
+					mat-raised-button
+					color="primary"
+					type="button"
+					class="button update editItemWithCustomData update-button"
+					id="editItemWithCustomData"
+					(click)="useCustomItemDescription()"
+				>
+					<span
+						fxHide
+						fxShow.gt-sm
+						matTooltip="Променете информация за избрания артикул"
+						matTooltipPosition="above"
+						>Редактирай</span
+					>
+					<mat-icon>edit</mat-icon>
+				</button>
+			</div>
+			<img
+				class="align-self-start mr-5 img-thumbnail rounded-circle"
+				[src]="parentItemData()?.imageUrl || '/assets/dummy-item.png'"
+				(error)="replaceSrc($event)"
+				alt="{{ image_placeholder || 'Image' }}"
+				referrerpolicy="no-referrer"
+			/>
+			<h2>Main details section</h2>
+			<mat-list>
+				<mat-list-item
+					><b>{{ formControlValues()["name"].label }}</b
+					>: {{ parentItemData().name }}</mat-list-item
+				>
+				<mat-list-item
+					><b>{{ formControlValues()["categories"].label }}</b
+					>:</mat-list-item
+				>
+				<mat-list>
+					@for (
+						category of parentItemData().categories;
+						track category
+					) {
+						<mat-list-item class="mat-list-subitem">
+							{{ category }}
+						</mat-list-item>
+					}
+				</mat-list>
+				<mat-list-item
+					><b>{{ formControlValues()["ingredients"].label }}</b
+					>:</mat-list-item
+				>
+				<mat-list>
+					@for (
+						ingredient of parentItemData().ingredients;
+						track ingredient
+					) {
+						<mat-list-item class="mat-list-subitem">
+							{{ ingredient }}
+						</mat-list-item>
+					}
+				</mat-list>
+			</mat-list>
+		</section>
+
+		<div class="text-center">
+			<button
+				mat-raised-button
+				color="secondary"
+				type="button"
+				class="button formButton cancel-button"
+				id="cancel-button"
+				(click)="cancel()"
+			>
+				Назад
+			</button>
+			<button
+				mat-raised-button
+				color="primary"
+				type="button"
+				class="button formButton"
+				id="save-button"
+				(click)="save()"
+			>
+				Запази
+			</button>
+		</div>
+	}
+</ng-template>
+
+<ng-template
+	#formControl_Input_Template
+	let-form="form"
+	let-formControlName="formControlName"
+	let-nameFromFormControlValues="nameFromFormControlValues"
+>
+	<ng-container [formGroup]="form">
+		<section class="form-section">
+			<h2>Main details section</h2>
+			<mat-form-field
+				appearance="outline"
+				class="formControl formControl-{{ formControlName }}"
+			>
+				<mat-label>{{
+					formControlValues()[
+						nameFromFormControlValues || formControlName
+					].label
+				}}</mat-label>
+				<input
+					type="{{
+						formControlValues()[
+							nameFromFormControlValues || formControlName
+						].type
+					}}"
+					matInput
+					[formControlName]="formControlName"
+					placeholder="{{
+						formControlValues()[
+							nameFromFormControlValues || formControlName
+						].placeholder
+					}}"
+					title="{{
+						formControlValues()[
+							nameFromFormControlValues || formControlName
+						].title
+					}}"
+					id="formControl-{{ formControlName }}"
+				/>
+				@if (form.get(formControlName).value) {
+					<button
+						type="button"
+						matSuffix
+						mat-icon-button
+						aria-label="Clear"
+						tabindex="-1"
+						class="click-clear-button"
+						(click)="
+							editOrNewForm.get(formControlName)?.setValue('')
+						"
+					>
+						<mat-icon>close</mat-icon>
+					</button>
+				}
+				@for (
+					validation of editOrNewFormValidationMessages[
+						formControlName
+					];
+					track validation
+				) {
+					@if (
+						form.get(formControlName)?.hasError(validation.type) &&
+						(form.get(formControlName)?.dirty ||
+							form.get(formControlName)?.touched)
+					) {
+						<mat-error class="error-message">{{
+							validation.message
+						}}</mat-error>
+					}
+				}
+			</mat-form-field>
+		</section>
+	</ng-container>
+</ng-template>
+
+<ng-template
+	#formControl_Autocomplete_Async_Template
+	let-form="form"
+	let-formControlName="formControlName"
+	let-autoComplete_options="autoComplete_options"
+>
+	<ng-container [formGroup]="form">
+		<mat-form-field
+			appearance="outline"
+			class="formControl formControl-{{ formControlName }}"
+		>
+			<mat-label>{{
+				formControlValues()[formControlName].label
+			}}</mat-label>
+			<input
+				type="text"
+				#searchInput
+				matInput
+				[formControlName]="formControlName"
+				[matAutocomplete]="autoGroup"
+				placeholder="{{
+					formControlValues()[formControlName].placeholder
+				}}"
+				title="{{ formControlValues()[formControlName].title }}"
+				id="formControl-{{ formControlName }}"
+			/>
+			@if (form.get(formControlName)?.value) {
+				<button
+					type="button"
+					matSuffix
+					mat-icon-button
+					aria-label="Clear"
+					tabindex="-1"
+					class="click-clear-button"
+					(click)="form.get(formControlName)?.setValue('')"
+				>
+					<mat-icon>close</mat-icon>
+				</button>
+			}
+			<mat-autocomplete
+				#autoGroup="matAutocomplete"
+				hideSingleSelectionIndicator
+			>
+				@if (autoComplete_options(); as options) {
+					<cdk-virtual-scroll-viewport
+						class="autocomplete-test-viewport"
+						[ngStyle]="{
+							height:
+								options.length > 0
+									? options.length > 3
+										? '200px'
+										: (options.length + 1) * 50 + 'px'
+									: '50px',
+						}"
+						itemSize="50"
+						minBufferPx="200"
+						maxBufferPx="400"
+					>
+						<mat-option
+							*cdkVirtualFor="let option of options"
+							[value]="option.name"
+							>{{ option.name }}</mat-option
+						>
+						<mat-option value="Не мога да избера"
+							>Не мога да избера</mat-option
+						>
+					</cdk-virtual-scroll-viewport>
+				}
+			</mat-autocomplete>
+			@if (
+				form.get(formControlName)?.hasError("required") &&
+				(form.get(formControlName)?.dirty ||
+					form.get(formControlName)?.touched)
+			) {
+				<mat-error class="error-message"
+					>Моля изберете основен артикул.</mat-error
+				>
+			}
+		</mat-form-field>
+	</ng-container>
+</ng-template>
